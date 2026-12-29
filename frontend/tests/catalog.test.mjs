@@ -1,0 +1,66 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { section } from "../src/utils/category.js";
+
+const read = (path) => readFileSync(new URL(path, import.meta.url));
+const catalog = JSON.parse(read("../src/assets/catalog.json"));
+const categories = JSON.parse(read("../../admin/src/categories.json"));
+
+test("Six distinct products in every department category", () => {
+  for (const [department, types] of Object.entries(categories)) {
+    assert.ok([6, 7].includes(types.length));
+    for (const type of types) {
+      assert.equal(
+        catalog.filter(
+          (p) => p.category === department && p.subCategory === type,
+        ).length,
+        6,
+        department + " / " + type,
+      );
+    }
+  }
+  for (const field of ["_id", "name", "description"])
+    assert.equal(
+      new Set(catalog.map((p) => p[field])).size,
+      catalog.length,
+      field,
+    );
+  for (const item of catalog) {
+    assert.ok(categories[item.category].includes(item.subCategory));
+    assert.ok(item.price > 0 && item.sizes.length > 0);
+    assert.equal(section(item), item.subCategory);
+  }
+});
+
+test("All catalog photos are distinct 800 by 1200 WebP images", () => {
+  const files = new Set();
+  for (const item of catalog) {
+    const data = read("../public" + item.image[0]);
+    assert.equal(data.toString("ascii", 8, 16), "WEBPVP8 ");
+    assert.equal(data.readUInt16LE(26) & 0x3fff, 800);
+    assert.equal(data.readUInt16LE(28) & 0x3fff, 1200);
+    files.add(data.toString("base64"));
+  }
+  assert.equal(files.size, catalog.length);
+});
+
+test("Old product types are mapped without changing the original records", () => {
+  const item = {
+    category: "Men",
+    subCategory: "Topwear",
+    name: "Olive crochet t-shirt",
+  };
+  assert.equal(section(item), "T-Shirts & Polos");
+  assert.equal(item.subCategory, "Topwear");
+  assert.equal(section({ ...item, name: "Oxford shirt" }), "Shirts");
+  assert.equal(
+    section({
+      ...item,
+      category: "Women",
+      subCategory: "Winterwear",
+      name: "Cardigan",
+    }),
+    "Cardigans & Sweaters",
+  );
+});
