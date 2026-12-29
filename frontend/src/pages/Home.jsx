@@ -46,9 +46,9 @@ export default function Home() {
           </div>
 
           <div className="acts" id="h3">
-            <a href="/collection" className="btn">
+            <Link to="/collection" className="btn">
               <span>Shop the collection</span>
-            </a>
+            </Link>
             <a href="#shop" className="btn-line">
               Explore new in
             </a>
@@ -197,6 +197,92 @@ export default function Home() {
             </figure>
           </div>
         </div>
+      </section>
+      <section id="cloth">
+        <div className="cgrid">
+          <div className="ccopy">
+            <div className="lbl mb-4">The cloth</div>
+            <h2>
+              Three textures,
+              <br />
+              one season.
+            </h2>
+            <p>
+              Start with a smooth cotton shirt. Add the texture of a knit, then
+              pull the look together with dark denim.
+            </p>
+            <dl>
+              {[
+                ["Cotton", "Shirts & Blouses"],
+                ["Knitwear", "Cardigans & Sweaters"],
+                ["Denim", "Jeans"],
+              ].map(([material, type]) => (
+                <div key={type}>
+                  <dt>{material}</dt>
+                  <dd>
+                    <Link
+                      to={
+                        "/collection?" +
+                        new URLSearchParams({ department: "Women", type })
+                      }
+                    >
+                      {type} →
+                    </Link>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <figure className="cshot">
+            <img
+              loading="lazy"
+              src="/editorial/cloth.webp"
+              alt="Detail of dark fabric"
+            />
+          </figure>
+        </div>
+      </section>
+      <section id="atelier">
+        <div className="agrid">
+          <figure className="ashot">
+            <img
+              loading="lazy"
+              src="/editorial/atelier.webp"
+              alt="Hands guiding fabric under a sewing machine"
+            />
+          </figure>
+          <div className="acopy">
+            <div className="lbl mb-4">August &amp; Sage</div>
+            <h2>
+              The autumn
+              <br />
+              selection.
+            </h2>
+            <p>
+              From school-day jumpers to a dress for a late dinner, explore the
+              latest additions to our shop.
+            </p>
+            <div className="acount">
+              {[
+                ["04", "Departments"],
+                ["26", "Categories"],
+                ["156", "New pieces"],
+              ].map(([n, label]) => (
+                <div key={label}>
+                  <b>{n}</b>
+                  <span>{label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="signup" className="wrap">
+        <h2>Keep your favourites.</h2>
+        <p>Select the heart on any piece to save it to your account.</p>
+        <Link to="/wishlist" className="btn">
+          <span>My wishlist</span>
+        </Link>
       </section>
     </>
   );

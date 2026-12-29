@@ -22,7 +22,9 @@ import Verify from "./pages/Verify";
 
 const App = () => {
   const location = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [location.pathname, location.search]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname, location.search]);
   return (
     <>
       <ToastContainer />
