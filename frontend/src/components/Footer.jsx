@@ -14,7 +14,7 @@ export default function Footer() {
           </div>
           <div>
             <h4>Account</h4>
-            <Link to="/login">Sign in</Link>
+            <Link to="/account">My account</Link>
             <Link to="/orders">My orders</Link>
           </div>
           <div>

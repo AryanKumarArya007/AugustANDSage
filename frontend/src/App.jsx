@@ -1,3 +1,4 @@
+import Account from "./pages/Account"
 import React, { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
@@ -33,7 +34,7 @@ const App = () => {
           <Route path="/collection" element={<Collection />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/orders" element={<Orders />} />
+          <Route path="/account" element={<Account />} /><Route path="/orders" element={<Account><Orders /></Account>} />
           <Route path="/place-order" element={<PlaceOrder />} />
           <Route path="/product/:productId" element={<Product />} />
           <Route path="/verify" element={<Verify />} />

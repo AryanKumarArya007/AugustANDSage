@@ -1,3 +1,5 @@
+import {account} from '../controllers/accountController.js'
+import authUser from '../middleware/auth.js'
 import express from "express";
 import { loginUser,registerUser,adminLogin } from "../controllers/userController.js";  
 
@@ -8,4 +10,5 @@ userRouter.post('/login',loginUser);
 userRouter.post('/admin',adminLogin);
 
 
+userRouter.post('/account',authUser,account)
 export default userRouter;

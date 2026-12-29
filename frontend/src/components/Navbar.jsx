@@ -6,9 +6,9 @@ export default function Navbar() {
     getCartCount,
     navigate,
     setShowSearch,
-    token,
-    setToken,
-    setCartItems,
+
+
+
   } = useContext(ShopContext);
   return (
     <>
@@ -48,21 +48,7 @@ export default function Navbar() {
             >
               Search
             </button>
-            <Link to={token ? "/orders" : "/login"}>
-              {token ? "Orders" : "Sign in"}
-            </Link>
-            {token && (
-              <button
-                onClick={() => {
-                  setToken("");
-                  localStorage.removeItem("token");
-                  setCartItems({});
-                  navigate("/");
-                }}
-              >
-                Exit
-              </button>
-            )}
+            <Link to="/account">Account</Link>
             <Link to="/cart">Bag ({getCartCount()})</Link>
           </div>
         </div>

@@ -15,7 +15,7 @@ const ShopContextProvider = (props) => {
     const [cartItems, setCartItems] = useState({});
     const navigate = useNavigate();
     const [products, setProducts] = useState(catalog);
-    const [token, setToken] = useState('');
+    const [token, setToken] = useState(()=>localStorage.getItem('token')||'');
 
     //-----------------------------------------------------------------------
 
@@ -152,16 +152,32 @@ const ShopContextProvider = (props) => {
         if (backendUrl) getProductsData();
     }, []);
 
-    useEffect(() => {
-        if (!token && localStorage.getItem('token')) {
-            setToken(localStorage.getItem('token'));
-            getUserCart(localStorage.getItem('token'));
-        }
-    }, []);
 
-    //--------------------------------------------------------------------------
-
+const [profile,setProfile]=useState(null)
+const [accountError,setAccountError]=useState('')
+async function saveAccount(action,payload={}){
+try{
+const {data}=await axios.post(backendUrl+'/api/user/account',{action,...payload},{headers:{token}})
+if(!data.success)throw new Error(data.message)
+setProfile({...data.profile,token})
+return true
+}catch(e){toast.error(e.message);return false}
+}
+useEffect(()=>{
+setAccountError('')
+setProfile(null)
+if(!token)return
+let active=true
+axios.post(backendUrl+'/api/user/account',{action:'read'},{headers:{token}}).then(({data})=>{
+if(!active)return
+if(!data.success)throw new Error(data.message)
+setProfile({...data.profile,token})
+}).catch(e=>{if(active)setAccountError(e.message)})
+return ()=>{active=false}
+},[token,backendUrl])
+useEffect(()=>{if(token)getUserCart(token)},[])
     const value = {
+        profile:profile?.token===token?profile:null,saveAccount,accountError,
         products,
         currency,
         delivery_fee,

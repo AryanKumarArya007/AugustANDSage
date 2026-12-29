@@ -10,6 +10,7 @@ const authUser =async (req, res ,next) => {
     }
     try{
         const token_decode = jwt.verify(token,process.env.JWT_SECRET)
+        if (!token_decode?.id) return res.json({success:false,message:"Please sign in"})
         req.body.userId=token_decode.id
         next()
     }catch(error){
