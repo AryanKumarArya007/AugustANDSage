@@ -1,9 +1,27 @@
-import { useContext } from "react";
+import { useContext, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
 export default function Home() {
   const { products } = useContext(ShopContext);
+  const model = useRef(null);
+  useEffect(() => {
+    const photo = model.current;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    function lift() {
+      const progress = motion.matches
+        ? 0
+        : Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.6)));
+      photo.style.setProperty("--lift", progress);
+    }
+    lift();
+    window.addEventListener("scroll", lift, { passive: true });
+    motion.addEventListener("change", lift);
+    return () => {
+      window.removeEventListener("scroll", lift);
+      motion.removeEventListener("change", lift);
+    };
+  }, []);
   const featured = [
     ...products.filter((p) => p.bestseller),
     ...products.filter((p) => !p.bestseller),
@@ -29,7 +47,7 @@ export default function Home() {
             </div>
             <img
               className="model"
-              id="hm"
+              ref={model}
               src="/editorial/model.png"
               alt="A model walking in an oversized charcoal overcoat, wide trousers and white sneakers"
             />
@@ -37,11 +55,11 @@ export default function Home() {
 
           <div className="br" id="h2">
             <p>
-              Autumn
+              Made for
               <br />
-              collection
+              the in-between
               <br />
-              2026
+              hours.
             </p>
           </div>
 
@@ -88,11 +106,11 @@ export default function Home() {
       <section id="season">
         <div className="grid">
           <div className="copy">
-            <div className="kick lbl">New season</div>
+            <div className="kick lbl">After hours</div>
             <h2 className="">
-              New
+              Past
               <br />
-              vibes
+              sunset
             </h2>
             <p>
               Start with a crisp shirt. Add a soft knit or a roomy jacket as the
@@ -148,14 +166,14 @@ export default function Home() {
             <div>
               <div className="lbl">Lookbook</div>
               <h2 className="">
-                Autumn
+                Off
                 <br />
-                2026
+                duty
               </h2>
             </div>
             <p>
-              Long coats, loose tailoring and open collars. Three ways to wear
-              black through the change of season.
+              Long coats, loose tailoring and open collars. Four ways to wear
+              black from morning to midnight.
             </p>
           </div>
           <div className="lgrid">
@@ -192,7 +210,19 @@ export default function Home() {
                 />
               </div>
               <figcaption>
-                <span>03</span> Open collar, worn open
+                <span>03</span> Open collar, white tee
+              </figcaption>
+            </figure>
+            <figure className="lg-d">
+              <div className="ph">
+                <img
+                  src="/editorial/city.webp"
+                  alt="A tailored black blazer against sunlit concrete"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>04</span>Blazer, turned cuff
               </figcaption>
             </figure>
           </div>
@@ -205,7 +235,7 @@ export default function Home() {
             <h2>
               Three textures,
               <br />
-              one season.
+              one look.
             </h2>
             <p>
               Start with a smooth cotton shirt. Add the texture of a knit, then
@@ -253,27 +283,14 @@ export default function Home() {
           </figure>
           <div className="acopy">
             <div className="lbl mb-4">August &amp; Sage</div>
-            <h2>
-              The autumn
-              <br />
-              selection.
-            </h2>
+            <h2>Up close.</h2>
             <p>
-              From school-day jumpers to a dress for a late dinner, explore the
-              latest additions to our shop.
+              Look for the small things. The way a cuff turns back, the line of
+              a seam, the weight of a collar against your neck.
             </p>
-            <div className="acount">
-              {[
-                ["04", "Departments"],
-                ["26", "Categories"],
-                ["156", "New pieces"],
-              ].map(([n, label]) => (
-                <div key={label}>
-                  <b>{n}</b>
-                  <span>{label}</span>
-                </div>
-              ))}
-            </div>
+            <Link to="/about" className="btn-line">
+              Our story
+            </Link>
           </div>
         </div>
       </section>
