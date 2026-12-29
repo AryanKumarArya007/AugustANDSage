@@ -1,145 +1,203 @@
-import React from "react";
-import Hero from "../components/Hero";
-import LatestCollection from "../components/LatestCollection";
-import BestSeller from "../components/BestSeller";
-import OurPolicy from "../components/OurPolicy";
-import NewsletterBox from "../components/NewsletterBox";
-import { TypewriterEffect } from "../components/ui/TypewriterEffect";
-import { InfiniteMovingCards } from "../components/ui/InfiniteMovingCards";
-
-import linen1 from "../assets/linen1.jpg";
-import linen2 from "../assets/linen2.jpg";
-import linen3 from "../assets/linen3.jpg";
-import linen4 from "../assets/linen4.jpg";
-import linen5 from "../assets/linen5.jpg";
-import linen6 from "../assets/linen6.jpg";
-import linen7 from "../assets/linen7.jpg";
-import linen8 from "../assets/linen8.jpg";
-import linen9 from "../assets/linen9.jpg";
-import linen10 from "../assets/linen10.jpg";
-import linen11 from "../assets/linen11.jpg";
-import linen12 from "../assets/linen12.jpg";
-
-import {
-  DraggableCardBody,
-  DraggableCardContainer,
-} from "../components/DraggableCard/DraggableCard";
-
-const typewriterWords = [
-  { text: "Breezy ", className: "font-playfair" },
-  { text: "layers. ", className: "font-playfair" },
-  { text: "Clean ", className: "font-playfair" },
-  { text: "lines. ", className: "font-playfair" },
-  { text: "Linen, ", className: "font-playfair" },
-  { text: "reimagined.", className: "font-playfair" },
-];
-
-
-const items = [
-  { image: linen8, className: "absolute top-28 right-[25%] rotate-[-6deg]" },
-  { image: linen9, className: "absolute top-16 left-[15%] rotate-[3deg]" },
-
-  { image: linen11, className: "absolute top-36 left-[35%] rotate-[-4deg]" },
-  { image: linen12, className: "absolute top-20 right-[30%] rotate-[6deg]" },
-  { image: linen6, className: "absolute top-24 left-[45%] rotate-[-7deg]" },
-  { image: linen7, className: "absolute top-8 left-[30%] rotate-[4deg]" },
-  { image: linen1, className: "absolute top-10 left-[20%] rotate-[-5deg]" },
-  { image: linen2, className: "absolute top-40 left-[25%] rotate-[-7deg]" },
-  { image: linen3, className: "absolute top-5 left-[40%] rotate-[8deg]" },
-];
-
-const testimonials = [
-  {
-    quote:
-      "Wearing August&Sage makes me feel composed and intentional. The textures are light yet grounded — a balance I’ve never found elsewhere. It’s effortless elegance stitched with care.",
-    name: "Ira Malhotra",
-    title: "Mumbai",
-  },
-  {
-    quote:
-      "I didn’t think clothes could feel poetic until I wore August&Sage. Each piece seems to carry silence, calm, and a story waiting to be told. It’s wearable mindfulness.",
-    name: "Rehaan D’Souza",
-    title: "Goa",
-  },
-  {
-    quote:
-      "Every time I wear one of their shirts, someone asks me where it's from. That’s the power of intentional design — it doesn’t shout, it resonates. Timeless beauty, season after season.",
-    name: "Kavya Deshmukh",
-    title: "Pune",
-  },
-  {
-    quote:
-      "This isn’t just fashion — it’s presence. The way each garment falls, breathes, and feels… it’s like I’ve slowed down without losing momentum. Thank you, August&Sage.",
-    name: "Aditya Nair",
-    title: "Bangalore",
-  },
-  {
-    quote:
-      "There’s honesty in every fold, every line, every thread. I’ve never felt more like myself than when dressed in August&Sage. It’s more than a brand — it’s a feeling.",
-    name: "Leela Mathur",
-    title: "Udaipur",
-  },
-  {
-    quote:
-      "It’s become my go-to for slow mornings and golden hour strolls. Their pieces don’t just fit — they belong. This brand is living art.",
-    name: "Aryan Sehgal",
-    title: "New Delhi",
-  },
-  {
-    quote:
-      "Wearing August&Sage makes me stand still in the best way. It grounds me while lifting my style. Nothing loud — just deeply intentional.",
-    name: "Simran Kapadia",
-    title: "Jaipur",
-  },
-  {
-    quote:
-      "My wardrobe feels transformed. I’ve never owned clothes that breathe with me like this. Minimal design, maximum impact.",
-    name: "Rohan Gupta",
-    title: "Chandigarh",
-  },
-  {
-    quote:
-      "As someone who usually hates dressing up, August&Sage changed that. I feel composed, comfortable, and honestly — kind of cinematic. It’s like wearing the mood I want to live in.",
-    name: "Zara Menon",
-    title: "Kochi",
-  },
-  {
-    quote:
-      "The quality? Impeccable. The style? Subtle and striking. The experience? Pure gratitude. I don’t just wear these pieces — I cherish them.",
-    name: "Dev Arora",
-    title: "Lucknow",
-  },
-];
-
-
-const Home = () => {
+import { useContext } from "react";
+import { Link } from "react-router-dom";
+import { ShopContext } from "../context/ShopContext";
+import ProductItem from "../components/ProductItem";
+export default function Home() {
+  const { products } = useContext(ShopContext);
+  const featured = [
+    ...products.filter((p) => p.bestseller),
+    ...products.filter((p) => !p.bestseller),
+  ].slice(0, 8);
   return (
-    <div>
-      <Hero />
+    <>
+      <header id="hero">
+        <div className="wrap">
+          <div className="tl" id="h1">
+            <p>
+              Fashion
+              <br />
+              that moves
+              <br />
+              with you.
+            </p>
+            <div className="rule"></div>
+          </div>
 
-      <TypewriterEffect words={typewriterWords} />
-
-      <DraggableCardContainer className="relative flex min-h-[80vh] w-full items-center justify-center overflow-clip">
-        {items.map((item, index) => (
-          <DraggableCardBody key={index} className={item.className}>
+          <div className="stage">
+            <div className="word back" aria-hidden="true">
+              <b id="wb">AUGUST &amp; SAGE</b>
+            </div>
             <img
-              src={item.image}
-              alt={`linen${index + 1}`}
-              className="pointer-events-none relative z-10 w-[18rem] h-[30rem] object-cover border-[2px] border-gray-400 rounded-md"
+              className="model"
+              id="hm"
+              src="/editorial/model.png"
+              alt="A model walking in an oversized charcoal overcoat, wide trousers and white sneakers"
             />
-          </DraggableCardBody>
-        ))}
-      </DraggableCardContainer>
+          </div>
 
-      <LatestCollection />
-      <BestSeller />
-      <OurPolicy />
-      <NewsletterBox />
-      <div className="bg-neutral-50 dark:bg-transparent py-16">
-        <InfiniteMovingCards items={testimonials} />
-      </div>
-    </div>
+          <div className="br" id="h2">
+            <p>
+              Autumn
+              <br />
+              collection
+              <br />
+              2026
+            </p>
+          </div>
+
+          <div className="acts" id="h3">
+            <a href="/collection" className="btn">
+              <span>Shop the collection</span>
+            </a>
+            <a href="#shop" className="btn-line">
+              Explore new in
+            </a>
+          </div>
+        </div>
+      </header>
+      <section id="cats">
+        <div className="wrap row">
+          {[
+            ["Men", "men", "Shirts, jackets and everyday denim."],
+            ["Women", "women", "Soft knits and fluid dresses."],
+            [
+              "Accessories",
+              "tailoring",
+              "The finishing touches, from belts to bags.",
+            ],
+          ].map(([name, img, copy]) => (
+            <Link key={name} to={"/collection?department=" + name}>
+              <div className="ph">
+                <img
+                  src={"/editorial/cat-" + img + ".webp"}
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <h3>{name}</h3>
+                <p>{copy}</p>
+                <span className="go">
+                  Shop {name} <i>→</i>
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section id="season">
+        <div className="grid">
+          <div className="copy">
+            <div className="kick lbl">New season</div>
+            <h2 className="">
+              New
+              <br />
+              vibes
+            </h2>
+            <p>
+              Start with a crisp shirt. Add a soft knit or a roomy jacket as the
+              light fades.
+            </p>
+            <a href="#shop" className="btn">
+              <span>Explore the collection</span>
+            </a>
+          </div>
+          <div className="shot">
+            <img
+              id="seasonImg"
+              src="/editorial/season.webp"
+              alt="Model in a black open collar shirt, lit from one side"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="svc">
+        <div className="wrap row">
+          {[
+            ["Delivery", "Track your order from your account."],
+            ["Sizing", "Choose your size on each product page."],
+            ["Need help?", "Get in touch through Contact."],
+            ["Payment", "Pay online or on delivery."],
+          ].map(([h, p]) => (
+            <div key={h}>
+              <h4>{h}</h4>
+              <p>{p}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+      <section id="shop">
+        <div className="wrap">
+          <div className="hd">
+            <h2>Best of August &amp; Sage</h2>
+            <Link className="btn-line" to="/collection">
+              Shop all
+            </Link>
+          </div>
+          <div className="grid">
+            {featured.map((p) => (
+              <ProductItem key={p._id} {...p} id={p._id} />
+            ))}
+          </div>
+        </div>
+      </section>
+      <section id="look">
+        <div className="wrap">
+          <div className="lhd">
+            <div>
+              <div className="lbl">Lookbook</div>
+              <h2 className="">
+                Autumn
+                <br />
+                2026
+              </h2>
+            </div>
+            <p>
+              Long coats, loose tailoring and open collars. Three ways to wear
+              black through the change of season.
+            </p>
+          </div>
+          <div className="lgrid">
+            <figure className="lg-a">
+              <div className="ph">
+                <img
+                  src="/editorial/look1.webp"
+                  alt="Model against a concrete wall in the overcoat"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>01</span> Overcoat, wide trouser
+              </figcaption>
+            </figure>
+            <figure className="lg-b">
+              <div className="ph">
+                <img
+                  src="/editorial/look2.webp"
+                  alt="Two models seated on a concrete bench"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>02</span> Cable crew, overshirt
+              </figcaption>
+            </figure>
+            <figure className="lg-c">
+              <div className="ph">
+                <img
+                  src="/editorial/season.webp"
+                  alt="Portrait in the open collar shirt"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>
+                <span>03</span> Open collar, worn open
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </>
   );
-};
-
-export default Home;
+}
