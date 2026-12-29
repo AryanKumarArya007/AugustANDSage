@@ -1,3 +1,4 @@
+import Reviews from "../components/Reviews"
 import { useContext, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
@@ -104,7 +105,7 @@ function Details({ product: p }) {
               <dt>Product code</dt>
               <dd>{p._id.slice(-10).toUpperCase()}</dd>
             </dl>
-          </details>
+          </details><Reviews productId={p._id}/>
         </div>
       </div>
       {related.length > 0 && (

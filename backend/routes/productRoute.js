@@ -1,3 +1,5 @@
+import authUser from '../middleware/auth.js'
+import {listReviews,saveReview} from '../controllers/reviewController.js'
 import express from "express";
 import {listProducts, singleProduct, removeProduct, addProduct} from "../controllers/productController.js";
 import upload from "../middleware/multer.js";
@@ -13,4 +15,6 @@ productRouter.post('/remove' , adminAuth, removeProduct);
 productRouter.post('/single' ,singleProduct);
 productRouter.get('/list' ,listProducts);
 
+productRouter.get('/:productId/reviews', listReviews)
+productRouter.post('/:productId/reviews',authUser,saveReview)
 export default productRouter;
