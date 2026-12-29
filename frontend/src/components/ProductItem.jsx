@@ -1,21 +1,30 @@
-import React, { useContext } from 'react'
-import { Link } from 'react-router-dom'
-import { ShopContext } from '../context/ShopContext'
-
-const ProductItem = ({id,image,name,price}) => {
-
-    const {currency}=useContext(ShopContext)
+import { useContext } from "react";
+import { Link } from "react-router-dom";
+import { ShopContext } from "../context/ShopContext";
+export default function ProductItem({ id, image, name, price, brand }) {
+  const { currency } = useContext(ShopContext);
   return (
-    <Link className='text-gray-700 cursor-pointer' to={`/product/${id}`}>
-        <div className='overflow-hidden'>
-            <img className='hover:scale-110 transition ease-in-out' src={image[0]} alt="" />
-
+    <article className="relative">
+      <Link className="block group" to={"/product/" + id}>
+        <div className="overflow-hidden bg-black/5">
+          <img
+            loading="lazy"
+            width="800"
+            height="1200"
+            className="aspect-[2/3] object-cover w-full group-hover:scale-105 transition duration-500"
+            src={image[0]}
+            alt={name}
+          />
         </div>
-        <p className='pt-3 pb-1 text-sm' >{name}</p>
-        <p className='text-sm font-medium' >{currency}{price}</p>
-      
-    </Link>
-  )
+        <div className="lbl mt-4 text-stone-600">
+          {brand || "August & Sage"}
+        </div>
+        <h3 className="text-sm mt-2">{name}</h3>
+        <p className="text-sm font-semibold">
+          {currency}
+          {price.toLocaleString("en-IN")}
+        </p>
+      </Link>
+    </article>
+  );
 }
-
-export default ProductItem

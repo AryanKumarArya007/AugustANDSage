@@ -1,3 +1,4 @@
+import catalog from '../assets/catalog.json'
 import { createContext, useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom";
@@ -13,7 +14,7 @@ const ShopContextProvider = (props) => {
     const [showSearch, setShowSearch] = useState(false);
     const [cartItems, setCartItems] = useState({});
     const navigate = useNavigate();
-    const [products, setProducts] = useState([]);
+    const [products, setProducts] = useState(catalog);
     const [token, setToken] = useState('');
 
     //-----------------------------------------------------------------------
@@ -119,7 +120,7 @@ const ShopContextProvider = (props) => {
         try {
             const response = await axios.get(backendUrl + '/api/product/list');
             if (response.data.success) {
-                setProducts(response.data.products);
+                setProducts([...response.data.products, ...catalog]);
             } else {
                 toast.error(response.data.message);
             }
@@ -148,7 +149,7 @@ const ShopContextProvider = (props) => {
     //------------------------------------------------------------------------
 
     useEffect(() => {
-        getProductsData();
+        if (backendUrl) getProductsData();
     }, []);
 
     useEffect(() => {

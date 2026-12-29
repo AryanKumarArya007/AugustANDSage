@@ -1,0 +1,36 @@
+{
+  "Women": [
+    "Cardigans & Sweaters",
+    "Dresses",
+    "Jeans",
+    "Shirts & Blouses",
+    "Sneakers",
+    "Tops",
+    "Trousers"
+  ],
+  "Kids": [
+    "Dresses",
+    "Jackets",
+    "Jeans",
+    "Shorts & Sets",
+    "Sweaters & Sweatshirts",
+    "T-Shirts & Shirts"
+  ],
+  "Men": [
+    "Hoodies",
+    "Jackets",
+    "Jeans",
+    "Shirts",
+    "Sweaters",
+    "T-Shirts & Polos",
+    "Trousers"
+  ],
+  "Accessories": [
+    "Bags",
+    "Belts",
+    "Fragrances",
+    "Jewellery",
+    "Sneakers",
+    "Sunglasses"
+  ]
+}

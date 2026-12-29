@@ -1,3 +1,4 @@
+import categories from '../categories.json'
 import React, { useState } from 'react'
 import {assets} from "../assets/assets"
 import axios from "axios"
@@ -15,7 +16,7 @@ const Add = ({token}) => {
     const [description, setDescription]=useState("")
     const [price, setPrice]=useState("")
     const [category, setCategory]=useState("Men")
-    const [subCategory, setSubCategory]=useState("Topwear")
+    const [subCategory, setSubCategory]=useState(categories.Men[0])
     const [bestseller, setBestseller]=useState(false)
     const [sizes, setSizes]=useState([])
     
@@ -34,7 +35,7 @@ const Add = ({token}) => {
             formData.append("category",category)
             formData.append("subCategory",subCategory)
             formData.append("bestseller",bestseller)
-            formData.append("sizes",JSON.stringify(sizes))
+            formData.append("sizes",JSON.stringify(sizes.map(s=>s.trim()).filter(Boolean)))
 
           image1  && formData.append("image1",image1)
           image2  && formData.append("image2",image2)
@@ -102,22 +103,18 @@ const Add = ({token}) => {
         <div className='flex flex-col sm:flex-row gap-2 w-full sm:gap-8'>
             <div>
                 <p  className='mb-2'>Category</p>
-                <select onChange={(e)=>setCategory(e.target.value)}  className='w-full px-3 py-2'>
+                <select onChange={(e)=>{setCategory(e.target.value);setSubCategory(categories[e.target.value][0]);setSizes([])}}  className='w-full px-3 py-2'>
                     <option value="Men">Men</option>
                     <option value="Women">Women</option>
-                    <option value="Kids">Kids</option>
+                    <option value="Kids">Kids</option><option>Accessories</option>
 
                 </select>
             </div>
 
             <div>
                 <p className='mb-2'>SubCategory</p>
-                <select onChange={(e)=>setSubCategory(e.target.value)} className='w-full px-3 py-2'>
-                    <option value="Topwear">Topwear</option>
-                    <option value="Bottomwear">Bottomwear</option>
-                    <option value="Winterwear">Winterwear</option>
-
-                </select>
+                <select value={subCategory} onChange={(e)=>setSubCategory(e.target.value)} className='w-full px-3 py-2'>
+                    {categories[category].map(c=><option key={c}>{c}</option>)} </select>
             </div>
             <div>
                 <p className='mb-2'>Product Price (₹)</p>
@@ -126,33 +123,8 @@ const Add = ({token}) => {
         </div>
 
         <div>
-            <p> Product Sizes</p>
-                <div  className='flex gap-3'>
-                    <div onClick={() => setSizes(prev => prev.includes("S") ? prev.filter(item => item !== "S") : [...prev, "S"])}>
-                     <p className={`${sizes.includes("S") ? "bg-pink-200":"bg-slate-200"} px-3 py-1 cursor-pointer`}>S</p>
-                    </div>
-
-                    <div onClick={() => setSizes(prev => prev.includes("M") ? prev.filter(item => item !== "M") : [...prev, "M"])}>
-                        <p className={`${sizes.includes("M") ? "bg-pink-200":"bg-slate-200"} px-3 py-1 cursor-pointer`}>M</p>
-                    </div>
-
-                    <div onClick={() => setSizes(prev => prev.includes("L") ? prev.filter(item => item !== "L") : [...prev, "L"])}>
-                        <p className={`${sizes.includes("L") ? "bg-pink-200":"bg-slate-200"} px-3 py-1 cursor-pointer`}>L</p>
-                    </div>
-
-                    <div onClick={() => setSizes(prev => prev.includes("XL") ? prev.filter(item => item !== "XL") : [...prev, "XL"])}>
-                        <p className={`${sizes.includes("XL") ? "bg-pink-200":"bg-slate-200"} px-3 py-1 cursor-pointer`}>XL</p>
-                    </div>
-
-                    <div onClick={() => setSizes(prev => prev.includes("XXL") ? prev.filter(item => item !== "XXL") : [...prev, "XXL"])}>
-                        <p className={`${sizes.includes("XXL") ? "bg-pink-200":"bg-slate-200"} px-3 py-1 cursor-pointer`}>XXL</p>
-                    </div>
-
-                </div>
-            
-        </div>
-
-        <div className='flex gap-2 mt-2'>
+            <label>Product sizes, separated by commas<input required className="block w-full p-2" placeholder="S, M, L or One size" value={sizes.join(',')} onChange={e=>setSizes(e.target.value.split(','))}/></label></div>
+<div className='flex gap-2 mt-2'>
             <input onChange={()=>setBestseller(prev => !prev)} checked={bestseller} type='checkbox' id='bestseller' />
             <label className='cursor-pointer' htmlFor='bestseller' >Add to Bestseller</label>
         </div>
