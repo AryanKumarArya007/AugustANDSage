@@ -2,6 +2,13 @@ import {v2 as cloudinary} from "cloudinary";
 import productModel from "../models/productModel.js";
 
 
+// Preserve the original records and past orders while presenting the INR catalog.
+export function storefrontProduct(product) {
+  if (!product) return product;
+  const price = product.price < 100 ? product.price * 100 - 1 : product.price;
+  return { ...product, price: Math.min(3000, Math.max(800, price)) };
+}
+
 //function for adding product
 const addProduct = async (req, res) => {
   try {
@@ -14,6 +21,9 @@ const addProduct = async (req, res) => {
       sizes,
       bestseller,
     } = req.body;
+    if (!Number.isFinite(Number(price)) || Number(price)<800 || Number(price)>3000) {
+      return res.json({success:false,message:"Enter a price from ₹800 to ₹3,000"})
+    }
     const image1 =req.files.image1 && req.files.image1[0];
     const image2 =req.files.image2 && req.files.image2[0];
     const image3 =req.files.image3 && req.files.image3[0];
@@ -57,7 +67,7 @@ const addProduct = async (req, res) => {
 //function for listing product------------------------------------------------------
 const listProducts = async (req, res) => {
   try {
-    const products=await productModel.find({});
+    const products=(await productModel.find({}).lean()).map(storefrontProduct);
     res.json({success:true,products})
   }catch(error){
      console.log(error);
@@ -80,7 +90,7 @@ const removeProduct = async (req, res) => {
 const singleProduct = async (req, res) => {
   try{
     const {productId}=req.body
-    const product=await productModel.findById(productId)
+    const product=storefrontProduct(await productModel.findById(productId).lean())
     res.json({success:true,product})
  }catch(error){
   console.log(error);

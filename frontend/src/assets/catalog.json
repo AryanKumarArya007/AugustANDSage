@@ -17,7 +17,6 @@
     "description": "Keep the silhouette long with matching trousers and a narrow belt.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -38,7 +37,6 @@
     "description": "A cropped jacket leaves the wide black leg in full view.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -59,7 +57,6 @@
     "description": "The textured peplum stands away from a slim pencil skirt.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -80,7 +77,6 @@
     "description": "Pair the crinkled button front with a smooth satin skirt.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -101,7 +97,6 @@
     "description": "Wear the flared hem over a pointed boot.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -122,7 +117,6 @@
     "description": "Pick up the pink with a small bag or a striped sock.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -142,7 +136,6 @@
     "description": "A brushed inner face adds warmth under a denim jacket.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -162,12 +155,11 @@
     "description": "A bow and rounded skirt give this dress its party shape.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": true
   },
   {
     "url": "https://image.hm.com/assets/hm/04/4c/044c9e2cda1419f661e021870f9f459556874a2a.jpg?imwidth=1536",
-    "price": 399,
+    "price": 849,
     "image": [
       "/catalog/044c9e2cda1419f661e021870f9f459556874a2a.webp"
     ],
@@ -182,7 +174,6 @@
     "description": "Try the colourful graphic with plain dark shorts.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -202,7 +193,6 @@
     "description": "Room through the leg gives this dark denim a curved outline.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -222,7 +212,6 @@
     "description": "Team colours run from the red jersey to the green shorts.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -242,7 +231,6 @@
     "description": "Contrast panels emphasise the thick teddy texture.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -263,7 +251,6 @@
     "description": "Raised floral detail catches the light against the black midi silhouette.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": true
   },
   {
@@ -285,7 +272,6 @@
     "description": "Pair the subtle pink pattern with charcoal trousers.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -306,7 +292,6 @@
     "description": "Layer the pale grey tee beneath a navy chore jacket.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -328,11 +313,10 @@
     "description": "Pair the washed grey leg with black leather shoes.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4199,
+    "price": 2999,
     "name": "Speed Garage Faux Leather Oversized Jacket - Black",
     "sizes": [
       "S",
@@ -348,7 +332,6 @@
     "description": "Wear the garage graphics with a plain base layer.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -369,12 +352,11 @@
     "description": "Purple blossom graphics work best with quiet black denim.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
     "price": 1999,
-    "name": "Snitch Club Box Fit Printed Sweater - Off White",
+    "name": "Ivory ribbed crewneck sweater",
     "sizes": [
       "XS",
       "S",
@@ -383,19 +365,17 @@
       "XL",
       "XXL"
     ],
-    "source": "https://www.snitch.co.in/products/box-fit-printed-sweater-4sw0052-02",
     "image": [
       "/catalog/1_449b1216-8389-42fc-9274-aea3ee15f72a.webp"
     ],
     "_id": "as-1_449b1216-8389-42fc-9274-aea3ee15f72a",
-    "description": "The boxy club knit falls neatly over straight jeans.",
+    "description": "A soft ivory rib and a round neckline frame the collar of a striped shirt.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4380,
+    "price": 2999,
     "name": "Red Low Top Sneaker",
     "sizes": [
       "7.5",
@@ -412,7 +392,6 @@
     "description": "A white sole sets off the vivid red upper.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": true
   },
   {
@@ -421,7 +400,6 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/black-classic-backpack-bp0029-02",
     "image": [
       "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a.webp"
     ],
@@ -429,7 +407,6 @@
     "description": "Use the upright backpack for a daily commute.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": true
   },
   {
@@ -448,7 +425,6 @@
     "description": "A dark buckle blends into a black waistband.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -465,16 +441,14 @@
     "description": "Dark green lenses lend colour to the broad square frame.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "AURORA",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/aurora-4mfsr0935",
     "image": [
       "/catalog/4MFSR093521copy_7747ea0b-6b2c-4579-8564-04b217797dd1.webp"
     ],
@@ -482,7 +456,6 @@
     "description": "Choose Aurora for the morning slot in a fragrance rotation.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -499,7 +472,6 @@
     "description": "Wear the silver chain just above a crew neckline.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -519,7 +491,6 @@
     "description": "A navy stretch trouser pairs with a pale blue shirt.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -540,7 +511,6 @@
     "description": "Leave the top button open over a crisp white collar.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -561,7 +531,6 @@
     "description": "Tuck a white shirt into the high rise and add a slim belt.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -582,7 +551,6 @@
     "description": "Slip the lace edge under the lapel of a tailored blazer.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": true
   },
   {
@@ -603,7 +571,6 @@
     "description": "The fitted shape sits neatly under a cropped cardigan.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -624,7 +591,6 @@
     "description": "A compact tee offsets the fuller leg of these black sweats.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -645,7 +611,6 @@
     "description": "Pair the dark panels with black track trousers.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -665,7 +630,6 @@
     "description": "Wear the coordinated pieces together or mix the joggers with a white tee.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -685,12 +649,11 @@
     "description": "The contrast collar frames the softly gathered skirt.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/1b/ba/1bba9e38212cd0b84edfe775b97646d3ecd764ef.jpg?imwidth=1536",
-    "price": 399,
+    "price": 849,
     "image": [
       "/catalog/1bba9e38212cd0b84edfe775b97646d3ecd764ef.webp"
     ],
@@ -705,7 +668,6 @@
     "description": "A red stripe brings colour to a pair of blue jeans.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -725,7 +687,6 @@
     "description": "The lighter wash works well with a navy sweatshirt.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -745,7 +706,6 @@
     "description": "Wear the matching print together or swap in a plain tee.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -765,7 +725,6 @@
     "description": "A red baseball shape works over a simple white tee.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -786,7 +745,6 @@
     "description": "Soft folds draw the burgundy fabric across the waist.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": false
   },
   {
@@ -808,7 +766,6 @@
     "description": "Light brown tones soften a dark tailored suit.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": true
   },
   {
@@ -829,7 +786,6 @@
     "description": "Try maroon against light blue jeans and white trainers.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -850,11 +806,10 @@
     "description": "An ice blue wash keeps a heavier sweatshirt looking light.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3999,
+    "price": 2799,
     "name": "Motor Sport Faux Leather Oversized Jacket - Black",
     "sizes": [
       "S",
@@ -870,7 +825,6 @@
     "description": "A racing stripe gives this roomy jacket a strong horizontal line.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -891,12 +845,11 @@
     "description": "Wear the olive print with light canvas trousers.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
     "price": 1999,
-    "name": "Snitch Club Box Fit Printed Sweater - Black",
+    "name": "Black ribbed crewneck sweater",
     "sizes": [
       "XS",
       "S",
@@ -905,19 +858,17 @@
       "XL",
       "XXL"
     ],
-    "source": "https://www.snitch.co.in/products/box-fit-printed-sweater-4sw0052-01",
     "image": [
       "/catalog/1_0418b4bb-0010-484f-87a5-0fae89630089.webp"
     ],
     "_id": "as-1_0418b4bb-0010-484f-87a5-0fae89630089",
-    "description": "Balance the dark graphic knit with pale trousers.",
+    "description": "Deep black ribs run from shoulder to hem. Wear it over a white tee with straight jeans.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3299,
+    "price": 2499,
     "name": "Green Solid Perforations Sneakers",
     "sizes": [
       "11",
@@ -935,7 +886,6 @@
     "description": "Green panels add colour to a neutral pair of chinos.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -944,15 +894,13 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/rust-sling-back-copy",
     "image": [
       "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0.webp"
     ],
     "_id": "as-1_e387a68a-9db3-48fd-9996-c744f06c16a0",
-    "description": "Keep small essentials close in a compact diagonal silhouette.",
+    "description": "A long strap keeps the small zip case close while leaving your hands free.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -973,7 +921,6 @@
     "description": "Pair this formal belt with polished office shoes.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -982,7 +929,6 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/green-oversized-sunglasses-sn0079",
     "image": [
       "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2.webp"
     ],
@@ -990,16 +936,14 @@
     "description": "An oversized green silhouette works with a sharp white collar.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "URBANE",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/urbane-4mfsr0934",
     "image": [
       "/catalog/4MFSR09346copy.webp"
     ],
@@ -1007,11 +951,10 @@
     "description": "Keep Urbane on the dresser alongside a weekday watch.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 720,
+    "price": 849,
     "name": "Cuban SS Chain - Stainless Steel",
     "sizes": [
       "One size"
@@ -1024,7 +967,6 @@
     "description": "Broad Cuban links stand out against a plain dark tee.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1044,7 +986,6 @@
     "description": "Contrast this grey regular cut with a black polo.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1065,7 +1006,6 @@
     "description": "Balance the soft pink knit with pale, washed denim.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": true
   },
   {
@@ -1086,7 +1026,6 @@
     "description": "Wear this dark straight cut with a soft grey wrap.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1107,7 +1046,6 @@
     "description": "Match the fine horizontal stripes with solid indigo denim.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1128,7 +1066,6 @@
     "description": "Leave the scarf collar loose against dark denim.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1149,7 +1086,6 @@
     "description": "Keep the wide line going with a long open overshirt.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1170,7 +1106,6 @@
     "description": "Let the blue side stripes stand out under cuffed jeans.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1190,7 +1125,6 @@
     "description": "The printed top and contrasting leggings make a ready-to-wear pair.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1210,7 +1144,6 @@
     "description": "Pair the embroidered piqué with white socks and canvas shoes.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1230,7 +1163,6 @@
     "description": "The bow tie finishes the shirt for special occasions.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1250,7 +1182,6 @@
     "description": "Wear the relaxed cut under an open checked shirt.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1270,7 +1201,6 @@
     "description": "The pale stripes pair easily with white football socks.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1290,12 +1220,11 @@
     "description": "Quilted navy layers easily with dark school trousers.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://static.zara.net/assets/public/6d9b/2e5c/73bb4789a02b/df4abca8cb46/09080683505-p/09080683505-p.jpg?ts=1797264980103&w=484",
-    "price": 3950,
+    "price": 2799,
     "image": [
       "/catalog/09080683505-p.webp"
     ],
@@ -1311,7 +1240,6 @@
     "description": "The khaki finish lends structure to a clean midi line.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": false
   },
   {
@@ -1333,7 +1261,6 @@
     "description": "The tonal navy pattern works with a stone chino.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1354,7 +1281,6 @@
     "description": "The cream base sits well under an olive overshirt.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1375,11 +1301,10 @@
     "description": "Add a loose tee to the easy fit of this blue denim.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4399,
+    "price": 2999,
     "name": "Athletic Union Embroidered Oversized Varsity Jacket - Green",
     "sizes": [
       "S",
@@ -1395,7 +1320,6 @@
     "description": "Green and cream varsity panels frame a simple tee.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1407,7 +1331,6 @@
       "5XL",
       "6XL"
     ],
-    "source": "https://www.snitch.co.in/products/hooded-textured-regular-fit-hoodie-4bhd0001-09",
     "image": [
       "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69.webp"
     ],
@@ -1415,7 +1338,6 @@
     "description": "A generous black hoodie pairs with a washed denim jacket.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1435,11 +1357,10 @@
     "description": "Pick up the green in the print with an olive cap.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3299,
+    "price": 2499,
     "name": "Beige Solid Perforations Sneakers",
     "sizes": [
       "11",
@@ -1457,7 +1378,6 @@
     "description": "Perforated detailing breaks up the soft beige upper.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1466,7 +1386,6 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/black-hybrid-duffle-backpack-bp0012-01",
     "image": [
       "/catalog/BP0012-01.webp"
     ],
@@ -1474,7 +1393,6 @@
     "description": "Switch between a shoulder carry and backpack styling for travel.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1496,7 +1414,6 @@
     "description": "The smooth leather sits neatly against tailored wool.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1513,16 +1430,14 @@
     "description": "Round lenses soften the lines of a boxy jacket.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "ILLUSION",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/illusion-4mfsr0933",
     "image": [
       "/catalog/4MFSR09335copy.webp"
     ],
@@ -1530,11 +1445,10 @@
     "description": "Pair Illusion with a simple evening routine before heading out.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 799,
+    "price": 899,
     "name": "Rattle Square Chain - Silver",
     "sizes": [
       "One size"
@@ -1547,7 +1461,6 @@
     "description": "Square links add a geometric line to an open collar.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1567,7 +1480,6 @@
     "description": "Choose a narrow belt to finish the black stretch waistband.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1588,7 +1500,6 @@
     "description": "Let the contrast collar sit outside a navy jacket.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1609,7 +1520,6 @@
     "description": "Roll the hems once to show off a low trainer.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1630,7 +1540,6 @@
     "description": "Wear the lace detail with a simple chain and straight trousers.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1651,7 +1560,6 @@
     "description": "A pale Oxford works open over a ribbed vest.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1672,7 +1580,6 @@
     "description": "Try the grey joggers with a matching sweatshirt and white trainers.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1693,7 +1600,6 @@
     "description": "Wear the deep red with charcoal tailoring.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1713,7 +1619,6 @@
     "description": "Pick a colour from the stripes for a matching beanie.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1733,7 +1638,6 @@
     "description": "The crochet look adds texture to the bright yellow silhouette.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1753,7 +1657,6 @@
     "description": "Rotate the five cotton tees under a favourite overshirt.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1773,7 +1676,6 @@
     "description": "A loose leg leaves room for high-top trainers.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1793,7 +1695,6 @@
     "description": "A matching denim shirt and shorts make a coordinated summer outfit.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -1813,12 +1714,11 @@
     "description": "Pair this green quilted jacket with light wash jeans.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://static.zara.net/assets/public/51af/4de8/99ae427884ef/bf5ffc31d601/03067306251-p/03067306251-p.jpg?ts=1797259838086&w=484",
-    "price": 3950,
+    "price": 2799,
     "image": [
       "/catalog/03067306251-p.webp"
     ],
@@ -1834,7 +1734,6 @@
     "description": "Pleated sleeves frame this short oyster-white dress.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": false
   },
   {
@@ -1856,7 +1755,6 @@
     "description": "Let the white texture show beneath a plain blazer.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1877,7 +1775,6 @@
     "description": "Black on black keeps the outline of a relaxed trouser clean.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1898,11 +1795,10 @@
     "description": "A straight black leg sits cleanly over a low sneaker.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3699,
+    "price": 2799,
     "name": "Warhound Embroidered Oversized Varsity Jacket - Blue",
     "sizes": [
       "S",
@@ -1918,7 +1814,6 @@
     "description": "The back embroidery stands out above dark straight jeans.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": true
   },
   {
@@ -1930,7 +1825,6 @@
       "5XL",
       "6XL"
     ],
-    "source": "https://www.snitch.co.in/products/hooded-textured-regular-fit-hoodie-4bhd0001-08",
     "image": [
       "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5.webp"
     ],
@@ -1938,7 +1832,6 @@
     "description": "Off-white brightens the neckline under a dark coat.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -1958,11 +1851,10 @@
     "description": "Muted bands of colour work with simple charcoal denim.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3099,
+    "price": 2499,
     "name": "White Solid Sneakers",
     "sizes": [
       "6",
@@ -1972,7 +1864,6 @@
       "11",
       "9"
     ],
-    "source": "https://www.snitch.co.in/products/white-solid-sneakers-4msh0126-02",
     "image": [
       "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5.webp"
     ],
@@ -1980,24 +1871,21 @@
     "description": "A white trainer keeps dark denim looking crisp.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
     "price": 2629,
-    "name": "Black Taiga Backpack",
+    "name": "Black Rolltop Backpack",
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/black-taiga-backpack-bp0011-01",
     "image": [
       "/catalog/BAG914.webp"
     ],
     "_id": "as-BAG914",
-    "description": "A structured black front pairs with a clean overcoat.",
+    "description": "A folded top and a single strap give the tall silhouette a clean finish.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2016,7 +1904,6 @@
     "description": "Make the broad metal buckle the focus of a tucked shirt.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2033,16 +1920,14 @@
     "description": "Gradient brown tones pair with a tan knit.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "MARINA",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/marina-4msfr0932",
     "image": [
       "/catalog/4MFSR09325copy.webp"
     ],
@@ -2050,11 +1935,10 @@
     "description": "Make Marina the finishing touch after a change into fresh linen.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 799,
+    "price": 899,
     "name": "Twistbar Chain - Stainless Steel",
     "sizes": [
       "One size"
@@ -2067,7 +1951,6 @@
     "description": "A twisted profile catches the light as the chain moves.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2087,7 +1970,6 @@
     "description": "The warm khaki shade works with a dark green knit.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2108,7 +1990,6 @@
     "description": "Wear the deep green loose over chocolate brown trousers.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2129,7 +2010,6 @@
     "description": "A fitted tee balances the sweep of the flared hem.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2150,7 +2030,6 @@
     "description": "A cut-out breaks up the clean line of this structured top.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2171,7 +2050,6 @@
     "description": "Frame the V-neck with a fine pendant.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2192,7 +2070,6 @@
     "description": "A short denim jacket gives these sweats a firmer outline.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2213,7 +2090,6 @@
     "description": "Try these lace-ups with faded denim and a dark knit.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2233,7 +2109,6 @@
     "description": "A small chest motif breaks up the bold navy stripes.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2253,12 +2128,11 @@
     "description": "Slip leggings underneath the long printed sweatshirt shape.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/c9/9c/c99cdec89ed5d26ac87046677ad5c182b35e1aa1.jpg?imwidth=1536",
-    "price": 399,
+    "price": 849,
     "image": [
       "/catalog/c99cdec89ed5d26ac87046677ad5c182b35e1aa1.webp"
     ],
@@ -2273,7 +2147,6 @@
     "description": "Match the all-over red print with plain navy joggers.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2293,7 +2166,6 @@
     "description": "Contrast the black wash with a bright hoodie.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2313,7 +2185,6 @@
     "description": "The sleeveless top leaves arms free for warm afternoons.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2333,12 +2204,11 @@
     "description": "A playful print covers the water-resistant shell.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://static.zara.net/assets/public/2821/2fcb/1d8543f89a64/d3c8f1f4b91e/07827777700-p/07827777700-p.jpg?ts=1797259838313&w=484",
-    "price": 3950,
+    "price": 2799,
     "image": [
       "/catalog/07827777700-p.webp"
     ],
@@ -2354,7 +2224,6 @@
     "description": "Pair the deep brown mini with a flat knee-high boot.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": false
   },
   {
@@ -2366,7 +2235,6 @@
       "3XL",
       "5XL"
     ],
-    "source": "https://www.snitch.co.in/products/black-regular-fit-plus-size-shirt-4mbgss1016-01",
     "image": [
       "/catalog/4MBGSS1016-01-3XL44.webp"
     ],
@@ -2374,7 +2242,6 @@
     "description": "Wear the roomier black cut open over a white vest.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2395,7 +2262,6 @@
     "description": "Match the mustard collar with dark blue denim.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2417,11 +2283,10 @@
     "description": "Wear the faded blue with a striped cotton shirt.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4399,
+    "price": 2999,
     "name": "Athletic Division Embroidered Oversized Varsity Jacket - Maroon",
     "sizes": [
       "S",
@@ -2437,7 +2302,6 @@
     "description": "Pair maroon sleeves with a cream hoodie.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2449,7 +2313,6 @@
       "5XL",
       "6XL"
     ],
-    "source": "https://www.snitch.co.in/products/hooded-textured-regular-fit-hoodie-4bhd0001-06",
     "image": [
       "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd.webp"
     ],
@@ -2457,7 +2320,6 @@
     "description": "Use this red layer as the colour in a grey outfit.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2477,11 +2339,10 @@
     "description": "The maroon pattern pairs with a plain white collar.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4599,
+    "price": 2999,
     "name": "Black Solid Sneakers",
     "sizes": [
       "5",
@@ -2500,7 +2361,6 @@
     "description": "The tonal black finish works with a tapered trouser.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2509,7 +2369,6 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/black-travel-duffle-bag-bp0027-01",
     "image": [
       "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec.webp"
     ],
@@ -2517,7 +2376,6 @@
     "description": "Carry the duffle by its short handles for a weekend away.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2538,7 +2396,6 @@
     "description": "A textured surface adds depth to dark denim.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2555,16 +2412,14 @@
     "description": "Blue square lenses bring a cool accent to warm neutrals.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "SATURN",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/venus-copy",
     "image": [
       "/catalog/1_59ed2a3e-cea0-48b8-84ae-5ec020648e7e.webp"
     ],
@@ -2572,11 +2427,10 @@
     "description": "Set Saturn aside for a late dinner and a dark jacket.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 799,
+    "price": 899,
     "name": "Divine Skull Cross Chain - Silver",
     "sizes": [
       "One size"
@@ -2589,7 +2443,6 @@
     "description": "Let the cross pendant fall over a plain sweatshirt.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2610,7 +2463,6 @@
     "description": "A slim black leg gives a clean break over loafers.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2631,7 +2483,6 @@
     "description": "Pair this light knit with a dark shoulder bag and checked trousers.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2652,12 +2503,11 @@
     "description": "Try a short zip jacket above the curved barrel leg.",
     "category": "Women",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/e9/60/e960b616247f1a318bd6fbcc431af37003f27a0b.jpg?imwidth=1536",
-    "price": 699,
+    "price": 849,
     "image": [
       "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b.webp"
     ],
@@ -2673,7 +2523,6 @@
     "description": "Let the bright red lift a pair of stone shorts.",
     "category": "Women",
     "subCategory": "Tops",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2694,7 +2543,6 @@
     "description": "Tuck the slim pink shirt into high-waisted black trousers.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2715,7 +2563,6 @@
     "description": "Follow the front crease with a tucked shirt and loafers.",
     "category": "Women",
     "subCategory": "Trousers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2736,7 +2583,6 @@
     "description": "The pale uppers pair well with warm tan chinos.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2756,12 +2602,11 @@
     "description": "The chenille texture stands out against smooth cotton trousers.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/04/8b/048ba302b2819e32a8aa83282e9be0510ca84dc3.jpg?imwidth=1536",
-    "price": 499,
+    "price": 849,
     "image": [
       "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3.webp"
     ],
@@ -2776,12 +2621,11 @@
     "description": "A scattered print covers this sleeveless cotton dress.",
     "category": "Kids",
     "subCategory": "Dresses",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/11/5c/115cedf4733cc82e44a11c7d48f8fd0f027fd4b1.jpg?imwidth=1536",
-    "price": 399,
+    "price": 849,
     "image": [
       "/catalog/115cedf4733cc82e44a11c7d48f8fd0f027fd4b1.webp"
     ],
@@ -2796,7 +2640,6 @@
     "description": "A bright front graphic pairs with relaxed denim.",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2816,7 +2659,6 @@
     "description": "Stretch denim gives this narrow cut extra give.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2836,7 +2678,6 @@
     "description": "Three jersey pairs give printed and plain options for the week.",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
@@ -2856,12 +2697,11 @@
     "description": "The deep pile makes a soft top layer over a cotton tee.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "brand": "H&M",
     "bestseller": false
   },
   {
     "url": "https://static.zara.net/assets/public/2fd9/956b/6ce04f6a90d1/5cc3f1628f5f/02298051800-a4/02298051800-a4.jpg?ts=1796142744947&w=687",
-    "price": 3950,
+    "price": 2799,
     "image": [
       "/catalog/02298051800-a4.webp"
     ],
@@ -2877,7 +2717,6 @@
     "description": "A narrow strap and low back keep the satin silhouette simple.",
     "category": "Women",
     "subCategory": "Dresses",
-    "brand": "Zara",
     "bestseller": false
   },
   {
@@ -2899,7 +2738,6 @@
     "description": "A lilac collar adds colour under a grey crew neck.",
     "category": "Men",
     "subCategory": "Shirts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2920,7 +2758,6 @@
     "description": "A white polo sharpens a pair of drawstring trousers.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2942,11 +2779,10 @@
     "description": "A sand tone offers a light base for dark knitwear.",
     "category": "Men",
     "subCategory": "Jeans",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 4199,
+    "price": 2999,
     "name": "Athletic Embroidered Oversized Varsity Jacket - Black",
     "sizes": [
       "S",
@@ -2962,7 +2798,6 @@
     "description": "A black varsity shape makes an easy outer layer over grey sweats.",
     "category": "Men",
     "subCategory": "Jackets",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2974,7 +2809,6 @@
       "5XL",
       "6XL"
     ],
-    "source": "https://www.snitch.co.in/products/hooded-textured-regular-fit-hoodie-4bhd0001-05",
     "image": [
       "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e.webp"
     ],
@@ -2982,7 +2816,6 @@
     "description": "A deep green hood sits well over a checked overshirt.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -2994,7 +2827,6 @@
       "5XL",
       "6XL"
     ],
-    "source": "https://www.snitch.co.in/products/regular-fit-zip-collar-ribbed-zipper-sweater-4bsw0003-02",
     "image": [
       "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553.webp"
     ],
@@ -3002,11 +2834,10 @@
     "description": "Wear the blue zip neck slightly open over a tee.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 3299,
+    "price": 2499,
     "name": "Beige Solid Sneakers",
     "sizes": [
       "8",
@@ -3024,7 +2855,6 @@
     "description": "Wear the beige low profile with cropped blue jeans.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -3033,7 +2863,6 @@
     "sizes": [
       "One size"
     ],
-    "source": "https://www.snitch.co.in/products/black-zipper-backpack-copy",
     "image": [
       "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3.webp"
     ],
@@ -3041,7 +2870,6 @@
     "description": "The curved top gives this black day bag a softer outline.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -3054,7 +2882,6 @@
       "36",
       "38"
     ],
-    "source": "https://www.snitch.co.in/products/blue-textured-belt-4mbl0016-01",
     "image": [
       "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f.webp"
     ],
@@ -3062,7 +2889,6 @@
     "description": "Match the blue finish to light jeans and a white tee.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -3079,16 +2905,14 @@
     "description": "Dark angular frames finish a monochrome outfit.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 499,
+    "price": 1199,
     "name": "VENUS",
     "sizes": [
       "100ml"
     ],
-    "source": "https://www.snitch.co.in/products/neptune-copy",
     "image": [
       "/catalog/800x1204.webp"
     ],
@@ -3096,11 +2920,10 @@
     "description": "Add Venus to a weekend ritual alongside a favourite accessory.",
     "category": "Accessories",
     "subCategory": "Fragrances",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
-    "price": 440,
+    "price": 849,
     "name": "Shenron Dragon Bracelet - Black",
     "sizes": [
       "One size"
@@ -3113,7 +2936,6 @@
     "description": "Wear the dark dragon bracelet alone beside a rolled cuff.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "brand": "Snitch",
     "bestseller": false
   },
   {
@@ -3133,7 +2955,6 @@
     "description": "Pair the tapered blue silhouette with a tucked Oxford.",
     "category": "Men",
     "subCategory": "Trousers",
-    "brand": "Snitch",
     "bestseller": false
   }
 ]

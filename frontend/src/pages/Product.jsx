@@ -95,8 +95,7 @@ function Details({ product: p }) {
               Product details
             </summary>
             <dl className="grid grid-cols-2 mt-3 gap-2 text-sm">
-              <dt>Brand</dt>
-              <dd>{p.brand || "August & Sage"}</dd>
+              
               <dt>Collection</dt>
               <dd>
                 {p.category} · {p.subCategory}

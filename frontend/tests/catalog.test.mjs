@@ -28,7 +28,7 @@ test("Six distinct products in every department category", () => {
     );
   for (const item of catalog) {
     assert.ok(categories[item.category].includes(item.subCategory));
-    assert.ok(item.price > 0 && item.sizes.length > 0);
+    assert.ok(item.price >= 800 && item.price <= 3000 && item.sizes.length > 0);
     assert.equal(section(item), item.subCategory);
   }
 });

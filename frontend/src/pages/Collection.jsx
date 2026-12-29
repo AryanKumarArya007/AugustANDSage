@@ -17,7 +17,7 @@ export default function Collection() {
     (p) =>
       (!type || type === p.subCategory) &&
       (!showSearch ||
-        [p.name, p.brand, p.category, p.subCategory]
+        [p.name, "August & Sage", p.category, p.subCategory]
           .join(" ")
           .toLowerCase()
           .includes(search.trim().toLowerCase())),
@@ -50,7 +50,7 @@ export default function Collection() {
         <div className="flex flex-wrap gap-4 items-center justify-between mb-8">
           <h1 className="text-3xl font-bold">
             {department || "Collection"}{" "}
-            <small className="text-sm font-normal">({visible.length})</small>
+            
           </h1>
           <select
             aria-label="Sort products"

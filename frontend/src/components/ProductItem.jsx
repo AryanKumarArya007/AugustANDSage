@@ -2,7 +2,7 @@ import WishButton from "../components/WishButton"
 import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
-export default function ProductItem({ id, image, name, price, brand }) {
+export default function ProductItem({ id, image, name, price }) {
   const { currency } = useContext(ShopContext);
   return (
     <article className="relative">
@@ -18,7 +18,7 @@ export default function ProductItem({ id, image, name, price, brand }) {
           />
         </div>
         <div className="lbl mt-4 text-stone-600">
-          {brand || "August & Sage"}
+          August &amp; Sage
         </div>
         <h3 className="text-sm mt-2">{name}</h3>
         <p className="text-sm font-semibold">
