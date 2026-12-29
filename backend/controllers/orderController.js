@@ -4,7 +4,7 @@ import Stripe from "stripe";
 import razorpay from "razorpay";
 
 //global variables
-const currency="usd"
+const currency="inr"
 const deliveryCharge=10
 
 
@@ -72,7 +72,7 @@ const placeOrderStripe=async(req ,res)=>{
             product_data:{
                 name:item.name,
             },
-            unit_amount:item.price*100
+            unit_amount:Math.round(item.price*100)
         },
         quantity:item.quantity
        }))
@@ -144,7 +144,7 @@ const placeOrderRazorpay=async(req ,res)=>{
         await newOrder.save()
 
         const options={
-            amount:amount*100,
+            amount:Math.round(amount*100),
             currency:currency.toUpperCase(),
             receipt:newOrder._id.toString(),
         }
