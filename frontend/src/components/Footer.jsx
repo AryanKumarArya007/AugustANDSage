@@ -1,3 +1,4 @@
+import {assets} from "../assets/assets"
 import { Link } from "react-router-dom";
 export default function Footer() {
   return (
@@ -5,7 +6,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="cols">
           <div>
-            <div className="mk">A &amp; S</div>August &amp; Sage
+            <Link className="brand-logo" to="/"><img src={assets.company_logo2} alt="August &amp; Sage"/></Link>
           </div>
           <div>
             <h4>Shop</h4>
