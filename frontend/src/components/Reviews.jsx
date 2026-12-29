@@ -97,7 +97,11 @@ export default function Reviews({ productId }) {
           </button>
         </form>
       ) : (
-        <Link className="underline" to="/login">
+        <Link
+          className="underline"
+          to="/login"
+          state={{ from: "/product/" + productId }}
+        >
           Sign in to review
         </Link>
       )}

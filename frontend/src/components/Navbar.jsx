@@ -2,7 +2,8 @@ import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { ShopContext } from "../context/ShopContext";
 export default function Navbar() {
-  const { getCartCount, navigate, setShowSearch } = useContext(ShopContext);
+  const { getCartCount, navigate, setShowSearch, setSearch } =
+    useContext(ShopContext);
   return (
     <>
       <div className="ann" aria-hidden="true">
@@ -21,6 +22,10 @@ export default function Navbar() {
             {["All", "Men", "Women", "Kids", "Accessories"].map((d) => (
               <li key={d}>
                 <Link
+                  onClick={() => {
+                    setSearch("");
+                    setShowSearch(false);
+                  }}
                   to={"/collection" + (d === "All" ? "" : "?department=" + d)}
                 >
                   {d}
@@ -35,6 +40,7 @@ export default function Navbar() {
             <button
               className="uppercase"
               onClick={() => {
+                setSearch("");
                 setShowSearch(true);
                 navigate("/collection");
               }}

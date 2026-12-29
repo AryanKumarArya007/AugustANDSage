@@ -3,32 +3,6 @@ import { Link, useSearchParams } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
 
-function section(p) {
-  const { category: d, subCategory: s, name } = p;
-  if (!["Topwear", "Winterwear", "Bottomwear"].includes(s)) return s;
-  if (/jean/i.test(name)) return "Jeans";
-  if (/dress/i.test(name)) return "Dresses";
-  if (/jacket|coat/i.test(name)) return "Jackets";
-  if (/hood/i.test(name) && d === "Men") return "Hoodies";
-  if (s === "Winterwear" || /sweater|cardigan/i.test(name))
-    return (
-      {
-        Men: "Sweaters",
-        Women: "Cardigans & Sweaters",
-        Kids: "Sweaters & Sweatshirts",
-      }[d] || s
-    );
-  if (s === "Bottomwear") return d === "Kids" ? "Shorts & Sets" : "Trousers";
-  if (d === "Kids") return "T-Shirts & Shirts";
-  const shirt = /shirt|blouse/i.test(name) && !/t[ -]?shirt|tee/i.test(name);
-  return d === "Women"
-    ? shirt
-      ? "Shirts & Blouses"
-      : "Tops"
-    : shirt
-      ? "Shirts"
-      : "T-Shirts & Polos";
-}
 export default function Collection() {
   const { products, search, showSearch } = useContext(ShopContext);
   const [params] = useSearchParams();
@@ -36,17 +10,14 @@ export default function Collection() {
   const type = params.get("type") || "";
   const [sort, setSort] = useState("");
   const group = products.filter(
-    (p) =>
-      !department ||
-      department === p.category ||
-      (department === "Kids" && /child/i.test(p.category)),
+    (p) => !department || department === p.category,
   );
-  const types = [...new Set(group.map(section))].sort();
+  const types = [...new Set(group.map((p) => p.subCategory))].sort();
   const visible = group.filter(
     (p) =>
-      (!type || type === section(p)) &&
+      (!type || type === p.subCategory) &&
       (!showSearch ||
-        [p.name, p.brand, p.category, section(p)]
+        [p.name, p.brand, p.category, p.subCategory]
           .join(" ")
           .toLowerCase()
           .includes(search.trim().toLowerCase())),
