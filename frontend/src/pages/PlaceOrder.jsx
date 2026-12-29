@@ -9,7 +9,7 @@ import { toast } from 'react-toastify'
 const PlaceOrder = () => {
 
   const[method, setMethod] = useState('cod');
-  const {navigate,backendUrl,token,cartItems,setCartItems,getCartAmount,delivery_fee,products}=useContext(ShopContext);
+  const {profile,navigate,backendUrl,token,cartItems,setCartItems,getCartAmount,delivery_fee,products}=useContext(ShopContext);
 
   const [formData,setFormData]=useState({
     firstName:'',
@@ -139,6 +139,10 @@ const PlaceOrder = () => {
       <div className='flex flex-col gap-4 w-full sm:max-w-[480px]'>
         <div className='text-xl sm:text-2xl my-3'>
           <Title text1={'DELIVERY'} text2={'INFORMATION'} />
+{profile?.addresses?.length>0&&<select className="mt-4 w-full text-base p-3" aria-label="Saved addresses" defaultValue="" onChange={e=>{
+const selected=profile.addresses.find(a=>a._id===e.target.value)
+setFormData(Object.fromEntries(Object.keys(formData).map(k=>[k,selected?.[k]||''])))
+}}><option value="">Enter a new address</option>{profile.addresses.map(a=><option key={a._id} value={a._id}>{a.firstName} · {a.street}, {a.city}</option>)}</select>}
         </div>
         <div className='flex gap-3'> 
             <input  required   onChange={onChangeHandler} name='firstName' value={formData.firstName} className='border border-gray-300 rounded py-1.5 px-3.5 w-full' type="text" placeholder='First Name' />

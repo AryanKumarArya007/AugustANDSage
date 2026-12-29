@@ -2,14 +2,7 @@ import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { ShopContext } from "../context/ShopContext";
 export default function Navbar() {
-  const {
-    getCartCount,
-    navigate,
-    setShowSearch,
-
-
-
-  } = useContext(ShopContext);
+  const { getCartCount, navigate, setShowSearch } = useContext(ShopContext);
   return (
     <>
       <div className="ann" aria-hidden="true">
@@ -49,7 +42,10 @@ export default function Navbar() {
               Search
             </button>
             <Link to="/account">Account</Link>
-            <Link to="/wishlist" aria-label="Wishlist" className="text-lg">♡</Link><Link to="/cart">Bag ({getCartCount()})</Link>
+            <Link to="/wishlist" aria-label="Wishlist" className="text-lg">
+              ♡
+            </Link>
+            <Link to="/cart">Bag ({getCartCount()})</Link>
           </div>
         </div>
       </nav>

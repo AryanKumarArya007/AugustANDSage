@@ -37,7 +37,8 @@ export default function Account({ children }) {
       <div className="flex flex-wrap gap-6 border-y border-black/20 py-5 mb-9 text-sm">
         <Link to="/account">Edit profile</Link>
         <Link to="/wishlist">Wishlist</Link>
-<Link to="/orders">My orders</Link>
+        <Link to="/addresses">Saved addresses</Link>
+        <Link to="/orders">My orders</Link>
         <button className="ml-auto underline" onClick={logout}>
           Sign out
         </button>

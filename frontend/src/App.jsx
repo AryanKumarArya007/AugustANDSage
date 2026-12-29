@@ -1,5 +1,6 @@
-import Wishlist from "./pages/Wishlist"
-import Account from "./pages/Account"
+import Addresses from "./pages/Addresses";
+import Wishlist from "./pages/Wishlist";
+import Account from "./pages/Account";
 import React, { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
@@ -29,14 +30,37 @@ const App = () => {
       <SearchBar />
       <main className={location.pathname === "/" ? "" : "wrap"}>
         <Routes>
-<Route path="/wishlist" element={<Account><Wishlist /></Account>} />
+          <Route
+            path="/addresses"
+            element={
+              <Account>
+                <Addresses />
+              </Account>
+            }
+          />
+          <Route
+            path="/wishlist"
+            element={
+              <Account>
+                <Wishlist />
+              </Account>
+            }
+          />
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/collection" element={<Collection />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/account" element={<Account />} /><Route path="/orders" element={<Account><Orders /></Account>} />
+          <Route path="/account" element={<Account />} />
+          <Route
+            path="/orders"
+            element={
+              <Account>
+                <Orders />
+              </Account>
+            }
+          />
           <Route path="/place-order" element={<PlaceOrder />} />
           <Route path="/product/:productId" element={<Product />} />
           <Route path="/verify" element={<Verify />} />
