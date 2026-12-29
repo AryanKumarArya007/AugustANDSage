@@ -49,7 +49,7 @@ export default function Navbar() {
               Search
             </button>
             <Link to="/account">Account</Link>
-            <Link to="/cart">Bag ({getCartCount()})</Link>
+            <Link to="/wishlist" aria-label="Wishlist" className="text-lg">♡</Link><Link to="/cart">Bag ({getCartCount()})</Link>
           </div>
         </div>
       </nav>

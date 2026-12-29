@@ -1,3 +1,4 @@
+import Wishlist from "./pages/Wishlist"
 import Account from "./pages/Account"
 import React, { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
@@ -28,6 +29,7 @@ const App = () => {
       <SearchBar />
       <main className={location.pathname === "/" ? "" : "wrap"}>
         <Routes>
+<Route path="/wishlist" element={<Account><Wishlist /></Account>} />
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/cart" element={<Cart />} />

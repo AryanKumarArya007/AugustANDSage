@@ -21,6 +21,12 @@ export async function account(req, res) {
         update = { $set: { name: name.trim(), email: email.trim() } };
         break;
       }
+case "wishlist":{
+const {productId,saved}=req.body
+if(typeof productId!=='string'||!/^(as-[a-z0-9_-]{1,150}|[a-f0-9]{24})$/i.test(productId)||typeof saved!=='boolean')return fail("Invalid product")
+update=saved?{$addToSet:{wishlist:productId}}:{$pull:{wishlist:productId}}
+break
+}
       default:
         return fail("Unknown account operation");
     }
@@ -31,7 +37,7 @@ export async function account(req, res) {
             runValidators: true,
           })
         : User.findById(userId)
-    ).select("name email");
+    ).select("name email wishlist");
     if (!profile) return fail("Please sign in again");
     res.json({ success: true, profile });
   } catch (e) {

@@ -1,3 +1,4 @@
+import WishButton from "../components/WishButton"
 import Reviews from "../components/Reviews"
 import { useContext, useState } from "react";
 import { Link, useParams } from "react-router-dom";
@@ -89,7 +90,7 @@ function Details({ product: p }) {
           >
             <span>Add to bag</span>
           </button>
-          <details open className="border-y border-black/20 py-4 my-6">
+          <WishButton id={p._id}/><details open className="border-y border-black/20 py-4 my-6">
             <summary className="cursor-pointer font-semibold">
               Product details
             </summary>

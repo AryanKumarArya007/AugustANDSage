@@ -1,3 +1,4 @@
+import WishButton from "../components/WishButton"
 import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
@@ -25,6 +26,6 @@ export default function ProductItem({ id, image, name, price, brand }) {
           {price.toLocaleString("en-IN")}
         </p>
       </Link>
-    </article>
+    <WishButton id={id} compact/></article>
   );
 }
