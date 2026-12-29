@@ -1,112 +1,122 @@
-import React, { useContext, useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom'
-import { ShopContext } from '../context/ShopContext';
-import { assets } from '../assets/assets';
-import RealtedProducts from '../components/RealtedProducts';
-
-const Product = () => {
-
-  const {productId}=useParams();
-  const {products,currency,addToCart}=useContext(ShopContext);
-  const [productData,setProductData]=useState(false);
-  const [image,setImage] = useState('');
-  const [size,setSize] = useState('');
-
-
-
-
-
-  const fetchProductData= async () => {
-    
-    products.map((item)=>{
-      if(item._id === productId){
-        setProductData(item)
-        setImage(item.image[0]);
-       
-        return null;
-      }
-    })
-  }
-
-useEffect(()=>{
-  fetchProductData();
-},[productId])
-
- 
-  return productData ? (
-    <div className='border-t-2 pt-10 transition-opacity ease-in duration-500 opacity-100'>
-      {/* {product data} */}
-      <div className=' flex  gap-12 sm:gap-12 flex-col sm:flex-row'>
-        {/* {product image} */}
-        <div className='flex-1 flex flex-col-reverse gap-3 sm:flex-row'>
-          <div className='flex sm:flex-col overflow-x-auto sm:overflow-y-scroll justify-between  sm:justify-normal sm:w-[18.7%] w-full'>
-          {
-            productData.image.map((item,index)=>(
-              <img onClick={()=>setImage(item)} src={item} key={index} className='w-[24%] sm:w-full sm:mb-3 flex-shrink-0 cursor-pointer' alt="" />
-            ))
-          }
+import { useContext, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { ShopContext } from "../context/ShopContext";
+import ProductItem from "../components/ProductItem";
+import { toast } from "react-toastify";
+export default function Product() {
+  const { productId } = useParams();
+  const { products } = useContext(ShopContext);
+  const product = products.find((p) => p._id === productId);
+  return product ? (
+    <Details key={productId} product={product} />
+  ) : (
+    <p>
+      Looking for this item…{" "}
+      <Link className="underline" to="/collection">
+        Back to collection
+      </Link>
+    </p>
+  );
+}
+function Details({ product: p }) {
+  const { currency, addToCart, products } = useContext(ShopContext);
+  const [size, setSize] = useState(p.sizes.length === 1 ? p.sizes[0] : "");
+  const [photo, setPhoto] = useState(p.image[0]);
+  const related = products
+    .filter(
+      (q) =>
+        q._id !== p._id &&
+        q.category === p.category &&
+        q.subCategory === p.subCategory,
+    )
+    .slice(0, 4);
+  return (
+    <>
+      <div className="grid md:grid-cols-2 gap-10 lg:gap-20">
+        <div className="flex flex-col-reverse md:flex-row gap-3 items-start">
+          <div className="flex md:flex-col gap-2">
+            {p.image.length > 1 &&
+              p.image.map((src, i) => (
+                <button key={src} onClick={() => setPhoto(src)}>
+                  <img src={src} className="w-16" alt={"View " + (i + 1)} />
+                </button>
+              ))}
           </div>
-          <div className='w-full  sm:w-[80%]'>
-            <img className='w-full h-auto' src={image} alt="" />
-
-          </div>
-
+          <img
+            className="min-w-0 w-full max-h-[82vh] object-contain"
+            alt={p.name}
+            src={photo}
+          />
         </div>
-        {/* {product info} */}
-        <div  className='flex-1'>
-          <h1 className='font-medium text-2xl mt-2'>{productData.name}</h1>
-          <div className='flex items-center gap-1 mt-2'>
-            <img src={assets.star_icon} alt="" className='w-3 5 filter dark:invert' />
-            <img src={assets.star_icon} alt="" className='w-3 5 filter dark:invert' />
-            <img src={assets.star_icon} alt="" className='w-3 5 filter dark:invert' />
-            <img src={assets.star_icon} alt="" className='w-3 5 filter dark:invert' />
-            <img src={assets.stardull_icon} alt="" className='w-3 5 filter dark:invert' />
-
-            <p className='pl-2'>(122)</p>
-
-          </div>
-          <p className='mt-5 text-3xl font-medium'>{currency}{productData.price}</p>
-          <p className='mt-5 text-gray-500 md:w-4/5 dark:text-white'>{productData.description}</p>
-          <div className='flex flex-col gap-4 my-8'>
-            <p>Select Size</p>
-            <div className='flex gap-2 '>
-              {productData.sizes.map((item,index) => (
-                <button onClick={()=>setSize(item)} className={`border py-2 px-4 bg-gray-100 dark:bg-slate-700 dark:text-white ${item === size ? 'border-orange-500' : 'dark:border-slate-500'}`} key={index} >{item}</button>
+        <div className="max-w-xl md:pt-8">
+          <Link
+            className="lbl"
+            to={"/collection?department=" + encodeURIComponent(p.category)}
+          >
+            {p.category} / {p.subCategory}
+          </Link>
+          <h1 className="text-3xl lg:text-4xl font-bold mt-5">{p.name}</h1>
+          <p className="my-4 text-xl">
+            {currency}
+            {p.price.toLocaleString("en-IN")}
+          </p>
+          <p className="text-stone-700 mb-6">{p.description}</p>
+          <fieldset>
+            <legend className="lbl">Select size</legend>
+            <div className="flex flex-wrap gap-2 my-4">
+              {p.sizes.map((s) => (
+                <button
+                  key={s}
+                  aria-pressed={s === size}
+                  className={
+                    "border border-stone-400 px-4 py-2 " +
+                    (s === size ? "bg-black text-white" : "")
+                  }
+                  onClick={() => setSize(s)}
+                >
+                  {s}
+                </button>
               ))}
             </div>
-
+          </fieldset>
+          <button
+            className="btn w-full"
+            onClick={() => {
+              addToCart(p._id, size);
+              if (size) toast.success("Added to bag");
+            }}
+          >
+            <span>Add to bag</span>
+          </button>
+          <details open className="border-y border-black/20 py-4 my-6">
+            <summary className="cursor-pointer font-semibold">
+              Product details
+            </summary>
+            <dl className="grid grid-cols-2 mt-3 gap-2 text-sm">
+              <dt>Brand</dt>
+              <dd>{p.brand || "August & Sage"}</dd>
+              <dt>Collection</dt>
+              <dd>
+                {p.category} · {p.subCategory}
+              </dd>
+              <dt>Size options</dt>
+              <dd>{p.sizes.join(" · ")}</dd>
+              <dt>Product code</dt>
+              <dd>{p._id.slice(-10).toUpperCase()}</dd>
+            </dl>
+          </details>
+        </div>
+      </div>
+      {related.length > 0 && (
+        <section className="my-12">
+          <h2 className="text-2xl font-bold mb-5">You may also like</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {related.map((q) => (
+              <ProductItem key={q._id} id={q._id} {...q} />
+            ))}
           </div>
-          <button onClick={()=>addToCart(productData._id,size)} className='bg-black text-white px-8 py-3 text-sm active:bg-gray-700'>ADD TO CART</button>
-              <hr className='mt-8 sm:w-4/5'/>
-              <div className='text-sm text-gray-500 mt-5 flex flex-col gap-1 dark:text-white'>
-                <p>100% Original Product</p>
-                <p>Cash on delivery is available for this product</p>
-                <p>Easy exchange and return within 7 days</p>
-
-
-              </div>
-        
-        </div>
-
-      </div>
-      {/* {description and reviews} */}
-      <div className='mt-20'>
-        <div className='flex'>
-          <b className='border px-5 py-3 text-sm'>Description</b>
-          <p className='border px-5 py-3 text-sm'> Reviews (122)</p>
-        </div>
-        <div className='flex flex-col gap-4 border px-6 py-6 text-sm text-gray-500'>
-          <p>Crafted with comfort and style in mind, this piece blends modern design with timeless appeal. Soft on the skin yet durable for everyday wear, it’s made to keep you looking effortlessly sharp from day to night. Whether you’re keeping it casual or dressing it up, this wardrobe essential adapts to your vibe and makes confidence your best accessory</p>
-          <p>The breathable fabric ensures all-day ease, while its refined finish adds just the right touch of sophistication. Designed for versatility, it pairs seamlessly with a variety of looks, making it a reliable go-to in your collection. Every detail has been thoughtfully considered to deliver a balance of function and fashion. Lightweight yet lasting, it stands up to both trend and time. Slip it on and let your style speak effortlessly</p>
-        </div>
-      </div>
-
-      {/* { display related products} */}
-      <RealtedProducts  category={productData.category} subCategory={productData.subCategory}/>
-
-      
-    </div>
-  ):<div className='opacity-0'></div>
+        </section>
+      )}
+    </>
+  );
 }
-
-export default Product
