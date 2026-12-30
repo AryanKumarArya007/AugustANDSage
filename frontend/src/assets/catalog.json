@@ -3,7 +3,10 @@
     "url": "https://image.hm.com/assets/hm/9a/70/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.jpg?imwidth=1536",
     "price": 1299,
     "image": [
-      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.webp"
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view1.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view2.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view3.webp"
     ],
     "name": "Black fine-knit cardigan",
     "sizes": [
@@ -23,7 +26,9 @@
     "url": "https://image.hm.com/assets/hm/a8/7c/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.webp"
+      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.webp",
+      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view1.webp",
+      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view2.webp"
     ],
     "name": "Wide high-rise black jeans",
     "sizes": [
@@ -103,7 +108,10 @@
     "url": "https://image.hm.com/assets/hm/f8/cb/f8cb594d7059183e5e3715225becc9d3e0de8bc8.jpg?imwidth=1536",
     "price": 2499,
     "image": [
-      "/catalog/f8cb594d7059183e5e3715225becc9d3e0de8bc8.webp"
+      "/catalog/f8cb594d7059183e5e3715225becc9d3e0de8bc8.webp",
+      "/catalog/f8cb594d7059183e5e3715225becc9d3e0de8bc8-view1.webp",
+      "/catalog/f8cb594d7059183e5e3715225becc9d3e0de8bc8-view2.webp",
+      "/catalog/f8cb594d7059183e5e3715225becc9d3e0de8bc8-view3.webp"
     ],
     "name": "Rose sneakers",
     "sizes": [
@@ -123,7 +131,8 @@
     "url": "https://image.hm.com/assets/hm/ec/36/ec36fa72826f748e569ade2b8161d28efe31b8ba.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/ec36fa72826f748e569ade2b8161d28efe31b8ba.webp"
+      "/catalog/ec36fa72826f748e569ade2b8161d28efe31b8ba.webp",
+      "/catalog/ec36fa72826f748e569ade2b8161d28efe31b8ba-view1.webp"
     ],
     "name": "Printed brushed sweatshirt",
     "sizes": [
@@ -180,7 +189,10 @@
     "url": "https://image.hm.com/assets/hm/19/2e/192e4219238ee9cb0dde202aa56528f6e3a3e162.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162.webp"
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view1.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view2.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view3.webp"
     ],
     "name": "Dark barrel jeans",
     "sizes": [
@@ -218,7 +230,8 @@
     "url": "https://image.hm.com/assets/hm/16/63/1663a71ca2ff2e24617a46fe0fd145026e2c6192.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/1663a71ca2ff2e24617a46fe0fd145026e2c6192.webp"
+      "/catalog/1663a71ca2ff2e24617a46fe0fd145026e2c6192.webp",
+      "/catalog/1663a71ca2ff2e24617a46fe0fd145026e2c6192-view1.webp"
     ],
     "name": "Colour-block teddy jacket",
     "sizes": [
@@ -266,7 +279,10 @@
     ],
     "source": "https://www.snitch.co.in/products/pink-self-design-slim-fit-shirt-4mss3936-04",
     "image": [
-      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc.webp"
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view2.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view3.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view1.webp"
     ],
     "_id": "as-cd24e9720c0d8f6934d78c9bc3a152cc",
     "description": "Pair the subtle pink pattern with charcoal trousers.",
@@ -286,7 +302,10 @@
     ],
     "source": "https://www.snitch.co.in/products/jetter-light-grey-plain-polo-t-shirt",
     "image": [
-      "/catalog/34fccbd88dd45fb3def31efc5f68a8cc.webp"
+      "/catalog/34fccbd88dd45fb3def31efc5f68a8cc.webp",
+      "/catalog/34fccbd88dd45fb3def31efc5f68a8cc-view1.webp",
+      "/catalog/34fccbd88dd45fb3def31efc5f68a8cc-view2.webp",
+      "/catalog/34fccbd88dd45fb3def31efc5f68a8cc-view3.webp"
     ],
     "_id": "as-34fccbd88dd45fb3def31efc5f68a8cc",
     "description": "Layer the pale grey tee beneath a navy chore jacket.",
@@ -307,7 +326,10 @@
     ],
     "source": "https://www.snitch.co.in/products/washed-straight-fit-jeans-4msd4135-03",
     "image": [
-      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71.webp"
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71.webp",
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71-view1.webp",
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71-view2.webp",
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71-view3.webp"
     ],
     "_id": "as-1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71",
     "description": "Pair the washed grey leg with black leather shoes.",
@@ -326,7 +348,10 @@
     ],
     "source": "https://www.snitch.co.in/products/zip-collar-zipper-leather-printed-oversized-jacket-4jk0054-01",
     "image": [
-      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839.webp"
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view1.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view2.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view3.webp"
     ],
     "_id": "as-1_8bb35db1-c33d-4866-aa42-1bf49d005839",
     "description": "Wear the garage graphics with a plain base layer.",
@@ -346,7 +371,10 @@
     ],
     "source": "https://www.snitch.co.in/products/hooded-printed-oversized-hoodie-4hd005-01",
     "image": [
-      "/catalog/1_86fea2e4-33d6-48b2-a951-b55a418e0229.webp"
+      "/catalog/1_86fea2e4-33d6-48b2-a951-b55a418e0229.webp",
+      "/catalog/1_86fea2e4-33d6-48b2-a951-b55a418e0229-view1.webp",
+      "/catalog/1_86fea2e4-33d6-48b2-a951-b55a418e0229-view2.webp",
+      "/catalog/1_86fea2e4-33d6-48b2-a951-b55a418e0229-view3.webp"
     ],
     "_id": "as-1_86fea2e4-33d6-48b2-a951-b55a418e0229",
     "description": "Purple blossom graphics work best with quiet black denim.",
@@ -386,7 +414,10 @@
     ],
     "source": "https://www.snitch.co.in/products/red-low-top-sneaker",
     "image": [
-      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64.webp"
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64.webp",
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view1.webp",
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view2.webp",
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view3.webp"
     ],
     "_id": "as-IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64",
     "description": "A white sole sets off the vivid red upper.",
@@ -401,7 +432,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a.webp"
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view1.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view2.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view3.webp"
     ],
     "_id": "as-4_d75123e9-d559-4923-a1f6-b8c1007ef05a",
     "description": "Use the upright backpack for a daily commute.",
@@ -419,7 +453,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-buckle-belt-4mbl0030-01",
     "image": [
-      "/catalog/1_d253c60b-8395-48e0-b462-fb05e2fb7a8a.webp"
+      "/catalog/1_d253c60b-8395-48e0-b462-fb05e2fb7a8a.webp",
+      "/catalog/1_d253c60b-8395-48e0-b462-fb05e2fb7a8a-view1.webp",
+      "/catalog/1_d253c60b-8395-48e0-b462-fb05e2fb7a8a-view2.webp",
+      "/catalog/1_d253c60b-8395-48e0-b462-fb05e2fb7a8a-view3.webp"
     ],
     "_id": "as-1_d253c60b-8395-48e0-b462-fb05e2fb7a8a",
     "description": "A dark buckle blends into a black waistband.",
@@ -435,7 +472,10 @@
     ],
     "source": "https://www.snitch.co.in/products/oversized-square-dark-green-sunglasses-sn0067",
     "image": [
-      "/catalog/SN00673.webp"
+      "/catalog/SN00673.webp",
+      "/catalog/SN00673-view1.webp",
+      "/catalog/SN00673-view2.webp",
+      "/catalog/SN00673-view3.webp"
     ],
     "_id": "as-SN00673",
     "description": "Dark green lenses lend colour to the broad square frame.",
@@ -466,7 +506,10 @@
     ],
     "source": "https://www.snitch.co.in/products/mafia-ss-chain",
     "image": [
-      "/catalog/13april0725.webp"
+      "/catalog/13april0725.webp",
+      "/catalog/13april0725-view1.webp",
+      "/catalog/13april0725-view2.webp",
+      "/catalog/13april0725-view3.webp"
     ],
     "_id": "as-13april0725",
     "description": "Wear the silver chain just above a crew neckline.",
@@ -485,7 +528,10 @@
     ],
     "source": "https://www.snitch.co.in/products/textured-navy-blue-trousers-4btr0006-02",
     "image": [
-      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe.webp"
+      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe.webp",
+      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view1.webp",
+      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view2.webp",
+      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view3.webp"
     ],
     "_id": "as-1_da456c53-e839-41fd-9527-ea0ee6ffeebe",
     "description": "A navy stretch trouser pairs with a pale blue shirt.",
@@ -497,7 +543,10 @@
     "url": "https://image.hm.com/assets/hm/eb/58/eb5883cac05b19035030b9c55efa2f4ab4683a35.jpg?imwidth=1536",
     "price": 1299,
     "image": [
-      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35.webp"
+      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35.webp",
+      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view1.webp",
+      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view2.webp",
+      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view3.webp"
     ],
     "name": "Fine-knit button cardigan",
     "sizes": [
@@ -517,7 +566,10 @@
     "url": "https://image.hm.com/assets/hm/95/1b/951be7c90e820dad7f0b09187dfb5da72ab41eaa.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa.webp"
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa.webp",
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view1.webp",
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view2.webp",
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view3.webp"
     ],
     "name": "Wide high-rise blue jeans",
     "sizes": [
@@ -537,7 +589,10 @@
     "url": "https://image.hm.com/assets/hm/df/09/df09149737213cb5ee864335f3e56be9dea0ba25.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25.webp"
+      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25.webp",
+      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view1.webp",
+      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view2.webp",
+      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view3.webp"
     ],
     "name": "Soft touch lace-trim top",
     "sizes": [
@@ -557,7 +612,9 @@
     "url": "https://image.hm.com/assets/hm/2a/e4/2ae42a375f7468b74a86582d9facab676e7b2481.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481.webp"
+      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481.webp",
+      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481-view1.webp",
+      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481-view2.webp"
     ],
     "name": "Fitted day shirt",
     "sizes": [
@@ -597,7 +654,10 @@
     "url": "https://image.hm.com/assets/hm/e4/7b/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8.jpg?imwidth=1536",
     "price": 2499,
     "image": [
-      "/catalog/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8.webp"
+      "/catalog/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8.webp",
+      "/catalog/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8-view1.webp",
+      "/catalog/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8-view2.webp",
+      "/catalog/e47b0eefa8ae9b3edaa80fb3c8911082e8bafbb8-view3.webp"
     ],
     "name": "Track sneakers",
     "sizes": [
@@ -617,7 +677,8 @@
     "url": "https://image.hm.com/assets/hm/0b/b1/0bb1439220c0d7e995ce06de080847e1df52c1a5.jpg?imwidth=1536",
     "price": 2499,
     "image": [
-      "/catalog/0bb1439220c0d7e995ce06de080847e1df52c1a5.webp"
+      "/catalog/0bb1439220c0d7e995ce06de080847e1df52c1a5.webp",
+      "/catalog/0bb1439220c0d7e995ce06de080847e1df52c1a5-view1.webp"
     ],
     "name": "Pink sweatshirt and jogger set",
     "sizes": [
@@ -674,7 +735,10 @@
     "url": "https://image.hm.com/assets/hm/c8/20/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc.webp"
+      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc.webp",
+      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view1.webp",
+      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view2.webp",
+      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view3.webp"
     ],
     "name": "Blue barrel jeans",
     "sizes": [
@@ -693,7 +757,8 @@
     "url": "https://image.hm.com/assets/hm/ed/4e/ed4e7710b30805271e794c8a2ebd75048b5edf9a.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/ed4e7710b30805271e794c8a2ebd75048b5edf9a.webp"
+      "/catalog/ed4e7710b30805271e794c8a2ebd75048b5edf9a.webp",
+      "/catalog/ed4e7710b30805271e794c8a2ebd75048b5edf9a-view1.webp"
     ],
     "name": "Red printed shorts set",
     "sizes": [
@@ -760,7 +825,10 @@
     ],
     "source": "https://www.snitch.co.in/products/light-brown-self-design-slim-fit-shirt-4mss3936-03",
     "image": [
-      "/catalog/f79619b5c7b1bf45e069c4008028c762.webp"
+      "/catalog/f79619b5c7b1bf45e069c4008028c762.webp",
+      "/catalog/f79619b5c7b1bf45e069c4008028c762-view2.webp",
+      "/catalog/f79619b5c7b1bf45e069c4008028c762-view3.webp",
+      "/catalog/f79619b5c7b1bf45e069c4008028c762-view1.webp"
     ],
     "_id": "as-f79619b5c7b1bf45e069c4008028c762",
     "description": "Light brown tones soften a dark tailored suit.",
@@ -780,7 +848,10 @@
     ],
     "source": "https://www.snitch.co.in/products/jetter-maroon-plain-polo-t-shirt",
     "image": [
-      "/catalog/5f75ad1632170a7aa6f7dab5e6265f2a.webp"
+      "/catalog/5f75ad1632170a7aa6f7dab5e6265f2a.webp",
+      "/catalog/5f75ad1632170a7aa6f7dab5e6265f2a-view1.webp",
+      "/catalog/5f75ad1632170a7aa6f7dab5e6265f2a-view2.webp",
+      "/catalog/5f75ad1632170a7aa6f7dab5e6265f2a-view3.webp"
     ],
     "_id": "as-5f75ad1632170a7aa6f7dab5e6265f2a",
     "description": "Try maroon against light blue jeans and white trainers.",
@@ -800,7 +871,10 @@
     ],
     "source": "https://www.snitch.co.in/products/sphinx-ice-blue-straight-fit-jeans-mp-sd1005-01",
     "image": [
-      "/catalog/4MSD3637-01-3287.webp"
+      "/catalog/4MSD3637-01-3287.webp",
+      "/catalog/4MSD3637-01-3287-view1.webp",
+      "/catalog/4MSD3637-01-3287-view2.webp",
+      "/catalog/4MSD3637-01-3287-view3.webp"
     ],
     "_id": "as-4MSD3637-01-3287",
     "description": "An ice blue wash keeps a heavier sweatshirt looking light.",
@@ -819,7 +893,10 @@
     ],
     "source": "https://www.snitch.co.in/products/printed-zipper-leather-oversized-zip-collar-jacket-4jk0053-01",
     "image": [
-      "/catalog/1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0.webp"
+      "/catalog/1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0.webp",
+      "/catalog/1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0-view1.webp",
+      "/catalog/1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0-view2.webp",
+      "/catalog/1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0-view3.webp"
     ],
     "_id": "as-1_cf5092a3-f9a8-4bce-be46-ce90951d9bb0",
     "description": "A racing stripe gives this roomy jacket a strong horizontal line.",
@@ -839,7 +916,10 @@
     ],
     "source": "https://www.snitch.co.in/products/oversized-printed-hooded-hoodie-4hd004-01",
     "image": [
-      "/catalog/1_dc9c7848-b416-42ab-96c0-eeea08bba302.webp"
+      "/catalog/1_dc9c7848-b416-42ab-96c0-eeea08bba302.webp",
+      "/catalog/1_dc9c7848-b416-42ab-96c0-eeea08bba302-view1.webp",
+      "/catalog/1_dc9c7848-b416-42ab-96c0-eeea08bba302-view2.webp",
+      "/catalog/1_dc9c7848-b416-42ab-96c0-eeea08bba302-view3.webp"
     ],
     "_id": "as-1_dc9c7848-b416-42ab-96c0-eeea08bba302",
     "description": "Wear the olive print with light canvas trousers.",
@@ -880,7 +960,10 @@
     ],
     "source": "https://www.snitch.co.in/products/green-solid-with-perforations-sneakers-4msh0127-01",
     "image": [
-      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914.webp"
+      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914.webp",
+      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view1.webp",
+      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view2.webp",
+      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view3.webp"
     ],
     "_id": "as-4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914",
     "description": "Green panels add colour to a neutral pair of chinos.",
@@ -895,7 +978,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0.webp"
+      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0.webp",
+      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view1.webp",
+      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view2.webp",
+      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view3.webp"
     ],
     "_id": "as-1_e387a68a-9db3-48fd-9996-c744f06c16a0",
     "description": "A long strap keeps the small zip case close while leaving your hands free.",
@@ -915,7 +1001,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-formal-belt-4mbl0015-01",
     "image": [
-      "/catalog/4MBL0015-01-385.webp"
+      "/catalog/4MBL0015-01-385.webp",
+      "/catalog/4MBL0015-01-385-view1.webp",
+      "/catalog/4MBL0015-01-385-view2.webp",
+      "/catalog/4MBL0015-01-385-view3.webp"
     ],
     "_id": "as-4MBL0015-01-385",
     "description": "Pair this formal belt with polished office shoes.",
@@ -930,7 +1019,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2.webp"
+      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2.webp",
+      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view1.webp",
+      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view2.webp",
+      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view3.webp"
     ],
     "_id": "as-SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2",
     "description": "An oversized green silhouette works with a sharp white collar.",
@@ -961,7 +1053,10 @@
     ],
     "source": "https://www.snitch.co.in/products/cuban-ss-chain",
     "image": [
-      "/catalog/4MSD3576-06-324512.webp"
+      "/catalog/4MSD3576-06-324512.webp",
+      "/catalog/4MSD3576-06-324512-view1.webp",
+      "/catalog/4MSD3576-06-324512-view2.webp",
+      "/catalog/4MSD3576-06-324512-view3.webp"
     ],
     "_id": "as-4MSD3576-06-324512",
     "description": "Broad Cuban links stand out against a plain dark tee.",
@@ -980,7 +1075,10 @@
     ],
     "source": "https://www.snitch.co.in/products/dark-grey-textured-trousers-4btr0003-04",
     "image": [
-      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9.webp"
+      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9.webp",
+      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view1.webp",
+      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view2.webp",
+      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view3.webp"
     ],
     "_id": "as-1_6293458d-d77e-4a81-82aa-b0d64e0a07d9",
     "description": "Contrast this grey regular cut with a black polo.",
@@ -992,7 +1090,10 @@
     "url": "https://image.hm.com/assets/hm/30/29/3029e161b08e2d8b8fb54fe24ffef486a04968c4.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/3029e161b08e2d8b8fb54fe24ffef486a04968c4.webp"
+      "/catalog/3029e161b08e2d8b8fb54fe24ffef486a04968c4.webp",
+      "/catalog/3029e161b08e2d8b8fb54fe24ffef486a04968c4-view1.webp",
+      "/catalog/3029e161b08e2d8b8fb54fe24ffef486a04968c4-view2.webp",
+      "/catalog/3029e161b08e2d8b8fb54fe24ffef486a04968c4-view3.webp"
     ],
     "name": "Blush knitted jumper",
     "sizes": [
@@ -1052,7 +1153,10 @@
     "url": "https://image.hm.com/assets/hm/ad/2d/ad2dcce66bf7206a0cfae0cda1763aec02898356.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356.webp"
+      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356.webp",
+      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view1.webp",
+      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view2.webp",
+      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view3.webp"
     ],
     "name": "Lyocell-blend scarf blouse",
     "sizes": [
@@ -1072,7 +1176,8 @@
     "url": "https://image.hm.com/assets/hm/5d/b6/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.webp"
+      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.webp",
+      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe-view1.webp"
     ],
     "name": "Black wide joggers",
     "sizes": [
@@ -1092,7 +1197,9 @@
     "url": "https://image.hm.com/assets/hm/ab/0e/ab0e2258dab7def8570b304b516e98d09188f604.jpg?imwidth=1536",
     "price": 2799,
     "image": [
-      "/catalog/ab0e2258dab7def8570b304b516e98d09188f604.webp"
+      "/catalog/ab0e2258dab7def8570b304b516e98d09188f604.webp",
+      "/catalog/ab0e2258dab7def8570b304b516e98d09188f604-view1.webp",
+      "/catalog/ab0e2258dab7def8570b304b516e98d09188f604-view2.webp"
     ],
     "name": "Blue stripe sneakers",
     "sizes": [
@@ -1150,7 +1257,10 @@
     "url": "https://image.hm.com/assets/hm/91/90/9190e14f48d161bdbf33bd7ee04ea3f094eb2767.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767.webp"
+      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767.webp",
+      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view1.webp",
+      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view2.webp",
+      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view3.webp"
     ],
     "name": "Tuxedo shirt and bow tie",
     "sizes": [
@@ -1169,7 +1279,10 @@
     "url": "https://image.hm.com/assets/hm/e9/b2/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d.webp"
+      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d.webp",
+      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view1.webp",
+      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view2.webp",
+      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view3.webp"
     ],
     "name": "Relaxed mid-blue jeans",
     "sizes": [
@@ -1207,7 +1320,8 @@
     "url": "https://image.hm.com/assets/hm/fd/fc/fdfc60fed11c35a84db615bac753a2b6a87b5245.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/fdfc60fed11c35a84db615bac753a2b6a87b5245.webp"
+      "/catalog/fdfc60fed11c35a84db615bac753a2b6a87b5245.webp",
+      "/catalog/fdfc60fed11c35a84db615bac753a2b6a87b5245-view1.webp"
     ],
     "name": "Navy puffer",
     "sizes": [
@@ -1255,7 +1369,10 @@
     ],
     "source": "https://www.snitch.co.in/products/navy-self-design-slim-fit-shirt-4mss3936-02",
     "image": [
-      "/catalog/34127ac87872890b19ffeef8e0f1ced6.webp"
+      "/catalog/34127ac87872890b19ffeef8e0f1ced6.webp",
+      "/catalog/34127ac87872890b19ffeef8e0f1ced6-view2.webp",
+      "/catalog/34127ac87872890b19ffeef8e0f1ced6-view3.webp",
+      "/catalog/34127ac87872890b19ffeef8e0f1ced6-view1.webp"
     ],
     "_id": "as-34127ac87872890b19ffeef8e0f1ced6",
     "description": "The tonal navy pattern works with a stone chino.",
@@ -1275,7 +1392,10 @@
     ],
     "source": "https://www.snitch.co.in/products/jetter-cream-plain-polo-t-shirt",
     "image": [
-      "/catalog/44dd1df52bc361d659a97345cc9e17e1.webp"
+      "/catalog/44dd1df52bc361d659a97345cc9e17e1.webp",
+      "/catalog/44dd1df52bc361d659a97345cc9e17e1-view1.webp",
+      "/catalog/44dd1df52bc361d659a97345cc9e17e1-view2.webp",
+      "/catalog/44dd1df52bc361d659a97345cc9e17e1-view3.webp"
     ],
     "_id": "as-44dd1df52bc361d659a97345cc9e17e1",
     "description": "The cream base sits well under an olive overshirt.",
@@ -1295,7 +1415,10 @@
     ],
     "source": "https://www.snitch.co.in/products/blue-comfort-fit-jeans-mp-sd1028-01",
     "image": [
-      "/catalog/4MSD3793-02-Lifestyle.webp"
+      "/catalog/4MSD3793-02-Lifestyle.webp",
+      "/catalog/4MSD3793-02-Lifestyle-view1.webp",
+      "/catalog/4MSD3793-02-Lifestyle-view2.webp",
+      "/catalog/4MSD3793-02-Lifestyle-view3.webp"
     ],
     "_id": "as-4MSD3793-02-Lifestyle",
     "description": "Add a loose tee to the easy fit of this blue denim.",
@@ -1314,7 +1437,10 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0048-01",
     "image": [
-      "/catalog/1_488c08bf-4e2b-47bd-90a8-96deb3c216b4.webp"
+      "/catalog/1_488c08bf-4e2b-47bd-90a8-96deb3c216b4.webp",
+      "/catalog/1_488c08bf-4e2b-47bd-90a8-96deb3c216b4-view3.webp",
+      "/catalog/1_488c08bf-4e2b-47bd-90a8-96deb3c216b4-view1.webp",
+      "/catalog/1_488c08bf-4e2b-47bd-90a8-96deb3c216b4-view2.webp"
     ],
     "_id": "as-1_488c08bf-4e2b-47bd-90a8-96deb3c216b4",
     "description": "Green and cream varsity panels frame a simple tee.",
@@ -1332,7 +1458,10 @@
       "6XL"
     ],
     "image": [
-      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69.webp"
+      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view1.webp",
+      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view3.webp",
+      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view4.webp",
+      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view6.webp"
     ],
     "_id": "as-1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69",
     "description": "A generous black hoodie pairs with a washed denim jacket.",
@@ -1351,7 +1480,10 @@
     ],
     "source": "https://www.snitch.co.in/products/tie-dye-regular-fit-sweater-4lsw0008-01",
     "image": [
-      "/catalog/1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5.webp"
+      "/catalog/1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5.webp",
+      "/catalog/1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5-view1.webp",
+      "/catalog/1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5-view2.webp",
+      "/catalog/1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5-view3.webp"
     ],
     "_id": "as-1a_5ca5c62d-be94-4b89-8553-5c3f2c17b7f5",
     "description": "Pick up the green in the print with an olive cap.",
@@ -1372,7 +1504,10 @@
     ],
     "source": "https://www.snitch.co.in/products/beige-solid-with-perforations-sneakers-4msh0127-02",
     "image": [
-      "/catalog/4msh0127-02_6.webp"
+      "/catalog/4msh0127-02_6.webp",
+      "/catalog/4msh0127-02_6-view1.webp",
+      "/catalog/4msh0127-02_6-view2.webp",
+      "/catalog/4msh0127-02_6-view3.webp"
     ],
     "_id": "as-4msh0127-02_6",
     "description": "Perforated detailing breaks up the soft beige upper.",
@@ -1387,7 +1522,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/BP0012-01.webp"
+      "/catalog/BP0012-01.webp",
+      "/catalog/BP0012-01-view1.webp",
+      "/catalog/BP0012-01-view2.webp",
+      "/catalog/BP0012-01-view3.webp"
     ],
     "_id": "as-BP0012-01",
     "description": "Switch between a shoulder carry and backpack styling for travel.",
@@ -1408,7 +1546,9 @@
     ],
     "source": "https://www.snitch.co.in/products/metal-loop-leather-belt-copy",
     "image": [
-      "/catalog/1_026a178c-5f6d-4cba-b4c1-5a49235c2f7c.webp"
+      "/catalog/1_026a178c-5f6d-4cba-b4c1-5a49235c2f7c.webp",
+      "/catalog/1_026a178c-5f6d-4cba-b4c1-5a49235c2f7c-view1.webp",
+      "/catalog/1_026a178c-5f6d-4cba-b4c1-5a49235c2f7c-view2.webp"
     ],
     "_id": "as-1_026a178c-5f6d-4cba-b4c1-5a49235c2f7c",
     "description": "The smooth leather sits neatly against tailored wool.",
@@ -1424,7 +1564,10 @@
     ],
     "source": "https://www.snitch.co.in/products/luna-round-black-sunglasses",
     "image": [
-      "/catalog/IMG_0397.webp"
+      "/catalog/IMG_0397.webp",
+      "/catalog/IMG_0397-view1.webp",
+      "/catalog/IMG_0397-view2.webp",
+      "/catalog/IMG_0397-view3.webp"
     ],
     "_id": "as-IMG_0397",
     "description": "Round lenses soften the lines of a boxy jacket.",
@@ -1455,7 +1598,10 @@
     ],
     "source": "https://www.snitch.co.in/products/rattle-square-chain",
     "image": [
-      "/catalog/4MSD3576-06-324590.webp"
+      "/catalog/4MSD3576-06-324590.webp",
+      "/catalog/4MSD3576-06-324590-view1.webp",
+      "/catalog/4MSD3576-06-324590-view2.webp",
+      "/catalog/4MSD3576-06-324590-view3.webp"
     ],
     "_id": "as-4MSD3576-06-324590",
     "description": "Square links add a geometric line to an open collar.",
@@ -1474,7 +1620,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-textured-trousers-4btr0003-03",
     "image": [
-      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435.webp"
+      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435.webp",
+      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view1.webp",
+      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view2.webp",
+      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view3.webp"
     ],
     "_id": "as-1_547b509a-9682-4667-9cb9-1b108d132435",
     "description": "Choose a narrow belt to finish the black stretch waistband.",
@@ -1566,7 +1715,8 @@
     "url": "https://image.hm.com/assets/hm/a3/83/a383454282a6c4a5103777625edbe150cd8c545c.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c.webp"
+      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c.webp",
+      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c-view1.webp"
     ],
     "name": "Grey wide joggers",
     "sizes": [
@@ -1586,7 +1736,10 @@
     "url": "https://image.hm.com/assets/hm/67/f6/67f65451c29d4395efb35e57eafa0bb41cbdd5f5.jpg?imwidth=1536",
     "price": 2499,
     "image": [
-      "/catalog/67f65451c29d4395efb35e57eafa0bb41cbdd5f5.webp"
+      "/catalog/67f65451c29d4395efb35e57eafa0bb41cbdd5f5.webp",
+      "/catalog/67f65451c29d4395efb35e57eafa0bb41cbdd5f5-view1.webp",
+      "/catalog/67f65451c29d4395efb35e57eafa0bb41cbdd5f5-view2.webp",
+      "/catalog/67f65451c29d4395efb35e57eafa0bb41cbdd5f5-view3.webp"
     ],
     "name": "Wine sneakers",
     "sizes": [
@@ -1644,7 +1797,9 @@
     "url": "https://image.hm.com/assets/hm/0c/2d/0c2d05cd11475d4aa1e9816a24b44c8b319e3563.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563.webp"
+      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563.webp",
+      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563-view1.webp",
+      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563-view2.webp"
     ],
     "name": "Five cotton tees",
     "sizes": [
@@ -1663,7 +1818,10 @@
     "url": "https://image.hm.com/assets/hm/14/72/1472c36cc46df371d2fb295276971f64838c8831.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/1472c36cc46df371d2fb295276971f64838c8831.webp"
+      "/catalog/1472c36cc46df371d2fb295276971f64838c8831.webp",
+      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view1.webp",
+      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view2.webp",
+      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view3.webp"
     ],
     "name": "Loose fit jeans",
     "sizes": [
@@ -1701,7 +1859,8 @@
     "url": "https://image.hm.com/assets/hm/50/3b/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675.webp"
+      "/catalog/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675.webp",
+      "/catalog/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675-view1.webp"
     ],
     "name": "Green puffer",
     "sizes": [
@@ -1749,7 +1908,10 @@
     ],
     "source": "https://www.snitch.co.in/products/white-self-design-slim-fit-shirt-4mss3936-01",
     "image": [
-      "/catalog/5e5069239ae4e17c240b1f5d4735f6a9.webp"
+      "/catalog/5e5069239ae4e17c240b1f5d4735f6a9.webp",
+      "/catalog/5e5069239ae4e17c240b1f5d4735f6a9-view2.webp",
+      "/catalog/5e5069239ae4e17c240b1f5d4735f6a9-view3.webp",
+      "/catalog/5e5069239ae4e17c240b1f5d4735f6a9-view1.webp"
     ],
     "_id": "as-5e5069239ae4e17c240b1f5d4735f6a9",
     "description": "Let the white texture show beneath a plain blazer.",
@@ -1769,7 +1931,10 @@
     ],
     "source": "https://www.snitch.co.in/products/jetter-black-plain-t-shirt",
     "image": [
-      "/catalog/94fe39e70d4c77d615146ed725697b74.webp"
+      "/catalog/94fe39e70d4c77d615146ed725697b74.webp",
+      "/catalog/94fe39e70d4c77d615146ed725697b74-view1.webp",
+      "/catalog/94fe39e70d4c77d615146ed725697b74-view2.webp",
+      "/catalog/94fe39e70d4c77d615146ed725697b74-view3.webp"
     ],
     "_id": "as-94fe39e70d4c77d615146ed725697b74",
     "description": "Black on black keeps the outline of a relaxed trouser clean.",
@@ -1789,7 +1954,10 @@
     ],
     "source": "https://www.snitch.co.in/products/denim-straight-fit-jeans-mp-sd1039-01",
     "image": [
-      "/catalog/4msd4118-05_1.webp"
+      "/catalog/4msd4118-05_1.webp",
+      "/catalog/4msd4118-05_1-view1.webp",
+      "/catalog/4msd4118-05_1-view2.webp",
+      "/catalog/4msd4118-05_1-view3.webp"
     ],
     "_id": "as-4msd4118-05_1",
     "description": "A straight black leg sits cleanly over a low sneaker.",
@@ -1808,7 +1976,10 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0051-01",
     "image": [
-      "/catalog/asasad.webp"
+      "/catalog/asasad.webp",
+      "/catalog/asasad-view1.webp",
+      "/catalog/asasad-view2.webp",
+      "/catalog/asasad-view3.webp"
     ],
     "_id": "as-asasad",
     "description": "The back embroidery stands out above dark straight jeans.",
@@ -1826,7 +1997,10 @@
       "6XL"
     ],
     "image": [
-      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5.webp"
+      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view1.webp",
+      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view3.webp",
+      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view4.webp",
+      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view6.webp"
     ],
     "_id": "as-1_6b9c4c98-29ed-4424-9694-4dcd90d330a5",
     "description": "Off-white brightens the neckline under a dark coat.",
@@ -1845,7 +2019,10 @@
     ],
     "source": "https://www.snitch.co.in/products/printed-regular-fit-sweater-4lsw0011-01",
     "image": [
-      "/catalog/1_410b38bf-9684-4540-b1ea-0c0647b2e067.webp"
+      "/catalog/1_410b38bf-9684-4540-b1ea-0c0647b2e067.webp",
+      "/catalog/1_410b38bf-9684-4540-b1ea-0c0647b2e067-view1.webp",
+      "/catalog/1_410b38bf-9684-4540-b1ea-0c0647b2e067-view2.webp",
+      "/catalog/1_410b38bf-9684-4540-b1ea-0c0647b2e067-view3.webp"
     ],
     "_id": "as-1_410b38bf-9684-4540-b1ea-0c0647b2e067",
     "description": "Muted bands of colour work with simple charcoal denim.",
@@ -1865,7 +2042,10 @@
       "9"
     ],
     "image": [
-      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5.webp"
+      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5.webp",
+      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view1.webp",
+      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view2.webp",
+      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view3.webp"
     ],
     "_id": "as-4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5",
     "description": "A white trainer keeps dark denim looking crisp.",
@@ -1880,7 +2060,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/BAG914.webp"
+      "/catalog/BAG914.webp",
+      "/catalog/BAG914-view1.webp",
+      "/catalog/BAG914-view2.webp",
+      "/catalog/BAG914-view3.webp"
     ],
     "_id": "as-BAG914",
     "description": "A folded top and a single strap give the tall silhouette a clean finish.",
@@ -1898,7 +2081,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-statement-buckle-belt-4mbl0031-01",
     "image": [
-      "/catalog/01_1179fc88-dc48-4715-a703-09e3bd2d0bc5.webp"
+      "/catalog/01_1179fc88-dc48-4715-a703-09e3bd2d0bc5.webp",
+      "/catalog/01_1179fc88-dc48-4715-a703-09e3bd2d0bc5-view1.webp",
+      "/catalog/01_1179fc88-dc48-4715-a703-09e3bd2d0bc5-view2.webp",
+      "/catalog/01_1179fc88-dc48-4715-a703-09e3bd2d0bc5-view3.webp"
     ],
     "_id": "as-01_1179fc88-dc48-4715-a703-09e3bd2d0bc5",
     "description": "Make the broad metal buckle the focus of a tucked shirt.",
@@ -1914,7 +2100,10 @@
     ],
     "source": "https://www.snitch.co.in/products/edge-square-elegance-brown-sunglasses",
     "image": [
-      "/catalog/IMG_0170.webp"
+      "/catalog/IMG_0170.webp",
+      "/catalog/IMG_0170-view1.webp",
+      "/catalog/IMG_0170-view2.webp",
+      "/catalog/IMG_0170-view3.webp"
     ],
     "_id": "as-IMG_0170",
     "description": "Gradient brown tones pair with a tan knit.",
@@ -1945,7 +2134,10 @@
     ],
     "source": "https://www.snitch.co.in/products/twistbar-chain",
     "image": [
-      "/catalog/13april0612.webp"
+      "/catalog/13april0612.webp",
+      "/catalog/13april0612-view1.webp",
+      "/catalog/13april0612-view2.webp",
+      "/catalog/13april0612-view3.webp"
     ],
     "_id": "as-13april0612",
     "description": "A twisted profile catches the light as the chain moves.",
@@ -1964,7 +2156,10 @@
     ],
     "source": "https://www.snitch.co.in/products/textured-khaki-trousers-4btr0006-04",
     "image": [
-      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99.webp"
+      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99.webp",
+      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view1.webp",
+      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view2.webp",
+      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view3.webp"
     ],
     "_id": "as-1_ae0cfe4e-309e-455a-981a-fff0289f8e99",
     "description": "The warm khaki shade works with a dark green knit.",
@@ -1976,7 +2171,10 @@
     "url": "https://image.hm.com/assets/hm/cf/1f/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.webp"
+      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.webp",
+      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view1.webp",
+      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view2.webp",
+      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view3.webp"
     ],
     "name": "Forest loose-fit cardigan",
     "sizes": [
@@ -2016,7 +2214,10 @@
     "url": "https://image.hm.com/assets/hm/82/ca/82caa720096a73b8f2fd3fed4c84265b92ca59b4.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/82caa720096a73b8f2fd3fed4c84265b92ca59b4.webp"
+      "/catalog/82caa720096a73b8f2fd3fed4c84265b92ca59b4.webp",
+      "/catalog/82caa720096a73b8f2fd3fed4c84265b92ca59b4-view1.webp",
+      "/catalog/82caa720096a73b8f2fd3fed4c84265b92ca59b4-view2.webp",
+      "/catalog/82caa720096a73b8f2fd3fed4c84265b92ca59b4-view3.webp"
     ],
     "name": "Ponte cut-out top",
     "sizes": [
@@ -2036,7 +2237,10 @@
     "url": "https://image.hm.com/assets/hm/d5/cd/d5cd65e7a2f2864e686f28372777078668f935f1.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/d5cd65e7a2f2864e686f28372777078668f935f1.webp"
+      "/catalog/d5cd65e7a2f2864e686f28372777078668f935f1.webp",
+      "/catalog/d5cd65e7a2f2864e686f28372777078668f935f1-view1.webp",
+      "/catalog/d5cd65e7a2f2864e686f28372777078668f935f1-view2.webp",
+      "/catalog/d5cd65e7a2f2864e686f28372777078668f935f1-view3.webp"
     ],
     "name": "V-neck blouse",
     "sizes": [
@@ -2056,7 +2260,10 @@
     "url": "https://image.hm.com/assets/hm/3a/47/3a47bf59c62374cd5d8329f66b2a6109d191065d.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/3a47bf59c62374cd5d8329f66b2a6109d191065d.webp"
+      "/catalog/3a47bf59c62374cd5d8329f66b2a6109d191065d.webp",
+      "/catalog/3a47bf59c62374cd5d8329f66b2a6109d191065d-view1.webp",
+      "/catalog/3a47bf59c62374cd5d8329f66b2a6109d191065d-view2.webp",
+      "/catalog/3a47bf59c62374cd5d8329f66b2a6109d191065d-view3.webp"
     ],
     "name": "Relaxed sweatpants",
     "sizes": [
@@ -2076,7 +2283,10 @@
     "url": "https://image.hm.com/assets/hm/97/ca/97ca2898b40931d29fac8bbeae1f221566c05eba.jpg?imwidth=1536",
     "price": 2799,
     "image": [
-      "/catalog/97ca2898b40931d29fac8bbeae1f221566c05eba.webp"
+      "/catalog/97ca2898b40931d29fac8bbeae1f221566c05eba.webp",
+      "/catalog/97ca2898b40931d29fac8bbeae1f221566c05eba-view1.webp",
+      "/catalog/97ca2898b40931d29fac8bbeae1f221566c05eba-view2.webp",
+      "/catalog/97ca2898b40931d29fac8bbeae1f221566c05eba-view3.webp"
     ],
     "name": "Burgundy lace-ups",
     "sizes": [
@@ -2096,7 +2306,8 @@
     "url": "https://image.hm.com/assets/hm/99/c7/99c7beaa0841beb20ae2f97efe90d81828fbfebc.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/99c7beaa0841beb20ae2f97efe90d81828fbfebc.webp"
+      "/catalog/99c7beaa0841beb20ae2f97efe90d81828fbfebc.webp",
+      "/catalog/99c7beaa0841beb20ae2f97efe90d81828fbfebc-view1.webp"
     ],
     "name": "Striped textured cotton jumper",
     "sizes": [
@@ -2115,7 +2326,8 @@
     "url": "https://image.hm.com/assets/hm/bb/14/bb14b910dec6484ea49a2e47f6da1d5336d9db00.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/bb14b910dec6484ea49a2e47f6da1d5336d9db00.webp"
+      "/catalog/bb14b910dec6484ea49a2e47f6da1d5336d9db00.webp",
+      "/catalog/bb14b910dec6484ea49a2e47f6da1d5336d9db00-view1.webp"
     ],
     "name": "Printed sweatshirt dress",
     "sizes": [
@@ -2153,7 +2365,9 @@
     "url": "https://image.hm.com/assets/hm/6c/c9/6cc990038aa42cb24a45f03dde598d8338ef021b.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b.webp"
+      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b.webp",
+      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view1.webp",
+      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view2.webp"
     ],
     "name": "Relaxed black jeans",
     "sizes": [
@@ -2172,7 +2386,9 @@
     "url": "https://image.hm.com/assets/hm/0a/7c/0a7c015bc545e506c023b8875ac15897d18544e6.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6.webp"
+      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6.webp",
+      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6-view1.webp",
+      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6-view2.webp"
     ],
     "name": "Vest and shorts set",
     "sizes": [
@@ -2191,7 +2407,9 @@
     "url": "https://image.hm.com/assets/hm/53/40/5340229f62ebef007c754baec499deb5707fdb95.jpg?imwidth=1536",
     "price": 2299,
     "image": [
-      "/catalog/5340229f62ebef007c754baec499deb5707fdb95.webp"
+      "/catalog/5340229f62ebef007c754baec499deb5707fdb95.webp",
+      "/catalog/5340229f62ebef007c754baec499deb5707fdb95-view3.webp",
+      "/catalog/5340229f62ebef007c754baec499deb5707fdb95-view4.webp"
     ],
     "name": "Printed softshell jacket",
     "sizes": [
@@ -2236,7 +2454,10 @@
       "5XL"
     ],
     "image": [
-      "/catalog/4MBGSS1016-01-3XL44.webp"
+      "/catalog/4MBGSS1016-01-3XL44-view2.webp",
+      "/catalog/4MBGSS1016-01-3XL44-view3.webp",
+      "/catalog/4MBGSS1016-01-3XL44-view6.webp",
+      "/catalog/4MBGSS1016-01-3XL44-view1.webp"
     ],
     "_id": "as-4MBGSS1016-01-3XL44",
     "description": "Wear the roomier black cut open over a white vest.",
@@ -2256,7 +2477,10 @@
     ],
     "source": "https://www.snitch.co.in/products/nadia-mustard-polo-t-shirt",
     "image": [
-      "/catalog/af46e7db373878ad44bbdfe197b17a6b.webp"
+      "/catalog/af46e7db373878ad44bbdfe197b17a6b.webp",
+      "/catalog/af46e7db373878ad44bbdfe197b17a6b-view1.webp",
+      "/catalog/af46e7db373878ad44bbdfe197b17a6b-view2.webp",
+      "/catalog/af46e7db373878ad44bbdfe197b17a6b-view3.webp"
     ],
     "_id": "as-af46e7db373878ad44bbdfe197b17a6b",
     "description": "Match the mustard collar with dark blue denim.",
@@ -2277,7 +2501,10 @@
     ],
     "source": "https://www.snitch.co.in/products/washed-straight-fit-jeans-4msd4135-02",
     "image": [
-      "/catalog/1_07b915de-b03c-425e-ab33-349e7c2a90ef.webp"
+      "/catalog/1_07b915de-b03c-425e-ab33-349e7c2a90ef.webp",
+      "/catalog/1_07b915de-b03c-425e-ab33-349e7c2a90ef-view1.webp",
+      "/catalog/1_07b915de-b03c-425e-ab33-349e7c2a90ef-view2.webp",
+      "/catalog/1_07b915de-b03c-425e-ab33-349e7c2a90ef-view3.webp"
     ],
     "_id": "as-1_07b915de-b03c-425e-ab33-349e7c2a90ef",
     "description": "Wear the faded blue with a striped cotton shirt.",
@@ -2296,7 +2523,10 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0047-01",
     "image": [
-      "/catalog/4_a8705092-70a6-4e2f-bcb5-309a7965c28f.webp"
+      "/catalog/4_a8705092-70a6-4e2f-bcb5-309a7965c28f.webp",
+      "/catalog/4_a8705092-70a6-4e2f-bcb5-309a7965c28f-view1.webp",
+      "/catalog/4_a8705092-70a6-4e2f-bcb5-309a7965c28f-view2.webp",
+      "/catalog/4_a8705092-70a6-4e2f-bcb5-309a7965c28f-view3.webp"
     ],
     "_id": "as-4_a8705092-70a6-4e2f-bcb5-309a7965c28f",
     "description": "Pair maroon sleeves with a cream hoodie.",
@@ -2314,7 +2544,10 @@
       "6XL"
     ],
     "image": [
-      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd.webp"
+      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view1.webp",
+      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view3.webp",
+      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view4.webp",
+      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view6.webp"
     ],
     "_id": "as-1_93635679-028a-47ea-a40e-f2bede9a71bd",
     "description": "Use this red layer as the colour in a grey outfit.",
@@ -2333,7 +2566,10 @@
     ],
     "source": "https://www.snitch.co.in/products/regular-fit-tie-dye-sweater-4lsw0010-01",
     "image": [
-      "/catalog/1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c.webp"
+      "/catalog/1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c.webp",
+      "/catalog/1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c-view1.webp",
+      "/catalog/1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c-view2.webp",
+      "/catalog/1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c-view3.webp"
     ],
     "_id": "as-1_53bc309a-3e97-4d3c-921a-ed8a6e149d2c",
     "description": "The maroon pattern pairs with a plain white collar.",
@@ -2355,7 +2591,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-solid-sneakers-4msh0114-01",
     "image": [
-      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae.webp"
+      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae.webp",
+      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view1.webp",
+      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view2.webp",
+      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view3.webp"
     ],
     "_id": "as-4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae",
     "description": "The tonal black finish works with a tapered trouser.",
@@ -2370,7 +2609,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec.webp"
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec.webp",
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view1.webp",
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view2.webp",
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view3.webp"
     ],
     "_id": "as-7_9d206f20-5500-47f7-a9bc-2b1a23b090ec",
     "description": "Carry the duffle by its short handles for a weekend away.",
@@ -2390,7 +2632,10 @@
     ],
     "source": "https://www.snitch.co.in/products/black-textured-belt-4mbl0016-02",
     "image": [
-      "/catalog/4MBL0016-02-306.webp"
+      "/catalog/4MBL0016-02-306.webp",
+      "/catalog/4MBL0016-02-306-view1.webp",
+      "/catalog/4MBL0016-02-306-view2.webp",
+      "/catalog/4MBL0016-02-306-view3.webp"
     ],
     "_id": "as-4MBL0016-02-306",
     "description": "A textured surface adds depth to dark denim.",
@@ -2406,7 +2651,10 @@
     ],
     "source": "https://www.snitch.co.in/products/square-chic-blue-sunglasses",
     "image": [
-      "/catalog/IMG_0191.webp"
+      "/catalog/IMG_0191.webp",
+      "/catalog/IMG_0191-view1.webp",
+      "/catalog/IMG_0191-view2.webp",
+      "/catalog/IMG_0191-view3.webp"
     ],
     "_id": "as-IMG_0191",
     "description": "Blue square lenses bring a cool accent to warm neutrals.",
@@ -2437,7 +2685,10 @@
     ],
     "source": "https://www.snitch.co.in/products/divine-skull-cross-chain",
     "image": [
-      "/catalog/4MSD3576-07-325028.webp"
+      "/catalog/4MSD3576-07-325028.webp",
+      "/catalog/4MSD3576-07-325028-view1.webp",
+      "/catalog/4MSD3576-07-325028-view2.webp",
+      "/catalog/4MSD3576-07-325028-view3.webp"
     ],
     "_id": "as-4MSD3576-07-325028",
     "description": "Let the cross pendant fall over a plain sweatshirt.",
@@ -2457,7 +2708,10 @@
     ],
     "source": "https://www.snitch.co.in/products/slim-fit-stretch-black-trousers-mp-sr1008-01",
     "image": [
-      "/catalog/1_d2971e19-0468-4773-b0e3-86e555b476f1.webp"
+      "/catalog/1_d2971e19-0468-4773-b0e3-86e555b476f1.webp",
+      "/catalog/1_d2971e19-0468-4773-b0e3-86e555b476f1-view1.webp",
+      "/catalog/1_d2971e19-0468-4773-b0e3-86e555b476f1-view2.webp",
+      "/catalog/1_d2971e19-0468-4773-b0e3-86e555b476f1-view3.webp"
     ],
     "_id": "as-1_d2971e19-0468-4773-b0e3-86e555b476f1",
     "description": "A slim black leg gives a clean break over loafers.",
@@ -2469,7 +2723,10 @@
     "url": "https://image.hm.com/assets/hm/89/e3/89e34dd883f321675a0120af00128e85bf5a60be.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be.webp"
+      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be.webp",
+      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view1.webp",
+      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view2.webp",
+      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view3.webp"
     ],
     "name": "Cream knitted jumper",
     "sizes": [
@@ -2489,7 +2746,10 @@
     "url": "https://image.hm.com/assets/hm/64/86/648685dc9e2c1d763b370bcdba1d3a9587144548.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548.webp"
+      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548.webp",
+      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view1.webp",
+      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view2.webp",
+      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view3.webp"
     ],
     "name": "Barrel high-waist jeans",
     "sizes": [
@@ -2509,7 +2769,10 @@
     "url": "https://image.hm.com/assets/hm/e9/60/e960b616247f1a318bd6fbcc431af37003f27a0b.jpg?imwidth=1536",
     "price": 849,
     "image": [
-      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b.webp"
+      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b.webp",
+      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view1.webp",
+      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view2.webp",
+      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view3.webp"
     ],
     "name": "Red cotton tee",
     "sizes": [
@@ -2569,7 +2832,10 @@
     "url": "https://image.hm.com/assets/hm/2a/79/2a79edf32391754290a0a62b085a7eb8b1892e49.jpg?imwidth=1536",
     "price": 2799,
     "image": [
-      "/catalog/2a79edf32391754290a0a62b085a7eb8b1892e49.webp"
+      "/catalog/2a79edf32391754290a0a62b085a7eb8b1892e49.webp",
+      "/catalog/2a79edf32391754290a0a62b085a7eb8b1892e49-view1.webp",
+      "/catalog/2a79edf32391754290a0a62b085a7eb8b1892e49-view2.webp",
+      "/catalog/2a79edf32391754290a0a62b085a7eb8b1892e49-view3.webp"
     ],
     "name": "Neutral court sneakers",
     "sizes": [
@@ -2589,7 +2855,10 @@
     "url": "https://image.hm.com/assets/hm/71/03/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7.webp"
+      "/catalog/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7.webp",
+      "/catalog/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7-view1.webp",
+      "/catalog/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7-view2.webp",
+      "/catalog/7103926a6bac0cb7f8d192206e8f8e8b97f6e6c7-view3.webp"
     ],
     "name": "Pink chenille jumper",
     "sizes": [
@@ -2608,7 +2877,8 @@
     "url": "https://image.hm.com/assets/hm/04/8b/048ba302b2819e32a8aa83282e9be0510ca84dc3.jpg?imwidth=1536",
     "price": 849,
     "image": [
-      "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3.webp"
+      "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3.webp",
+      "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3-view1.webp"
     ],
     "name": "Printed cotton sundress",
     "sizes": [
@@ -2646,7 +2916,10 @@
     "url": "https://image.hm.com/assets/hm/be/d7/bed7de21cd79b5af69707b36f6fd5c2a67a437de.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/bed7de21cd79b5af69707b36f6fd5c2a67a437de.webp"
+      "/catalog/bed7de21cd79b5af69707b36f6fd5c2a67a437de.webp",
+      "/catalog/bed7de21cd79b5af69707b36f6fd5c2a67a437de-view1.webp",
+      "/catalog/bed7de21cd79b5af69707b36f6fd5c2a67a437de-view2.webp",
+      "/catalog/bed7de21cd79b5af69707b36f6fd5c2a67a437de-view3.webp"
     ],
     "name": "Superstretch slim jeans",
     "sizes": [
@@ -2665,7 +2938,8 @@
     "url": "https://image.hm.com/assets/hm/57/69/57690f702450e9f5edc5c4ecb81300426815d9dd.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/57690f702450e9f5edc5c4ecb81300426815d9dd.webp"
+      "/catalog/57690f702450e9f5edc5c4ecb81300426815d9dd.webp",
+      "/catalog/57690f702450e9f5edc5c4ecb81300426815d9dd-view1.webp"
     ],
     "name": "Three jersey shorts",
     "sizes": [
@@ -2684,7 +2958,8 @@
     "url": "https://image.hm.com/assets/hm/93/a2/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5.jpg?imwidth=1536",
     "price": 2499,
     "image": [
-      "/catalog/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5.webp"
+      "/catalog/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5.webp",
+      "/catalog/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5-view1.webp"
     ],
     "name": "Pile jacket",
     "sizes": [
@@ -2732,7 +3007,10 @@
     ],
     "source": "https://www.snitch.co.in/products/lilac-self-design-slim-fit-shirt-4mss3834-02",
     "image": [
-      "/catalog/6598f6087fb9c8c969a6b3b27a52d111.webp"
+      "/catalog/6598f6087fb9c8c969a6b3b27a52d111.webp",
+      "/catalog/6598f6087fb9c8c969a6b3b27a52d111-view2.webp",
+      "/catalog/6598f6087fb9c8c969a6b3b27a52d111-view3.webp",
+      "/catalog/6598f6087fb9c8c969a6b3b27a52d111-view1.webp"
     ],
     "_id": "as-6598f6087fb9c8c969a6b3b27a52d111",
     "description": "A lilac collar adds colour under a grey crew neck.",
@@ -2752,7 +3030,10 @@
     ],
     "source": "https://www.snitch.co.in/products/nadia-white-polo-t-shirt",
     "image": [
-      "/catalog/a703d205680d199ad2f1bb1da646d29f.webp"
+      "/catalog/a703d205680d199ad2f1bb1da646d29f.webp",
+      "/catalog/a703d205680d199ad2f1bb1da646d29f-view1.webp",
+      "/catalog/a703d205680d199ad2f1bb1da646d29f-view2.webp",
+      "/catalog/a703d205680d199ad2f1bb1da646d29f-view3.webp"
     ],
     "_id": "as-a703d205680d199ad2f1bb1da646d29f",
     "description": "A white polo sharpens a pair of drawstring trousers.",
@@ -2773,7 +3054,10 @@
     ],
     "source": "https://www.snitch.co.in/products/straight-fit-textured-jeans-4je054-01",
     "image": [
-      "/catalog/1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5.webp"
+      "/catalog/1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5.webp",
+      "/catalog/1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5-view1.webp",
+      "/catalog/1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5-view2.webp",
+      "/catalog/1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5-view3.webp"
     ],
     "_id": "as-1_3c5c2a15-0c84-4305-ab23-dd5945ca32b5",
     "description": "A sand tone offers a light base for dark knitwear.",
@@ -2792,7 +3076,10 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0049-01",
     "image": [
-      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561.webp"
+      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561.webp",
+      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view1.webp",
+      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view2.webp",
+      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view3.webp"
     ],
     "_id": "as-1_c1087cb5-d95e-497f-9af4-2797fe16f561",
     "description": "A black varsity shape makes an easy outer layer over grey sweats.",
@@ -2810,7 +3097,10 @@
       "6XL"
     ],
     "image": [
-      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e.webp"
+      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view1.webp",
+      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view3.webp",
+      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view4.webp",
+      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view6.webp"
     ],
     "_id": "as-1_82b46bb4-34d1-4086-b426-60c337c8263e",
     "description": "A deep green hood sits well over a checked overshirt.",
@@ -2828,7 +3118,10 @@
       "6XL"
     ],
     "image": [
-      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553.webp"
+      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view1.webp",
+      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view3.webp",
+      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view4.webp",
+      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view6.webp"
     ],
     "_id": "as-1_21a6c2f9-4714-4b75-9da0-a00f3c1db553",
     "description": "Wear the blue zip neck slightly open over a tee.",
@@ -2849,7 +3142,10 @@
     ],
     "source": "https://www.snitch.co.in/products/beige-solid-sneakers-sh0121-03",
     "image": [
-      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4.webp"
+      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4.webp",
+      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view1.webp",
+      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view2.webp",
+      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view3.webp"
     ],
     "_id": "as-sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4",
     "description": "Wear the beige low profile with cropped blue jeans.",
@@ -2864,7 +3160,10 @@
       "One size"
     ],
     "image": [
-      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3.webp"
+      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3.webp",
+      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view1.webp",
+      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view2.webp",
+      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view3.webp"
     ],
     "_id": "as-BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3",
     "description": "The curved top gives this black day bag a softer outline.",
@@ -2883,7 +3182,10 @@
       "38"
     ],
     "image": [
-      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f.webp"
+      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f.webp",
+      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view1.webp",
+      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view2.webp",
+      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view3.webp"
     ],
     "_id": "as-4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f",
     "description": "Match the blue finish to light jeans and a white tee.",
@@ -2899,7 +3201,10 @@
     ],
     "source": "https://www.snitch.co.in/products/dazzle-view-black-sunglasses",
     "image": [
-      "/catalog/IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e.webp"
+      "/catalog/IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e.webp",
+      "/catalog/IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e-view1.webp",
+      "/catalog/IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e-view2.webp",
+      "/catalog/IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e-view3.webp"
     ],
     "_id": "as-IMG_0387_38239a0f-4984-458b-86ea-82b4b5b6bb8e",
     "description": "Dark angular frames finish a monochrome outfit.",
@@ -2930,7 +3235,9 @@
     ],
     "source": "https://www.snitch.co.in/products/shenron-dragon-bracelet",
     "image": [
-      "/catalog/13april0467.webp"
+      "/catalog/13april0467.webp",
+      "/catalog/13april0467-view2.webp",
+      "/catalog/13april0467-view3.webp"
     ],
     "_id": "as-13april0467",
     "description": "Wear the dark dragon bracelet alone beside a rolled cuff.",
@@ -2949,7 +3256,10 @@
     ],
     "source": "https://www.snitch.co.in/products/slim-fit-self-design-stretch-trousers-mp-sr1004-06",
     "image": [
-      "/catalog/mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a.webp"
+      "/catalog/mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a.webp",
+      "/catalog/mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a-view1.webp",
+      "/catalog/mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a-view2.webp",
+      "/catalog/mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a-view3.webp"
     ],
     "_id": "as-mp-sr1004-06_1_6bf3dec3-8ca6-4cda-ac67-9864f71b929a",
     "description": "Pair the tapered blue silhouette with a tucked Oxford.",

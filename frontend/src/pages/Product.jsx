@@ -1,10 +1,11 @@
-import WishButton from "../components/WishButton"
-import Reviews from "../components/Reviews"
+import WishButton from "../components/WishButton";
+import Reviews from "../components/Reviews";
 import { useContext, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
 import { toast } from "react-toastify";
+import { thumbnail } from "../utils/thumbnail";
 export default function Product() {
   const { productId } = useParams();
   const { products } = useContext(ShopContext);
@@ -35,16 +36,37 @@ function Details({ product: p }) {
   return (
     <>
       <div className="grid md:grid-cols-2 gap-10 lg:gap-20">
-        <div className="flex flex-col-reverse md:flex-row gap-3 items-start">
-          <div className="flex md:flex-col gap-2">
-            {p.image.length > 1 &&
-              p.image.map((src, i) => (
-                <button key={src} onClick={() => setPhoto(src)}>
-                  <img src={src} className="w-16" alt={"View " + (i + 1)} />
+        <div className="flex min-w-0 flex-col-reverse md:flex-row gap-3 items-start">
+          {p.image.length > 1 && (
+            <div className="flex md:flex-col shrink-0 gap-2 max-w-full">
+              {p.image.map((src, i) => (
+                <button
+                  key={src}
+                  aria-pressed={src === photo}
+                  className="w-16 bg-black/5 aria-pressed:ring-1 ring-black ring-offset-1"
+                  onClick={() => setPhoto(src)}
+                >
+                  <img
+                    width="64"
+                    height="96"
+                    className="aspect-[2/3] object-contain"
+                    loading="eager"
+                    fetchPriority="high"
+                    src={thumbnail(src)}
+                    onError={({ currentTarget }) => {
+                      if (currentTarget.getAttribute("src") !== src)
+                        currentTarget.src = src;
+                    }}
+                    alt={"View " + (i + 1)}
+                  />
                 </button>
               ))}
-          </div>
+            </div>
+          )}
           <img
+            fetchPriority="high"
+            width="800"
+            height="1200"
             className="min-w-0 w-full max-h-[82vh] object-contain"
             alt={p.name}
             src={photo}
@@ -90,12 +112,12 @@ function Details({ product: p }) {
           >
             <span>Add to bag</span>
           </button>
-          <WishButton id={p._id}/><details open className="border-y border-black/20 py-4 my-6">
+          <WishButton id={p._id} />
+          <details open className="border-y border-black/20 py-4 my-6">
             <summary className="cursor-pointer font-semibold">
               Product details
             </summary>
             <dl className="grid grid-cols-2 mt-3 gap-2 text-sm">
-              
               <dt>Collection</dt>
               <dd>
                 {p.category} · {p.subCategory}
@@ -105,7 +127,8 @@ function Details({ product: p }) {
               <dt>Product code</dt>
               <dd>{p._id.slice(-10).toUpperCase()}</dd>
             </dl>
-          </details><Reviews productId={p._id}/>
+          </details>
+          <Reviews productId={p._id} />
         </div>
       </div>
       {related.length > 0 && (

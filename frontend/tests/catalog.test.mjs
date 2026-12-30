@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { section } from "../src/utils/category.js";
+import { thumbnail } from "../src/utils/thumbnail.js";
 
 const read = (path) => readFileSync(new URL(path, import.meta.url));
 const catalog = JSON.parse(read("../src/assets/catalog.json"));
@@ -35,16 +36,31 @@ test("Six products per original category and two long coats per adult department
   }
 });
 
-test("All catalog photos are distinct 800 by 1200 WebP images", () => {
+test("Galleries use distinct 800 by 1200 photos and lightweight thumbnails", () => {
   const files = new Set();
   for (const item of catalog) {
-    const data = read("../public" + item.image[0]);
-    assert.equal(data.toString("ascii", 8, 16), "WEBPVP8 ");
-    assert.equal(data.readUInt16LE(26) & 0x3fff, 800);
-    assert.equal(data.readUInt16LE(28) & 0x3fff, 1200);
-    files.add(data.toString("base64"));
+    if (item.subCategory === "Long Coats") assert.equal(item.image.length, 4);
+    for (const src of item.image) {
+      const data = read("../public" + src);
+      assert.equal(data.toString("ascii", 8, 16), "WEBPVP8 ");
+      assert.equal(data.readUInt16LE(26) & 0x3fff, 800);
+      assert.equal(data.readUInt16LE(28) & 0x3fff, 1200);
+      if (item.image.length > 1) {
+        const thumb = read("../public" + thumbnail(src));
+        assert.equal(thumb.readUInt16LE(26) & 0x3fff, 128);
+        assert.equal(thumb.readUInt16LE(28) & 0x3fff, 192);
+        assert.ok(thumb.length < 15000);
+      }
+      assert.ok(!files.has(data.toString("base64")), src);
+      files.add(data.toString("base64"));
+    }
   }
-  assert.equal(files.size, catalog.length);
+});
+
+test("Cloudinary thumbnails request resized images without modifying other hosts", () => {
+  const src = "https://res.cloudinary.com/store/image/upload/v1/top.jpg";
+  assert.match(thumbnail(src), /w_128,h_192.*v1\/top.jpg$/);
+  assert.equal(thumbnail("/uploads/demo.jpg"), "/uploads/demo.jpg");
 });
 
 test("Old product types are mapped without changing the original records", () => {
