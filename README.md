@@ -10,31 +10,42 @@
 
 ![August & Sage homepage with a model in a black belted coat against the oversized wordmark](docs/screenshots/home.jpg)
 
-## From the collection to the bag
+## Features
 
-Browse **Men**, **Women**, **Kids** and **Accessories**. Narrow the collection by category, compare prices in rupees, or save a piece to your wishlist. Open a garment to see how it falls from different angles, check the size guide and read customer reviews.
+- **Product discovery** — Search across four departments, filter by category and sort by price. Department and category filters live in the URL, so a collection can be shared directly.
+- **Product details** — Compare multiple views of each garment, check sizing and fabric care, and read reviews with an average star rating.
+- **Accounts and checkout** — Save favourites and addresses, manage cart quantities by size, and check out with Stripe, Razorpay or cash on delivery.
+- **Order management** — Customers track deliveries and request returns for individual items. Staff manage listings, update orders and review requests in a separate dashboard.
+
+## Architecture
+
+Two React apps share one Express API. The storefront and admin dashboard have separate interfaces, while the server handles access checks and order updates for both.
+
+| Component | Responsibility |
+| --- | --- |
+| [Storefront](frontend/src/) | React Context combines the bundled catalogue with products fetched from the API and shares cart and account state across pages. |
+| [Admin dashboard](admin/src/) | A separate React app sends product uploads, delivery updates and return decisions to admin-only routes. |
+| [API](backend/) | Express routes use JWT middleware to check access. Controllers read and write MongoDB records through Mongoose, upload images to Cloudinary and handle payments through Stripe and Razorpay. |
+
+For example, when a customer requests a return, the API checks order ownership and eligibility, then stores the request against the selected item in the order. Both apps read that same record, so the customer sees the admin’s decision in **My Orders**.
+
+## Desktop
+
+### Collection
+
+![Men’s jackets in a four-column grid with category filters, price sorting and wishlist buttons](docs/screenshots/collection-desktop.jpg)
+
+### Product details
+
+![Green varsity jacket with four gallery views, size M selected and expandable product details](docs/screenshots/product-desktop.jpg)
+
+## Mobile
 
 <p align="center">
   <img src="docs/screenshots/dresses.jpg" width="32%" alt="Women's dresses filtered by category on mobile">
   <img src="docs/screenshots/velvet.jpg" width="32%" alt="Four views of the lace-trimmed velvet dress">
   <img src="docs/screenshots/bag.jpg" width="32%" alt="The selected dress in the shopping bag with size, shipping and total in rupees">
 </p>
-
-## After checkout
-
-Customers can save delivery addresses, track orders and request a return from **My Orders** within seven days of delivery. Items must be unworn and unwashed, with the original tags attached.
-
-The admin dashboard lets the store team manage products, update delivery status and review returns per item. Staff record refunds after processing them separately.
-
-## Inside the project
-
-| App | Built with | What it handles |
-| --- | --- | --- |
-| [Storefront](frontend/) | React, Vite, Tailwind CSS | Collections, product galleries, reviews, accounts and checkout |
-| [Admin dashboard](admin/) | React, Vite, Tailwind CSS | Product listings, orders and return decisions |
-| [API](backend/) | Node.js, Express, MongoDB, Mongoose | Authentication, carts, orders, Cloudinary uploads and payment integrations |
-
-Checkout supports cash on delivery, Stripe and Razorpay.
 
 <details>
 <summary><strong>Run locally</strong></summary>
