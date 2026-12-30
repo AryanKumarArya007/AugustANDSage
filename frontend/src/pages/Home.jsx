@@ -216,13 +216,13 @@ export default function Home() {
             <figure className="lg-d">
               <div className="ph">
                 <img
-                  src="/editorial/city.webp"
-                  alt="A tailored black blazer against sunlit concrete"
+                  src="/editorial/look4.webp"
+                  alt="A woman in a short coat and wide-leg jeans beside a window"
                   loading="lazy"
                 />
               </div>
               <figcaption>
-                <span>04</span>Blazer, turned cuff
+                <span>04</span>Boxy coat, wide-leg denim
               </figcaption>
             </figure>
           </div>

@@ -905,6 +905,9 @@ textarea {
 #look .lg-d .ph {
   aspect-ratio: 4/5;
 }
+#look .lg-d img {
+  object-position: 44% center;
+}
 #hero .model {
   --lift: 0;
   translate: -25% calc(-36px * var(--lift));

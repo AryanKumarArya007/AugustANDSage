@@ -1,8 +1,12 @@
-export default function EditorialPage({ image, alt, kicker, title, children }) {
+export default function EditorialPage({ image, objectPosition, alt, kicker, title, children }) {
   return (
     <section className="editorial">
       <figure>
-        <img src={"/editorial/" + image + ".webp"} alt={alt} />
+        <img
+          src={"/editorial/" + image + ".webp"}
+          alt={alt}
+          style={{ objectPosition }}
+        />
       </figure>
       <div className="editorial-copy">
         <p className="lbl">{kicker}</p>

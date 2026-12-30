@@ -39,10 +39,11 @@ export default function Login() {
   }
   return (
     <EditorialPage
-      image={joining ? "city" : "season"}
+      image={joining ? "overcoat" : "season"}
+      objectPosition={joining ? "50% 14%" : undefined}
       alt={
         joining
-          ? "Tailored blazer in sunlight"
+          ? "A woman in sunglasses and a long overcoat on a stone street"
           : "Monochrome portrait in an open collar shirt"
       }
       kicker="August & Sage / Account"

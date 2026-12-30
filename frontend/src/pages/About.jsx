@@ -4,8 +4,9 @@ export default function About() {
   return (
     <>
       <EditorialPage
-        image="city"
-        alt="A black blazer in the afternoon light"
+        image="belted-jacket"
+        objectPosition="40% 2%"
+        alt="A woman in a belted jacket adjusting her shoulder bag by a brick wall"
         kicker="About August & Sage"
         title={
           <>
