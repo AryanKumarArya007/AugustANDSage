@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://august-frontend2.vercel.app/"><strong>Explore the live store →</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://august-admin.vercel.app/"><strong>Admin sign-in →</strong></a>
+  <a href="https://august-admin.vercel.app/demo"><strong>Explore the admin demo →</strong></a>
   &nbsp; · &nbsp;
   <a href="#admin-dashboard">Dashboard screenshots</a>
 </p>
@@ -52,6 +52,8 @@ For example, when a customer requests a return, the API checks order ownership a
 </p>
 
 ## Admin dashboard
+
+[Explore the read-only demo](https://august-admin.vercel.app/demo) without signing in. Filter the catalogue, preview a product or open [Orders & returns](https://august-admin.vercel.app/demo/orders) and choose **Returns** to see requests at different stages. The demo uses a fixed product snapshot and fictional orders. It never calls the store API.
 
 The [admin dashboard](https://august-admin.vercel.app/) gives store staff a separate workspace for merchandising and fulfilment. The Express API checks admin access on each protected request. The screenshots below use sample orders.
 
