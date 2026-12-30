@@ -30,7 +30,7 @@ export default function Add({ token }) {
   );
 }
 
-function PhotoSlot({ src, onChange, index }) {
+function PhotoSlot({ src, onChange, index, readOnly }) {
   const [preview, setPreview] = useState("");
   useEffect(() => {
     if (!(src instanceof File)) {
@@ -49,17 +49,19 @@ function PhotoSlot({ src, onChange, index }) {
         ) : (
           <span>+ Photo {index + 1}</span>
         )}
-        <input
-          aria-label={"Photo " + (index + 1)}
-          type="file"
-          accept="image/jpeg,image/webp,image/png,image/avif"
-          onChange={(e) => {
-            if (e.target.files[0]) onChange(e.target.files[0]);
-            e.target.value = "";
-          }}
-        />
+        {!readOnly && (
+          <input
+            aria-label={"Photo " + (index + 1)}
+            type="file"
+            accept="image/jpeg,image/webp,image/png,image/avif"
+            onChange={(e) => {
+              if (e.target.files[0]) onChange(e.target.files[0]);
+              e.target.value = "";
+            }}
+          />
+        )}
       </label>
-      {src && (
+      {!readOnly && src && (
         <button
           type="button"
           className="mt-2 text-xs"
@@ -72,7 +74,8 @@ function PhotoSlot({ src, onChange, index }) {
   );
 }
 
-function Editor({ product: p, token }) {
+export function Editor({ product: p, token, readOnly = false }) {
+  const Container = readOnly ? "div" : "form";
   const navigate = useNavigate();
   const [department, setDept] = useState(p.category);
   const [type, setType] = useState(p.subCategory || categories[p.category][0]);
@@ -94,6 +97,7 @@ function Editor({ product: p, token }) {
   const apparel = department !== "Accessories" && type !== "Sneakers";
   async function submit(e) {
     e.preventDefault();
+    if (readOnly) return;
     const files = photos.filter((x) => x instanceof File);
     if (files.reduce((sum, f) => sum + f.size, 0) > 4 * 1024 * 1024)
       return setError("Keep new photos under 4 MB in total.");
@@ -133,11 +137,21 @@ function Editor({ product: p, token }) {
   return (
     <>
       <div className="heading">
-        <h1>{p._id ? "Edit product" : "Add product"}</h1>
-        <Link to="/list">Cancel</Link>
+        <h1>
+          {readOnly
+            ? "Product preview"
+            : p._id
+              ? "Edit product"
+              : "Add product"}
+        </h1>
+        {readOnly ? (
+          <Link to="/demo">Back to products</Link>
+        ) : (
+          <Link to="/list">Cancel</Link>
+        )}
       </div>
-      <form onSubmit={submit} className="editor">
-        <fieldset>
+      <Container onSubmit={readOnly ? undefined : submit} className="editor">
+        <fieldset disabled={readOnly}>
           <legend>Listing</legend>
           <label>
             Product name
@@ -202,13 +216,14 @@ function Editor({ product: p, token }) {
             Feature as a bestseller
           </label>
         </fieldset>
-        <fieldset>
+        <fieldset disabled={readOnly}>
           <legend>Gallery</legend>
           <p className="muted">
             {apparel
               ? "Use 3–4 real photos of the garment on a model from different angles."
               : "Use 1–4 product photos."}{" "}
-            The first image is the cover. Select a photo to replace it.
+            The first image is the cover.{" "}
+            {!readOnly && "Select a photo to replace it."}
           </p>
           <div className="grid grid-cols-2 gap-4">
             {[0, 1, 2, 3].map((i) => (
@@ -216,6 +231,7 @@ function Editor({ product: p, token }) {
                 key={i}
                 index={i}
                 src={photos[i]}
+                readOnly={readOnly}
                 onChange={(src) => {
                   const next = photos.slice();
                   next[i] = src;
@@ -225,7 +241,7 @@ function Editor({ product: p, token }) {
             ))}
           </div>
         </fieldset>
-        <fieldset>
+        <fieldset disabled={readOnly}>
           <legend>Size & fit</legend>
           <label>
             Sizes, separated by commas
@@ -261,7 +277,7 @@ function Editor({ product: p, token }) {
             </label>
           ))}
         </fieldset>
-        <fieldset>
+        <fieldset disabled={readOnly}>
           <legend>Materials & delivery</legend>
           <label>
             Composition
@@ -299,14 +315,16 @@ function Editor({ product: p, token }) {
             The standard shipping fee and return policy apply automatically.
           </p>
         </fieldset>
-        <div className="col-span-full flex flex-wrap justify-end items-center gap-5">
-          {error && <p role="status">{error}</p>}
-          {p.archived && <p>Archived until restored in Products.</p>}
-          <button className="btn" disabled={busy}>
-            {busy ? "Saving…" : p._id ? "Save changes" : "Publish product"}
-          </button>
-        </div>
-      </form>
+        {!readOnly && (
+          <div className="col-span-full flex flex-wrap justify-end items-center gap-5">
+            {error && <p role="status">{error}</p>}
+            {p.archived && <p>Archived until restored in Products.</p>}
+            <button className="btn" disabled={busy}>
+              {busy ? "Saving…" : p._id ? "Save changes" : "Publish product"}
+            </button>
+          </div>
+        )}
+      </Container>
     </>
   );
 }

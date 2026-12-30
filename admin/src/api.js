@@ -9,6 +9,8 @@ export function photo(src) {
   return src?.startsWith("/") ? new URL(src, store).href : src;
 }
 export async function post(path, token, body = {}) {
+  if (!token && path !== "user/admin")
+    throw new Error("Staff sign-in required.");
   const { data } = await axios.post(backendUrl + "/api/" + path, body, {
     headers: { token },
   });

@@ -1,0 +1,305 @@
+[
+  {
+    "_id": "sample-101",
+    "name": "Black fine-knit cardigan",
+    "description": "Keep the silhouette long with matching trousers and a narrow belt.",
+    "category": "Women",
+    "subCategory": "Cardigans & Sweaters",
+    "price": 1299,
+    "image": [
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view2.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view1.webp",
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view3.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "composition": "Rayon 70%, Polyamide 30%",
+    "care": "Machine wash cold.",
+    "bestseller": true,
+    "archived": false,
+    "origin": "India",
+    "measurements": "Chest circumference and back length in centimetres.",
+    "shippingNote": "Dispatch in 2–3 working days.",
+    "sizeChart": [
+      {
+        "size": "XS",
+        "value": "Chest 86 cm, length 54 cm"
+      },
+      {
+        "size": "S",
+        "value": "Chest 91 cm, length 56 cm"
+      },
+      {
+        "size": "M",
+        "value": "Chest 96 cm, length 58 cm"
+      },
+      {
+        "size": "L",
+        "value": "Chest 101 cm, length 60 cm"
+      },
+      {
+        "size": "XL",
+        "value": "Chest 106 cm, length 62 cm"
+      }
+    ]
+  },
+  {
+    "_id": "sample-102",
+    "name": "Speed Garage Faux Leather Oversized Jacket - Black",
+    "description": "Wear the garage graphics with a plain base layer.",
+    "category": "Men",
+    "subCategory": "Jackets",
+    "price": 2999,
+    "image": [
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view1.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view2.webp",
+      "/catalog/1_8bb35db1-c33d-4866-aa42-1bf49d005839-view3.webp"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "composition": "Base: 100% Polyester Coating: Polyurethane",
+    "care": "Machine wash according to the care label.",
+    "bestseller": true,
+    "archived": false
+  },
+  {
+    "_id": "sample-103",
+    "name": "Navy cotton cable sweater",
+    "description": "Chunky cables add texture to a deep navy cotton crew neck.",
+    "category": "Kids",
+    "subCategory": "Sweaters & Sweatshirts",
+    "price": 1499,
+    "image": [
+      "/catalog/1286334004-0.webp",
+      "/catalog/1286334004-1.webp",
+      "/catalog/1286334004-2.webp"
+    ],
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "composition": "Cotton knit",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-104",
+    "name": "Black Commuter Backpack",
+    "description": "Use the upright backpack for a daily commute.",
+    "category": "Accessories",
+    "subCategory": "Bags",
+    "price": 2999,
+    "image": [
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-front.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view1.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view2.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view3.webp"
+    ],
+    "sizes": [
+      "One size"
+    ],
+    "composition": "Vegan leather with nylon lining",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-105",
+    "name": "Washed black barrel jeans",
+    "description": "Curved seams give this black denim volume through the thigh and a narrower hem.",
+    "category": "Women",
+    "subCategory": "Jeans",
+    "price": 1999,
+    "image": [
+      "/catalog/1337538002-1.webp",
+      "/catalog/1337538002-0.webp",
+      "/catalog/1337538002-2.webp",
+      "/catalog/1337538002-3.webp"
+    ],
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "composition": "Cotton denim",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-106",
+    "name": "Pink Self-Design Slim Fit Shirt",
+    "description": "Pair the subtle pink pattern with charcoal trousers.",
+    "category": "Men",
+    "subCategory": "Shirts",
+    "price": 999,
+    "image": [
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view2.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view3.webp",
+      "/catalog/cd24e9720c0d8f6934d78c9bc3a152cc-view1.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label.",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-107",
+    "name": "White muslin dress",
+    "description": "Fine shoulder ties and a softly gathered skirt give the cotton muslin room to move.",
+    "category": "Kids",
+    "subCategory": "Dresses",
+    "price": 1499,
+    "image": [
+      "/catalog/1253573002-0.webp",
+      "/catalog/1253573002-1.webp",
+      "/catalog/1253573002-2.webp"
+    ],
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "composition": "Shell: Cotton 100%. Lining: Cotton 100%",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-108",
+    "name": "Red Low Top Sneaker",
+    "description": "A white sole sets off the vivid red upper.",
+    "category": "Accessories",
+    "subCategory": "Sneakers",
+    "price": 2999,
+    "image": [
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64.webp",
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view1.webp",
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view2.webp"
+    ],
+    "sizes": [
+      "7.5",
+      "10",
+      "8",
+      "9",
+      "7"
+    ],
+    "composition": "Suede upper, cotton lining, rubber sole",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-109",
+    "name": "White cotton-blend shirt",
+    "description": "Wear the generous white collar open or button it up under a fine knit.",
+    "category": "Women",
+    "subCategory": "Shirts & Blouses",
+    "price": 1499,
+    "image": [
+      "/catalog/0932278001-0.webp",
+      "/catalog/0932278001-1.webp",
+      "/catalog/0932278001-2.webp",
+      "/catalog/0932278001-3.webp"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "composition": "Cotton 73%, Polyester 23%, Spandex 4%",
+    "bestseller": false,
+    "archived": false
+  },
+  {
+    "_id": "sample-110",
+    "name": "Washed Straight Fit Jeans - Grey",
+    "description": "Pair the washed grey leg with black leather shoes.",
+    "category": "Men",
+    "subCategory": "Jeans",
+    "price": 1999,
+    "image": [
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71.webp",
+      "/catalog/1_d794b33b-a895-4a3a-b8d5-8306a0aa0d71-view1.webp"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "composition": "100% Cotton",
+    "care": "Machine wash according to the care label.",
+    "bestseller": false,
+    "archived": false,
+    "incomplete": true
+  },
+  {
+    "_id": "sample-111",
+    "name": "Dark barrel jeans",
+    "description": "Room through the leg gives this dark denim a curved outline.",
+    "category": "Kids",
+    "subCategory": "Jeans",
+    "price": 1499,
+    "image": [
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view1.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view2.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view3.webp"
+    ],
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "composition": "Cotton denim",
+    "bestseller": false,
+    "archived": true
+  },
+  {
+    "_id": "sample-112",
+    "name": "Oversized Square Dark Green Sunglasses",
+    "description": "Dark green lenses lend colour to the broad square frame.",
+    "category": "Accessories",
+    "subCategory": "Sunglasses",
+    "price": 1599,
+    "image": [
+      "/catalog/SN00673.webp",
+      "/catalog/SN00673-view1.webp",
+      "/catalog/SN00673-view2.webp",
+      "/catalog/SN00673-view3.webp"
+    ],
+    "sizes": [
+      "One size"
+    ],
+    "composition": "Fibre frame",
+    "bestseller": false,
+    "archived": false
+  }
+]

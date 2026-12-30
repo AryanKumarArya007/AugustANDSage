@@ -316,3 +316,52 @@ legend {
     font-size: 10px;
   }
 }
+
+.demo-entry {
+  text-align: center;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.demo-entry .btn {
+  width: 100%;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  gap: 12px;
+}
+.demo-entry .btn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.demo-entry p {
+  margin-top: 10px;
+}
+.demo-strip {
+  background: var(--ink);
+  color: var(--paper);
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 13px;
+}
+.demo-strip strong {
+  letter-spacing: 0.1em;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+.editor fieldset:disabled :is(input, select, textarea) {
+  opacity: 1;
+  color: var(--ink);
+  -webkit-text-fill-color: var(--ink);
+}
+@media (max-width: 420px) {
+  .demo-shell nav a {
+    font-size: 12px;
+    padding-inline: 3px;
+  }
+  .demo-shell h1 {
+    font-size: 26px;
+  }
+  .demo-shell .heading {
+    flex-wrap: wrap;
+  }
+}

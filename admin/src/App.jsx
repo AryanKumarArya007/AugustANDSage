@@ -6,12 +6,23 @@ import Add from "./pages/Add";
 import List from "./pages/List";
 import Orders from "./pages/Orders";
 import Login from "./components/Login";
+import Demo from "./pages/Demo";
 
 export default function App() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+  return (
+    <Routes>
+      <Route path="/demo/*" element={<Demo />} />
+      <Route path="*" element={<Staff />} />
+    </Routes>
+  );
+}
+
+// Only the staff route reads or writes an admin session.
+function Staff() {
   const [token, setToken] = useState(() => localStorage.getItem("token") || "");
   function session(value) {
     if (value) localStorage.setItem("token", value);

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import { assets } from "../assets/assets";
 import { post, store } from "../api";
@@ -44,6 +45,14 @@ export default function Login({ setToken }) {
         <button disabled={busy} className="btn">
           {busy ? "Signing in…" : "Sign in"}
         </button>
+        <div className="demo-entry">
+          <Link to="/demo" className="btn">
+            Explore Demo <span aria-hidden="true">→</span>
+          </Link>
+          <p className="muted">
+            Read-only access with sample orders. No sign-in needed.
+          </p>
+        </div>
       </form>
     </main>
   );

@@ -19,8 +19,8 @@ const labels = {
   Received: "Mark received",
   "Refund recorded": "Record completed refund",
 };
-export default function Orders({ token }) {
-  const [orders, setOrders] = useState(null),
+export default function Orders({ token, samples }) {
+  const [orders, setOrders] = useState(samples || null),
     [filter, setFilter] = useState(""),
     [search, setSearch] = useState("");
   const [error, setError] = useState("");
@@ -29,8 +29,8 @@ export default function Orders({ token }) {
     setOrders(data.orders.reverse());
   }, [token]);
   useEffect(() => {
-    refresh().catch((e) => setError(e.message));
-  }, [refresh]);
+    if (!samples) refresh().catch((e) => setError(e.message));
+  }, [refresh, samples]);
   const visible = orders?.filter((o) => {
     const matches =
       !filter ||
@@ -79,18 +79,25 @@ export default function Orders({ token }) {
       {!orders && !error && <p>Loading orders…</p>}
       {!visible?.length && orders && <p>No matching orders.</p>}
       {visible?.map((order) => (
-        <Order key={order._id} order={order} token={token} refresh={refresh} />
+        <Order
+          readOnly={!!samples}
+          key={order._id}
+          order={order}
+          token={token}
+          refresh={refresh}
+        />
       ))}
     </>
   );
 }
 
-function Order({ order: o, token, refresh }) {
+function Order({ order: o, token, refresh, readOnly }) {
   const [pending, setPending] = useState(null),
     [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const a = o.address;
   async function submit() {
+    if (readOnly) return;
     setBusy(true);
     setError("");
     try {
@@ -155,34 +162,43 @@ function Order({ order: o, token, refresh }) {
           <p>{a.email}</p>
         </div>
         <div>
-          <label>
-            Order status
-            <select
-              disabled={busy || cancelled || current === "Delivered"}
-              value={pending?.path === "status" ? pending.body.status : current}
-              onChange={(e) => {
-                const status = e.target.value;
-                setPending(
-                  status === current
-                    ? null
-                    : {
-                        path: "status",
-                        body: { status },
-                        title:
-                          status === "Delivered"
-                            ? "Confirm delivery now and start the seven-day return window?"
-                            : "Change order to " + status + "?",
-                      },
-                );
-              }}
-            >
-              {cancelled && <option>Cancelled</option>}
-              {stages.map((s) => (
-                <option key={s}>{s}</option>
-              ))}
-            </select>
-          </label>
-          {o.canCancel && !pending && (
+          {readOnly ? (
+            <div>
+              <p className="label">Order status</p>
+              <strong>{current}</strong>
+            </div>
+          ) : (
+            <label>
+              Order status
+              <select
+                disabled={busy || cancelled || current === "Delivered"}
+                value={
+                  pending?.path === "status" ? pending.body.status : current
+                }
+                onChange={(e) => {
+                  const status = e.target.value;
+                  setPending(
+                    status === current
+                      ? null
+                      : {
+                          path: "status",
+                          body: { status },
+                          title:
+                            status === "Delivered"
+                              ? "Confirm delivery now and start the seven-day return window?"
+                              : "Change order to " + status + "?",
+                        },
+                  );
+                }}
+              >
+                {cancelled && <option>Cancelled</option>}
+                {stages.map((s) => (
+                  <option key={s}>{s}</option>
+                ))}
+              </select>
+            </label>
+          )}
+          {!readOnly && o.canCancel && !pending && (
             <button
               className="underline mt-3"
               disabled={busy}
@@ -211,19 +227,22 @@ function Order({ order: o, token, refresh }) {
                 ) : (
                   <>
                     <p>Refund pending. Issue the refund separately.</p>
-                    <button
-                      disabled={busy}
-                      className="underline"
-                      onClick={() =>
-                        setPending({
-                          path: "admin/cancel/refund",
-                          body: {},
-                          title: "Confirm the refund has already been issued?",
-                        })
-                      }
-                    >
-                      Record completed refund
-                    </button>
+                    {!readOnly && (
+                      <button
+                        disabled={busy}
+                        className="underline"
+                        onClick={() =>
+                          setPending({
+                            path: "admin/cancel/refund",
+                            body: {},
+                            title:
+                              "Confirm the refund has already been issued?",
+                          })
+                        }
+                      >
+                        Record completed refund
+                      </button>
+                    )}
                   </>
                 ))}
             </>
@@ -233,7 +252,7 @@ function Order({ order: o, token, refresh }) {
               Delivered {new Date(o.deliveredAt).toLocaleString("en-IN")}
             </p>
           )}
-          {current === "Delivered" && !o.deliveredAt && (
+          {!readOnly && current === "Delivered" && !o.deliveredAt && (
             <form
               className="mt-3"
               onSubmit={(e) => {
@@ -270,35 +289,36 @@ function Order({ order: o, token, refresh }) {
               {new Date(r.requestedAt).toLocaleString("en-IN")}{" "}
               {r.conditionConfirmed && "· Condition confirmed"}
             </p>
-            {r.status === "Received" && (
+            {!readOnly && r.status === "Received" && (
               <p>Issue the refund separately before recording it.</p>
             )}
-            {(actions[r.status] || []).map((status) => (
-              <button
-                key={status}
-                className="underline mr-5 mt-2"
-                disabled={busy}
-                onClick={() =>
-                  setPending({
-                    path: "returns/status",
-                    body: { line: r.line, from: r.status, status },
-                    title:
-                      labels[status] +
-                      " · " +
-                      item.name +
-                      " (" +
-                      item.size +
-                      ")?",
-                  })
-                }
-              >
-                {labels[status]}
-              </button>
-            ))}
+            {!readOnly &&
+              (actions[r.status] || []).map((status) => (
+                <button
+                  key={status}
+                  className="underline mr-5 mt-2"
+                  disabled={busy}
+                  onClick={() =>
+                    setPending({
+                      path: "returns/status",
+                      body: { line: r.line, from: r.status, status },
+                      title:
+                        labels[status] +
+                        " · " +
+                        item.name +
+                        " (" +
+                        item.size +
+                        ")?",
+                    })
+                  }
+                >
+                  {labels[status]}
+                </button>
+              ))}
           </div>
         );
       })}
-      {pending && (
+      {!readOnly && pending && (
         <div className="flex flex-wrap items-center gap-4 mt-5">
           <strong>{pending.title}</strong>
           <button className="btn" disabled={busy} onClick={submit}>

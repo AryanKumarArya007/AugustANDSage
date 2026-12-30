@@ -3,8 +3,8 @@ import { Link, useSearchParams } from "react-router-dom";
 import { loadProducts, post, photo } from "../api";
 import categories from "../categories.json";
 
-export default function List({ token }) {
-  const [catalog, setCatalog] = useState(null),
+export default function List({ token, samples }) {
+  const [catalog, setCatalog] = useState(samples ? { items: samples } : null),
     [error, setError] = useState("");
   const [params, setParams] = useSearchParams(),
     [confirmId, confirm] = useState(null),
@@ -19,6 +19,7 @@ export default function List({ token }) {
     setParams(next, { replace: true });
   }
   useEffect(() => {
+    if (samples) return;
     let active = true;
     loadProducts(token)
       .then((data) => {
@@ -28,8 +29,9 @@ export default function List({ token }) {
     return () => {
       active = false;
     };
-  }, [token]);
+  }, [token, samples]);
   async function toggle(p) {
+    if (samples) return;
     setBusy(true);
     setError("");
     try {
@@ -62,9 +64,11 @@ export default function List({ token }) {
     <>
       <div className="heading">
         <h1>Products</h1>
-        <Link className="btn" to="/add">
-          + Add product
-        </Link>
+        {!samples && (
+          <Link className="btn" to="/add">
+            + Add product
+          </Link>
+        )}
       </div>
       <div className="filters">
         <input
@@ -110,7 +114,10 @@ export default function List({ token }) {
             <p className="label">
               {p.category} / {p.subCategory}
             </p>
-            <Link className="font-semibold" to={"/edit/" + p._id}>
+            <Link
+              className="font-semibold"
+              to={(samples ? "/demo/products/" : "/edit/") + p._id}
+            >
               {p.name}
             </Link>
             <p className="muted">
@@ -122,7 +129,9 @@ export default function List({ token }) {
             <p className="muted">{state(p)}</p>
           </div>
           <div className="flex gap-4 flex-wrap">
-            {confirmId === p._id ? (
+            {samples ? (
+              <Link to={"/demo/products/" + p._id}>View</Link>
+            ) : confirmId === p._id ? (
               <>
                 <button disabled={busy} onClick={() => toggle(p)}>
                   Confirm archive
