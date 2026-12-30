@@ -3,13 +3,13 @@ import { Link, Navigate, useLocation } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import EditorialPage from "../components/EditorialPage";
 import axios from "axios";
-import { toast } from "react-toastify";
 
 export default function Login() {
+  const [message, setMessage] = useState("");
   const [joining, setJoining] = useState(false);
   const [busy, setBusy] = useState(false);
   const [show, setShow] = useState(false);
-  const { token, setToken, backendUrl } = useContext(ShopContext);
+  const { token, signIn, backendUrl } = useContext(ShopContext);
   const location = useLocation();
   if (token)
     return <Navigate to={location.state?.from || "/account"} replace />;
@@ -20,19 +20,19 @@ export default function Login() {
     details.email = details.email.trim();
     if (joining) {
       details.name = details.name.trim();
-      if (!details.name) return toast.error("Enter your name");
+      if (!details.name) return setMessage("Enter your name");
     }
+    setMessage("");
     setBusy(true);
     try {
       const { data } = await axios.post(
         backendUrl + "/api/user/" + (joining ? "register" : "login"),
         details,
       );
-      if (!data.success) return toast.error(data.message);
-      localStorage.setItem("token", data.token);
-      setToken(data.token);
+      if (!data.success) return setMessage(data.message);
+      await signIn(data.token);
     } catch {
-      toast.error("Could not reach the store. Please try again.");
+      setMessage("Could not reach the store. Please try again.");
     } finally {
       setBusy(false);
     }
@@ -99,6 +99,11 @@ export default function Login() {
             {show ? "Hide" : "Show"}
           </button>
         </div>
+        {message && (
+          <p role="status" className="my-3 text-sm text-red-800">
+            {message}
+          </p>
+        )}
         <button className="btn" disabled={busy}>
           <span>
             {busy ? "Please wait…" : joining ? "Create account" : "Sign in"}
@@ -110,6 +115,7 @@ export default function Login() {
         <button
           disabled={busy}
           onClick={() => {
+            setMessage("");
             setJoining(!joining);
             setShow(false);
           }}

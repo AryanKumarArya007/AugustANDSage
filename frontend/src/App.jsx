@@ -1,7 +1,8 @@
 import Addresses from "./pages/Addresses";
 import Wishlist from "./pages/Wishlist";
 import Account from "./pages/Account";
-import React, { useEffect } from "react";
+import { ShopContext } from "./context/ShopContext";
+import React, { useEffect, useContext } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -16,21 +17,36 @@ import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import SearchBar from "./components/SearchBar";
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
 import Verify from "./pages/Verify";
 
 const App = () => {
+  const { storeError, setStoreError, cartError, retryBag } =
+    useContext(ShopContext);
   const location = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [location.pathname, location.search]);
   return (
     <>
-      <ToastContainer />
       <Navbar />
       <SearchBar />
       <main className={location.pathname === "/" ? "" : "wrap"}>
+        {storeError && (
+          <p role="status" className="wrap py-3 text-red-800">
+            {storeError}{" "}
+            <button className="underline" onClick={() => setStoreError("")}>
+              Dismiss
+            </button>
+          </p>
+        )}
+        {cartError && (
+          <p role="status" className="wrap py-3 text-red-800">
+            Bag sync failed. {cartError}{" "}
+            <button className="underline" onClick={retryBag}>
+              Reload bag
+            </button>
+          </p>
+        )}
         <Routes>
           <Route
             path="/addresses"

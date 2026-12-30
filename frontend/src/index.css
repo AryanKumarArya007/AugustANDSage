@@ -1156,3 +1156,12 @@ textarea {
     height: 19svh;
   }
 }
+
+/* Keep native form controls on the same face as the storefront. */
+button,
+input,
+textarea,
+select,
+option {
+  font-family: inherit;
+}

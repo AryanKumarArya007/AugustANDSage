@@ -5,9 +5,9 @@ import CartTotal from "../components/CartTotal";
 import { assets } from "../assets/assets";
 import { ShopContext } from "../context/ShopContext";
 import axios from "axios";
-import { toast } from "react-toastify";
 
 const PlaceOrder = () => {
+  const [message, setMessage] = useState("");
   const [method, setMethod] = useState("cod");
   const {
     profile,
@@ -15,7 +15,9 @@ const PlaceOrder = () => {
     backendUrl,
     token,
     cartItems,
-    setCartItems,
+    cartBusy,
+    cartError,
+    clearBag,
     getCartAmount,
     delivery_fee,
     products,
@@ -59,11 +61,11 @@ const PlaceOrder = () => {
           );
           if (data.success) {
             navigate("/orders");
-            setCartItems({});
+            clearBag();
           }
         } catch (error) {
           console.log(error);
-          toast.error(error);
+          setMessage(error.message);
         }
       },
     };
@@ -73,8 +75,10 @@ const PlaceOrder = () => {
 
   const onSubmitHandler = async (event) => {
     event.preventDefault();
+    if (cartBusy || cartError) return;
 
     try {
+      setMessage("");
       let orderItems = [];
 
       for (const items in cartItems) {
@@ -93,7 +97,7 @@ const PlaceOrder = () => {
           }
         }
       }
-      if (!orderItems.length) return toast.error("Your bag is empty");
+      if (!orderItems.length) return setMessage("Your bag is empty");
       let orderData = {
         address: formData,
         items: orderItems,
@@ -109,10 +113,10 @@ const PlaceOrder = () => {
             { headers: { token } },
           );
           if (response.data.success) {
-            setCartItems({});
+            clearBag();
             navigate("/orders");
           } else {
-            toast.error(response.data.message);
+            setMessage(response.data.message);
           }
           break;
 
@@ -126,7 +130,7 @@ const PlaceOrder = () => {
             const { session_url } = responseStripe.data;
             window.location.replace(session_url);
           } else {
-            toast.error(responseStripe.data.message);
+            setMessage(responseStripe.data.message);
           }
 
           break;
@@ -147,7 +151,7 @@ const PlaceOrder = () => {
       }
     } catch (error) {
       console.log(error);
-      toast.error(error.message);
+      setMessage(error.message);
     }
   };
 
@@ -318,9 +322,15 @@ const PlaceOrder = () => {
             </div>
           </div>
 
+          {message && (
+            <p role="status" className="my-3 text-sm text-red-800">
+              {message}
+            </p>
+          )}
           <div className="w-full text-end mt-8">
             <button
               type="submit"
+              disabled={cartBusy || !!cartError}
               className="bg-black text-white px-16 py-3 text-sm"
             >
               PLACE ORDER

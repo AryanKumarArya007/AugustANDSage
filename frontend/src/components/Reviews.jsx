@@ -2,9 +2,9 @@ import { useContext, useState, useEffect } from "react";
 import { ShopContext } from "../context/ShopContext";
 import { Link } from "react-router-dom";
 import axios from "axios";
-import { toast } from "react-toastify";
 export default function Reviews({ productId }) {
   const { token, backendUrl } = useContext(ShopContext);
+  const [message, setMessage] = useState("");
   const [reviews, setReviews] = useState([]);
   const [error, setError] = useState(false);
   const [rating, setRating] = useState(0);
@@ -28,7 +28,8 @@ export default function Reviews({ productId }) {
   async function submit(e) {
     e.preventDefault();
     if (!rating || !text.trim())
-      return toast.error("Choose stars and add a comment");
+      return setMessage("Choose stars and add a comment");
+    setMessage("");
     setBusy(true);
     try {
       const { data } = await axios.post(
@@ -36,14 +37,13 @@ export default function Reviews({ productId }) {
         { rating, text },
         { headers: { token } },
       );
-      if (!data.success) return toast.error(data.message);
+      if (!data.success) return setMessage(data.message);
       setReviews(data.reviews);
       setError(false);
       setRating(0);
       setText("");
-      toast.success("Review saved");
     } catch (e) {
-      toast.error(e.response?.data.message || "Could not save review");
+      setMessage(e.response?.data.message || "Could not save review");
     } finally {
       setBusy(false);
     }
@@ -92,6 +92,11 @@ export default function Reviews({ productId }) {
             value={text}
             onChange={(e) => setText(e.target.value)}
           />
+          {message && (
+            <p role="status" className="my-3 text-sm text-red-800">
+              {message}
+            </p>
+          )}
           <button disabled={busy} className="btn">
             <span>Save review</span>
           </button>

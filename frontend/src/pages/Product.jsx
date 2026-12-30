@@ -4,7 +4,6 @@ import { useContext, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
-import { toast } from "react-toastify";
 import { thumbnail } from "../utils/thumbnail";
 import { isFitPhoto, productPhoto } from "../utils/gallery";
 import ProductInfo from "../components/ProductInfo";
@@ -25,6 +24,7 @@ export default function Product() {
 }
 function Details({ product: p }) {
   const { currency, addToCart, products } = useContext(ShopContext);
+  const [missingSize, setMissingSize] = useState(false);
   const [size, setSize] = useState(p.sizes.length === 1 ? p.sizes[0] : "");
   const [photo, setPhoto] = useState(p.image[0]);
   const related = products
@@ -77,7 +77,10 @@ function Details({ product: p }) {
             {isFitPhoto(photo) && (
               <figcaption className="flex flex-wrap justify-between gap-2 mt-2 text-xs text-stone-700">
                 <span>Fit reference · Same style in a different shade</span>
-                <button className="underline" onClick={() => setPhoto(productPhoto(p.image))}>
+                <button
+                  className="underline"
+                  onClick={() => setPhoto(productPhoto(p.image))}
+                >
                   See exact colour
                 </button>
               </figcaption>
@@ -114,12 +117,17 @@ function Details({ product: p }) {
                 </button>
               ))}
             </div>
+            {missingSize && !size && (
+              <p role="status" className="mb-3 text-red-800">
+                Choose a size first.
+              </p>
+            )}
           </fieldset>
           <button
             className="btn w-full"
             onClick={() => {
               addToCart(p._id, size);
-              if (size) toast.success("Added to bag");
+              setMissingSize(!size);
             }}
           >
             <span>Add to bag</span>

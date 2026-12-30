@@ -1,14 +1,13 @@
 import { useContext } from "react";
 import { Link, Navigate, useLocation } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
-import { toast } from "react-toastify";
 export default function Account({ children }) {
   const {
     profile,
     saveAccount,
     token,
     setToken,
-    setCartItems,
+    clearBag,
     accountError,
     navigate,
   } = useContext(ShopContext);
@@ -18,18 +17,15 @@ export default function Account({ children }) {
   function logout() {
     localStorage.removeItem("token");
     setToken("");
-    setCartItems({});
+    clearBag();
     navigate("/");
   }
   async function submit(e) {
     e.preventDefault();
-    if (
-      await saveAccount(
-        "profile",
-        Object.fromEntries(new FormData(e.currentTarget)),
-      )
-    )
-      toast.success("Profile updated");
+    await saveAccount(
+      "profile",
+      Object.fromEntries(new FormData(e.currentTarget)),
+    );
   }
   return (
     <>

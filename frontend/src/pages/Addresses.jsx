@@ -1,6 +1,5 @@
 import { useContext, useState } from "react";
 import { ShopContext } from "../context/ShopContext";
-import { toast } from "react-toastify";
 const fields = {
   firstName: "First name",
   lastName: "Last name",
@@ -15,6 +14,7 @@ const fields = {
 export default function Addresses() {
   const { profile, saveAccount, accountError } = useContext(ShopContext);
   const [editing, setEditing] = useState(null);
+  const [deleting, setDeleting] = useState(null);
   const [busy, setBusy] = useState(false);
   if (!profile) return <p>{accountError || "Loading addresses…"}</p>;
   const list = profile.addresses || [];
@@ -22,7 +22,7 @@ export default function Addresses() {
     setBusy(true);
     if (await saveAccount("addresses", { addresses })) {
       setEditing(null);
-      toast.success("Addresses updated");
+      setDeleting(null);
     }
     setBusy(false);
   }
@@ -55,20 +55,29 @@ export default function Addresses() {
                 <button
                   disabled={busy}
                   className="underline mt-4 mr-5"
-                  onClick={() => setEditing(i)}
+                  onClick={() => {
+                    setDeleting(null);
+                    setEditing(i);
+                  }}
                 >
                   Edit
                 </button>
                 <button
                   disabled={busy}
                   className="underline"
-                  onClick={() => {
-                    if (window.confirm("Delete this address?"))
-                      save(list.filter((_, j) => j !== i));
-                  }}
+                  onClick={() =>
+                    deleting === i
+                      ? save(list.filter((_, j) => j !== i))
+                      : setDeleting(i)
+                  }
                 >
-                  Delete
+                  {deleting === i ? "Confirm deletion" : "Delete"}
                 </button>
+                {deleting === i && (
+                  <button className="ml-4" onClick={() => setDeleting(null)}>
+                    Cancel
+                  </button>
+                )}
               </article>
             ))}
           </div>
