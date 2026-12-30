@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://august-frontend2.vercel.app/"><strong>Explore the live store →</strong></a>
+  <a href="https://august-frontend2.vercel.app/"><strong>Shop August &amp; Sage</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://august-admin.vercel.app/demo"><strong>Explore the admin demo →</strong></a>
+  <a href="https://august-admin.vercel.app/"><strong>Admin Dashboard</strong></a>
   &nbsp; · &nbsp;
-  <a href="#admin-dashboard">Dashboard screenshots</a>
+  <a href="https://august-admin.vercel.app/demo"><strong>Admin Dashboard Demo</strong></a>
 </p>
 
 ![August & Sage homepage with a model in a black belted coat against the oversized wordmark](docs/screenshots/home.jpg)
