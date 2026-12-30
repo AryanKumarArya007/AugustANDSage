@@ -85,11 +85,15 @@ export default function ProductInfo({ product, selected }) {
         )}
       </Panel>
       <Panel title="Composition, care & origin">
-        {composition && <p>
-          <strong>{product.composition ? "Composition" : "Fabric guide"}</strong>
-          <br />
-          {composition}
-        </p>}
+        {composition && (
+          <p>
+            <strong>
+              {product.composition ? "Composition" : "Fabric guide"}
+            </strong>
+            <br />
+            {composition}
+          </p>
+        )}
         <p>
           <strong>Care</strong>
           <br />
@@ -111,12 +115,17 @@ export default function ProductInfo({ product, selected }) {
           .
         </p>
         <p>
-          We offer free returns within seven days. To request a return or
-          exchange,{" "}
-          <Link to="/contact" className="underline">
-            contact customer care
+          Request a free return within seven days of delivery. Items must be
+          unworn, unwashed and in their original condition with all tags
+          attached.
+        </p>
+        <p>
+          Open{" "}
+          <Link to="/orders" className="underline">
+            My orders
           </Link>{" "}
-          with your order number and the item name.
+          and select <strong>Return item</strong>. For another size, return the
+          original item and place a new order.
         </p>
       </Panel>
       <p className="text-xs text-stone-600 py-3">

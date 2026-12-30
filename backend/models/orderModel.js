@@ -9,6 +9,14 @@ const orderSchema =new mongoose.Schema({
     paymentMethod:{type:String ,required:true},
     payment:{type:Boolean ,required:true,default:false},
     date:{type:Number ,required:true},
+    deliveredAt: Number,
+    returns: [{
+        line: {type:Number, required:true},
+        requestedAt: {type:Number, required:true},
+        conditionConfirmed: {type:Boolean, required:true},
+        status: {type:String, enum:["Requested","Approved","Declined","Received","Refund recorded"], required:true},
+        updatedAt: Number
+    }],
 })
 
 const orderModel=mongoose.models.order || mongoose.model("order",orderSchema)

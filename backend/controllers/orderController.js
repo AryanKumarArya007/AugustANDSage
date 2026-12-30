@@ -2,6 +2,7 @@ import orderModel from "../models/orderModel.js"
 import userModel from "../models/userModel.js";
 import Stripe from "stripe";
 import razorpay from "razorpay";
+import { changeDeliveryStatus, returnDeadline } from "./returns.js";
 
 //global variables
 const currency="inr"
@@ -196,8 +197,8 @@ const allOrders=async(req ,res)=>{
 const userOrders=async(req ,res)=>{
     try{
         const {userId}=req.body
-        const orders=await orderModel.find({userId})
-        res.json({success:true,orders})
+        const orders=await orderModel.find({userId}).lean()
+        res.json({success:true,orders:orders.map(order=>({...order,returnUntil:returnDeadline(order)}))})
     }catch(error){
         console.log(error)
         res.json({success:false,message:error.message})
@@ -208,8 +209,8 @@ const userOrders=async(req ,res)=>{
 //update order status 
 const updateStatus=async (req ,res)=>{
     try{
-        const {orderId,status}=req.body
-         await orderModel.findByIdAndUpdate(orderId,{status})
+         const updated=await changeDeliveryStatus(orderModel,req.body)
+         if(!updated) return res.json({success:false,message:"Check the order status and delivery date. A recorded delivery cannot be reset."})
          res.json({success:true,message:'Status Updated'})
     }catch(error){
         console.log(error)
