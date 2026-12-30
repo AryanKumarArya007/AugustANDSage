@@ -1,4 +1,5 @@
 import { webhook } from "./controllers/payments.js";
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import 'dotenv/config'
@@ -24,6 +25,9 @@ app.use(cors());
 
 
 //api endpoints
+app.get('/favicon.ico', (_req, res) => {
+    res.sendFile(fileURLToPath(new URL('./favicon.ico', import.meta.url)));
+});
 app.use('/api/user',userRouter);
 app.use('/api/product',productRouter)
 app.use('/api/cart',cartRouter)
