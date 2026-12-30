@@ -2956,5 +2956,103 @@
     "category": "Men",
     "subCategory": "Trousers",
     "bestseller": false
+  },
+  {
+    "_id": "as-long-coat-sand",
+    "category": "Men",
+    "subCategory": "Long Coats",
+    "name": "Sand single-breasted long coat",
+    "description": "A clean line of buttons and slanted pockets keep the front simple. Wear it open over a dark knit.",
+    "price": 2799,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": [
+      "/catalog/coat-sand-0.webp",
+      "/catalog/coat-sand-1.webp",
+      "/catalog/coat-sand-2.webp",
+      "/catalog/coat-sand-3.webp"
+    ],
+    "composition": "90% polyester, 10% wool. Sleeve lining 100% polyester.",
+    "care": "Dry clean only.",
+    "measurements": "L · Front 101 cm, back 98 cm, sleeve 67.5 cm.",
+    "bestseller": false
+  },
+  {
+    "_id": "as-long-coat-ink",
+    "category": "Men",
+    "subCategory": "Long Coats",
+    "name": "Black wool-blend long coat",
+    "description": "Notched lapels frame the neckline of this knee-length coat. Welt pockets sit neatly against the sides.",
+    "price": 2999,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": [
+      "/catalog/coat-ink-0.webp",
+      "/catalog/coat-ink-1.webp",
+      "/catalog/coat-ink-2.webp",
+      "/catalog/coat-ink-3.webp"
+    ],
+    "composition": "50% wool, 39% polyester, 6% acrylic, 3% polyamide, 1% cotton, 1% rayon. Lining 100% polyester.",
+    "care": "Dry clean only.",
+    "measurements": "L · Back 111 cm, sleeve 68.5 cm.",
+    "bestseller": false
+  },
+  {
+    "_id": "as-long-coat-tie",
+    "category": "Women",
+    "subCategory": "Long Coats",
+    "name": "Black belted long coat",
+    "description": "Tie the narrow belt at the waist or let it hang loose for a relaxed line over wide trousers.",
+    "price": 2799,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": [
+      "/catalog/coat-tie-0.webp",
+      "/catalog/coat-tie-1.webp",
+      "/catalog/coat-tie-2.webp",
+      "/catalog/coat-tie-3.webp"
+    ],
+    "composition": "Shell and pocket lining 100% polyester.",
+    "care": "Dry cleaning permitted. Follow the care label.",
+    "measurements": "EU 38 · Back 109 cm, sleeve 62 cm.",
+    "bestseller": false
+  },
+  {
+    "_id": "as-long-coat-oat",
+    "category": "Women",
+    "subCategory": "Long Coats",
+    "name": "Beige double-breasted long coat",
+    "description": "Broad lapels and flap pockets give this long, softly structured coat its shape. Contrast it with dark denim.",
+    "price": 2999,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": [
+      "/catalog/coat-oat-0.webp",
+      "/catalog/coat-oat-1.webp",
+      "/catalog/coat-oat-2.webp",
+      "/catalog/coat-oat-3.webp"
+    ],
+    "composition": "Shell and pocket lining 100% polyester.",
+    "care": "Dry cleaning permitted. Follow the care label.",
+    "measurements": "S · Back 118 cm.",
+    "bestseller": false
   }
 ]

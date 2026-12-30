@@ -7,15 +7,17 @@ const read = (path) => readFileSync(new URL(path, import.meta.url));
 const catalog = JSON.parse(read("../src/assets/catalog.json"));
 const categories = JSON.parse(read("../../admin/src/categories.json"));
 
-test("Six distinct products in every department category", () => {
+test("Six products per original category and two long coats per adult department", () => {
   for (const [department, types] of Object.entries(categories)) {
-    assert.ok([6, 7].includes(types.length));
+    const adult = ["Men", "Women"].includes(department);
+    assert.equal(types.includes("Long Coats"), adult);
+    assert.equal(types.length, adult ? 8 : 6);
     for (const type of types) {
       assert.equal(
         catalog.filter(
           (p) => p.category === department && p.subCategory === type,
         ).length,
-        6,
+        type === "Long Coats" ? 2 : 6,
         department + " / " + type,
       );
     }
