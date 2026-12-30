@@ -1,151 +1,312 @@
-import categories from '../categories.json'
-import React, { useState } from 'react'
-import {assets} from "../assets/assets"
-import axios from "axios"
-import { backendUrl } from '../App'
-import { toast } from 'react-toastify'
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import categories from "../categories.json";
+import { loadProducts, photo, post } from "../api";
 
-const Add = ({token}) => {
-
-    const [image1, setImage1]=useState(false)
-    const [image2, setImage2]=useState(false)
-    const [image3, setImage3]=useState(false)
-    const [image4, setImage4]=useState(false)
-
-    const [name, setName]=useState("");
-    const [description, setDescription]=useState("")
-    const [composition, setComposition]=useState("")
-    const [origin, setOrigin]=useState("")
-    const [price, setPrice]=useState("")
-    const [category, setCategory]=useState("Men")
-    const [subCategory, setSubCategory]=useState(categories.Men[0])
-    const [bestseller, setBestseller]=useState(false)
-    const [sizes, setSizes]=useState([])
-    
-
-
-    const onSubmitHandler =async (e)=> {
-        e.preventDefault();
-
-        try{
-
-            const formData=new FormData()
-
-            formData.append("name",name)
-            formData.append("description",description)
-            formData.append("composition",composition.trim())
-            formData.append("origin",origin.trim())
-            formData.append("price",price)
-            formData.append("category",category)
-            formData.append("subCategory",subCategory)
-            formData.append("bestseller",bestseller)
-            formData.append("sizes",JSON.stringify(sizes.map(s=>s.trim()).filter(Boolean)))
-
-          image1  && formData.append("image1",image1)
-          image2  && formData.append("image2",image2)
-          image3 && formData.append("image3",image3)
-          image4  && formData.append("image4",image4)
-
-          const response =await axios.post(backendUrl+ "/api/product/add",formData,{headers:{token}})
-          
-            if(response.data.success){
-                toast.success(response.data.message)
-                setName('')
-                setDescription("")
-                setComposition("")
-                setOrigin("")
-                setImage1(false)
-                setImage2(false)
-                setImage3(false)
-                setImage4(false)
-                setPrice('')
-
-
-            }else{
-                toast.error(response.data.message)
-            }
-
-        }catch(error){
-            console.log(error)
-            toast.error(error.message  )
-        }
-    }
-
+export default function Add({ token }) {
+  const { id } = useParams();
+  const [product, setProduct] = useState(null),
+    [error, setError] = useState("");
+  useEffect(() => {
+    if (!id) return;
+    let active = true;
+    loadProducts(token)
+      .then(({ items }) => {
+        const match = items.find((p) => p._id === id);
+        if (!match) throw new Error("This product could not be loaded.");
+        if (active) setProduct(match);
+      })
+      .catch((e) => setError(e.message));
+    return () => {
+      active = false;
+    };
+  }, [id, token]);
+  if (id && !product) return <p>{error || "Loading product…"}</p>;
   return (
-    <form  onSubmit={onSubmitHandler} className='flex flex-col w-full items-start gap-3'>
-        <div>
-            <p className='mb-2'>Upload images</p>
-            {category !== "Accessories" && subCategory !== "Sneakers" && <p className="mb-2 text-sm">Use 3–4 real photos of the same garment on a model, showing different angles.</p>}
-        </div>
-
-        <div className='flex gap-2'>
-            <label htmlFor='image1'>
-                <img className='w-20'   src={!image1 ? assets.upload_area : URL.createObjectURL(image1)} alt=""/>
-                <input onChange={(e)=>setImage1(e.target.files[0])} type='file' id='image1' hidden />
-            </label>
-             <label htmlFor='image2'>
-                <img className='w-20' src={!image2 ? assets.upload_area : URL.createObjectURL(image2)} alt=""/>
-                <input onChange={(e)=>setImage2(e.target.files[0])} type='file' id='image2' hidden />
-            </label>
-             <label htmlFor='image3'>
-                <img className='w-20'  src={!image3 ? assets.upload_area : URL.createObjectURL(image3)} alt=""/>
-                <input onChange={(e)=>setImage3(e.target.files[0])} type='file' id='image3' hidden />
-            </label>
-             <label htmlFor='image4'>
-                <img className='w-20'  src={!image4 ? assets.upload_area : URL.createObjectURL(image4)} alt=""/>
-                <input onChange={(e)=>setImage4(e.target.files[0])} type='file' id='image4' hidden />
-            </label>
-        </div>
-
-        <div className='w-full'>
-            <p className='mb-2'>Product Name</p>
-            <input onChange={(e)=>setName(e.target.value)} value={name} className='w-full max-w-[500px] px-3 py-2' type='text' placeholder='Type name of the product' required />
-        </div>
-        <div className='w-full'>
-            <p className='mb-2'>Product description</p>
-            <textarea  onChange={(e)=>setDescription(e.target.value)} value={description} className='w-full max-w-[500px] px-3 py-2' type='text' placeholder='Write about the product' required />
-        </div>
-          <label className="w-full">Composition
-            <input className="block w-full max-w-[500px] px-3 py-2" value={composition} onChange={e=>setComposition(e.target.value)} placeholder="Fabric or fibre blend" />
-          </label>
-          <label className="w-full">Country of manufacture
-            <input className="block w-full max-w-[500px] px-3 py-2" value={origin} onChange={e=>setOrigin(e.target.value)} placeholder="Verified country of origin" />
-          </label>
-
-
-        <div className='flex flex-col sm:flex-row gap-2 w-full sm:gap-8'>
-            <div>
-                <p  className='mb-2'>Category</p>
-                <select onChange={(e)=>{setCategory(e.target.value);setSubCategory(categories[e.target.value][0]);setSizes([])}}  className='w-full px-3 py-2'>
-                    <option value="Men">Men</option>
-                    <option value="Women">Women</option>
-                    <option value="Kids">Kids</option><option>Accessories</option>
-
-                </select>
-            </div>
-
-            <div>
-                <p className='mb-2'>SubCategory</p>
-                <select value={subCategory} onChange={(e)=>setSubCategory(e.target.value)} className='w-full px-3 py-2'>
-                    {categories[category].map(c=><option key={c}>{c}</option>)} </select>
-            </div>
-            <div>
-                <p className='mb-2'>Product Price (₹)</p>
-                <input onChange={(e)=>setPrice(e.target.value)} value={price} className='w-full px-3 py-2 sm:w-[120px]' type='number' min='800' max='3000' required placeholder='1499' />
-            </div>
-        </div>
-
-        <div>
-            <label>Product sizes, separated by commas<input required className="block w-full p-2" placeholder="S, M, L or One size" value={sizes.join(',')} onChange={e=>setSizes(e.target.value.split(','))}/></label></div>
-<div className='flex gap-2 mt-2'>
-            <input onChange={()=>setBestseller(prev => !prev)} checked={bestseller} type='checkbox' id='bestseller' />
-            <label className='cursor-pointer' htmlFor='bestseller' >Add to Bestseller</label>
-        </div>
-
-        <button type="submit" className='w-28 py-3 mt-4 bg-black text-white' >ADD</button>
-      
-    </form>
-  )
+    <Editor
+      token={token}
+      product={product || { category: "Men", sizes: [], image: [] }}
+    />
+  );
 }
 
-export default Add
+function PhotoSlot({ src, onChange, index }) {
+  const [preview, setPreview] = useState("");
+  useEffect(() => {
+    if (!(src instanceof File)) {
+      setPreview(photo(src));
+      return;
+    }
+    const url = URL.createObjectURL(src);
+    setPreview(url);
+    return () => URL.revokeObjectURL(url);
+  }, [src]);
+  return (
+    <div>
+      <label className="photo">
+        {preview ? (
+          <img src={preview} alt={"Product view " + (index + 1)} />
+        ) : (
+          <span>+ Photo {index + 1}</span>
+        )}
+        <input
+          aria-label={"Photo " + (index + 1)}
+          type="file"
+          accept="image/jpeg,image/webp,image/png,image/avif"
+          onChange={(e) => {
+            if (e.target.files[0]) onChange(e.target.files[0]);
+            e.target.value = "";
+          }}
+        />
+      </label>
+      {src && (
+        <button
+          type="button"
+          className="mt-2 text-xs"
+          onClick={() => onChange(null)}
+        >
+          Remove
+        </button>
+      )}
+    </div>
+  );
+}
+
+function Editor({ product: p, token }) {
+  const navigate = useNavigate();
+  const [department, setDept] = useState(p.category);
+  const [type, setType] = useState(p.subCategory || categories[p.category][0]);
+  const [options, setOptions] = useState(p.sizes.join(", "));
+  const [chart, setChart] = useState(
+    Object.fromEntries((p.sizeChart || []).map((r) => [r.size, r.value])),
+  );
+  const sizes = [
+    ...new Set(
+      options
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean),
+    ),
+  ];
+  const [photos, setPhotos] = useState(p.image);
+  const [error, setError] = useState(""),
+    [busy, setBusy] = useState(false);
+  const apparel = department !== "Accessories" && type !== "Sneakers";
+  async function submit(e) {
+    e.preventDefault();
+    const files = photos.filter((x) => x instanceof File);
+    if (files.reduce((sum, f) => sum + f.size, 0) > 4 * 1024 * 1024)
+      return setError("Keep new photos under 4 MB in total.");
+    if (photos.filter(Boolean).length < (apparel ? 3 : 1))
+      return setError(
+        apparel ? "Add at least three on-model photos." : "Add a photo.",
+      );
+    if (!sizes.length) return setError("Enter a size or One size.");
+    const rows = sizes
+      .map((size) => ({ size, value: chart[size]?.trim() }))
+      .filter((r) => r.value);
+    if (rows.length && rows.length !== sizes.length)
+      return setError("Complete every measurement or leave all rows blank.");
+    const body = new FormData(e.currentTarget);
+    if (p._id) body.set("id", p._id);
+    body.set("sizes", JSON.stringify(sizes));
+    body.set("sizeChart", JSON.stringify(rows));
+    body.set(
+      "keep",
+      JSON.stringify(
+        photos.map((src) => (typeof src === "string" ? src : null)),
+      ),
+    );
+    photos.forEach((file, i) => {
+      if (file instanceof File) body.set("image" + (i + 1), file);
+    });
+    setBusy(true);
+    setError("");
+    try {
+      await post("product/add", token, body);
+      navigate("/list");
+    } catch (err) {
+      setError(err.message);
+      setBusy(false);
+    }
+  }
+  return (
+    <>
+      <div className="heading">
+        <h1>{p._id ? "Edit product" : "Add product"}</h1>
+        <Link to="/list">Cancel</Link>
+      </div>
+      <form onSubmit={submit} className="editor">
+        <fieldset>
+          <legend>Listing</legend>
+          <label>
+            Product name
+            <input required name="name" defaultValue={p.name} />
+          </label>
+          <label>
+            Product description
+            <textarea
+              rows="3"
+              name="description"
+              required
+              defaultValue={p.description}
+            />
+          </label>
+          <div className="grid sm:grid-cols-2 gap-4">
+            <label>
+              Department
+              <select
+                name="category"
+                value={department}
+                onChange={(e) => {
+                  setDept(e.target.value);
+                  setType(categories[e.target.value][0]);
+                }}
+              >
+                {Object.keys(categories).map((d) => (
+                  <option key={d}>{d}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Category
+              <select
+                name="subCategory"
+                value={type}
+                onChange={(e) => setType(e.target.value)}
+              >
+                {[...new Set([...categories[department], type])].map((t) => (
+                  <option key={t}>{t}</option>
+                ))}
+              </select>
+            </label>
+          </div>
+          <label>
+            Price in rupees
+            <input
+              type="number"
+              min="800"
+              max="3000"
+              name="price"
+              required
+              defaultValue={p.price}
+            />
+          </label>
+          <label>
+            <input
+              type="checkbox"
+              name="bestseller"
+              value="true"
+              defaultChecked={p.bestseller}
+            />{" "}
+            Feature as a bestseller
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Gallery</legend>
+          <p className="muted">
+            {apparel
+              ? "Use 3–4 real photos of the garment on a model from different angles."
+              : "Use 1–4 product photos."}{" "}
+            The first image is the cover. Select a photo to replace it.
+          </p>
+          <div className="grid grid-cols-2 gap-4">
+            {[0, 1, 2, 3].map((i) => (
+              <PhotoSlot
+                key={i}
+                index={i}
+                src={photos[i]}
+                onChange={(src) => {
+                  const next = photos.slice();
+                  next[i] = src;
+                  setPhotos(next);
+                }}
+              />
+            ))}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Size & fit</legend>
+          <label>
+            Sizes, separated by commas
+            <input
+              required
+              placeholder="S, M, L or One size"
+              value={options}
+              onChange={(e) => setOptions(e.target.value)}
+            />
+          </label>
+          <label>
+            Measurement notes
+            <textarea
+              name="measurements"
+              defaultValue={p.measurements}
+              placeholder="Fit, length or dimensions with units"
+            />
+          </label>
+          {!!sizes.length && (
+            <p className="muted">
+              Enter garment measurements with units for each size, or leave all
+              blank to use the general size guide where available.
+            </p>
+          )}
+          {sizes.map((size) => (
+            <label key={size}>
+              {size}
+              <input
+                placeholder="Chest 96 cm, length 68 cm"
+                value={Object.hasOwn(chart, size) ? chart[size] : ""}
+                onChange={(e) => setChart({ ...chart, [size]: e.target.value })}
+              />
+            </label>
+          ))}
+        </fieldset>
+        <fieldset>
+          <legend>Materials & delivery</legend>
+          <label>
+            Composition
+            <input
+              name="composition"
+              defaultValue={p.composition}
+              placeholder="Fabric or fibre percentages"
+            />
+          </label>
+          <label>
+            Care instructions
+            <textarea
+              name="care"
+              defaultValue={p.care}
+              placeholder="Washing, drying and ironing"
+            />
+          </label>
+          <label>
+            Country of origin
+            <input
+              name="origin"
+              defaultValue={p.origin}
+              placeholder="Country of manufacture"
+            />
+          </label>
+          <label>
+            Additional shipping information
+            <textarea
+              name="shippingNote"
+              defaultValue={p.shippingNote}
+              placeholder="Dispatch or handling details"
+            />
+          </label>
+          <p className="muted">
+            The standard shipping fee and return policy apply automatically.
+          </p>
+        </fieldset>
+        <div className="col-span-full flex flex-wrap justify-end items-center gap-5">
+          {error && <p role="status">{error}</p>}
+          {p.archived && <p>Archived until restored in Products.</p>}
+          <button className="btn" disabled={busy}>
+            {busy ? "Saving…" : p._id ? "Save changes" : "Publish product"}
+          </button>
+        </div>
+      </form>
+    </>
+  );
+}

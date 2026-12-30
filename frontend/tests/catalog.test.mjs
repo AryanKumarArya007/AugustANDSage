@@ -1,9 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { section } from "../src/utils/category.js";
+import { section } from "../../backend/utils/category.js";
 import { thumbnail } from "../src/utils/thumbnail.js";
-import { storefrontProducts } from "../src/utils/storefront.js";
+import { storefrontProducts } from "../../backend/utils/storefront.js";
 import { isFitPhoto, productPhoto } from "../src/utils/gallery.js";
 import { sizeGuide } from "../src/utils/sizeGuide.js";
 

@@ -1,4 +1,5 @@
   {
+    "headers":[{"source":"/store-catalog.json","headers":[{"key":"Access-Control-Allow-Origin","value":"*"}]}],
     "rewrites": [
       {
         "source": "/(.*)",

@@ -10,6 +10,7 @@ export default function Cart() {
     currency,
     cartItems,
     cartBusy,
+    catalogReady,
     cartError,
     updateQuantity,
     navigate,
@@ -24,7 +25,7 @@ export default function Cart() {
       <h1 className="font-bold text-4xl mb-8">Your bag</h1>
       {!lines.length &&
         !cartError &&
-        (cartBusy ? (
+        (cartBusy || !catalogReady ? (
           <p>Loading your bag…</p>
         ) : (
           <p>
@@ -94,7 +95,7 @@ export default function Cart() {
             <CartTotal />
             <button
               className="btn w-full my-6"
-              disabled={cartBusy || !!cartError}
+              disabled={cartBusy || !!cartError || !catalogReady}
               onClick={() => navigate("/place-order")}
             >
               <span>Proceed to checkout</span>

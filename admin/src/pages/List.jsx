@@ -1,88 +1,148 @@
-import axios from 'axios'
-import React, { useEffect, useState } from 'react'
-import { backendUrl, currency } from '../App'
-import { toast } from 'react-toastify'
+import { useEffect, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
+import { loadProducts, post, photo } from "../api";
+import categories from "../categories.json";
 
-const List = ({token}) => {
-
-  const [list ,setList]=useState([])
-
-  const festchList=async ()=>{
-    try{
-      const response=await axios.get(backendUrl+'/api/product/list')
-      if(response.data.success){
-        setList(response.data.products);
-      }else{
-        toast.error(response.data.message)
-      }
-      
-    }catch(error){
-      console.log(error)
-      toast.error(error.message)
+export default function List({ token }) {
+  const [catalog, setCatalog] = useState(null),
+    [error, setError] = useState("");
+  const [params, setParams] = useSearchParams(),
+    [confirmId, confirm] = useState(null),
+    [busy, setBusy] = useState(false);
+  const dept = params.get("department") || "",
+    search = params.get("q") || "",
+    status = params.get("status") || "";
+  function filter(key, value) {
+    const next = new URLSearchParams(params);
+    if (value) next.set(key, value);
+    else next.delete(key);
+    setParams(next, { replace: true });
+  }
+  useEffect(() => {
+    let active = true;
+    loadProducts(token)
+      .then((data) => {
+        if (active) setCatalog(data);
+      })
+      .catch((e) => setError(e.message));
+    return () => {
+      active = false;
+    };
+  }, [token]);
+  async function toggle(p) {
+    setBusy(true);
+    setError("");
+    try {
+      await post("product/remove", token, { id: p._id, restore: p.archived });
+      setCatalog({
+        ...catalog,
+        items: catalog.items.map((i) =>
+          i._id === p._id ? { ...i, archived: !p.archived } : i,
+        ),
+      });
+      confirm(null);
+    } catch (e) {
+      setError(e.message);
+    } finally {
+      setBusy(false);
     }
   }
-
-  const removeProduct=async (id)=>{
-    try{
-      const response =await axios.post(backendUrl+'/api/product/remove',{id},{headers:{token}})
-      if(response.data.success){
-        toast.success(response.data.message)
-        await festchList();
-      }else{
-        toast.error(response.data.message)
-      }
-    
-    
-    }catch(error){
-      confirm(error)
-      toast.error(error.message)
-    }
+  function state(p) {
+    return p.archived ? "Archived" : p.incomplete ? "Needs photos" : "Live";
   }
-
-  useEffect(()=>{
-    festchList()
-  },[])
-
+  const results = catalog?.items.filter(
+    (p) =>
+      (!dept || p.category === dept) &&
+      (!status || state(p) === status) &&
+      [p.name, p.subCategory, p._id].some((field) =>
+        field?.toLowerCase().includes(search.trim().toLowerCase()),
+      ),
+  );
   return (
     <>
-    <p className='mb-2'>All Products List</p>
-
-    <div className='flex flex-col gap-2'>
-      {/* {list table title} */}
-
-      <div className='hidden md:grid grid-cols-[1fr_3fr_1fr_1fr_1fr] items-center py-1 px-2 border bg-gray-100 text-sm'>
-        <b>Image</b>
-        <b>Name</b>
-        <b>Category</b>
-        <b>Price</b>
-        <b className='text-center'>Action</b>
+      <div className="heading">
+        <h1>Products</h1>
+        <Link className="btn" to="/add">
+          + Add product
+        </Link>
       </div>
-
-      {/* {product list} */}
-
-      {
-        list.map((item,index) => (
-            <div className='grid grid-cols-[1fr_3fr_1fr] md:grid-cols-[1fr_3fr_1fr_1fr_1fr] items-center gap-2 py-1 px-2  border text-sm ' key={index}>
-              <img className='w-12' src={item.image[0]} alt="" />
-              <p>{item.name}</p>
-              <p>{item.category}</p>
-              <p>{currency}{item.price}</p>
-              <p onClick={()=>removeProduct(item._id)} className='text-right md:text-center cursor-pointer text-lg' > X</p>
-
-            </div>
-        ))
-
-        
-      }
-
-
-
-
-
-    </div>
-      
+      <div className="filters">
+        <input
+          type="search"
+          aria-label="Search catalogue"
+          placeholder="Search by name, category or code"
+          value={search}
+          onChange={(e) => filter("q", e.target.value)}
+        />
+        <select
+          aria-label="Department"
+          value={dept}
+          onChange={(e) => filter("department", e.target.value)}
+        >
+          <option value="">All departments</option>
+          {Object.keys(categories).map((d) => (
+            <option key={d}>{d}</option>
+          ))}
+        </select>
+        <select
+          aria-label="Visibility"
+          value={status}
+          onChange={(e) => filter("status", e.target.value)}
+        >
+          <option value="">All products</option>
+          <option>Live</option>
+          <option>Needs photos</option>
+          <option>Archived</option>
+        </select>
+      </div>
+      {error && <p role="status">{error}</p>}
+      {catalog?.partial && (
+        <p role="status">
+          Store catalogue unavailable. Only saved database products are shown.
+        </p>
+      )}
+      {!catalog && !error && <p>Loading products…</p>}
+      {results?.length === 0 && <p>No matching products.</p>}
+      {results?.map((p) => (
+        <article key={p._id} className="item">
+          <img src={photo(p.image[0])} loading="lazy" alt="" />
+          <div>
+            <p className="label">
+              {p.category} / {p.subCategory}
+            </p>
+            <Link className="font-semibold" to={"/edit/" + p._id}>
+              {p.name}
+            </Link>
+            <p className="muted">
+              {p.sizes.join(" · ")} {p.bestseller && " / Featured"}
+            </p>
+          </div>
+          <div>
+            <strong>₹{p.price.toLocaleString("en-IN")}</strong>
+            <p className="muted">{state(p)}</p>
+          </div>
+          <div className="flex gap-4 flex-wrap">
+            {confirmId === p._id ? (
+              <>
+                <button disabled={busy} onClick={() => toggle(p)}>
+                  Confirm archive
+                </button>
+                <button onClick={() => confirm(null)}>Cancel</button>
+              </>
+            ) : (
+              <>
+                <Link to={"/edit/" + p._id}>Edit</Link>
+                <button
+                  disabled={busy}
+                  onClick={() => (p.archived ? toggle(p) : confirm(p._id))}
+                >
+                  {p.archived ? "Restore" : "Archive"}
+                </button>
+              </>
+            )}
+          </div>
+        </article>
+      ))}
     </>
-  )
+  );
 }
-
-export default List

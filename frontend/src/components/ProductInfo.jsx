@@ -32,7 +32,13 @@ function Panel({ title, children }) {
 
 export default function ProductInfo({ product, selected }) {
   const { currency, delivery_fee } = useContext(ShopContext);
-  const guide = sizeGuide(product);
+  const guide = product.sizeChart?.length
+    ? {
+        label: "Garment measurements",
+        note: "",
+        rows: product.sizeChart.map((r) => [r.size, r.value]),
+      }
+    : sizeGuide(product);
   const { category, subCategory, measurements, origin } = product;
   const composition = materialFor(product);
   return (
@@ -41,15 +47,17 @@ export default function ProductInfo({ product, selected }) {
       aria-label="Product information"
     >
       <Panel title="Product measurements">
-        {measurements && <p>{measurements}</p>}
+        {measurements && <p className="whitespace-pre-line">{measurements}</p>}
         {guide ? (
           <>
             <p>{guide.note}</p>
             <table className="w-full text-left tabular-nums">
               <caption className="lbl text-left pb-2">
-                {subCategory === "Fragrances"
-                  ? "Bottle size"
-                  : "General size guide · India"}
+                {product.sizeChart?.length
+                  ? "Product size chart"
+                  : subCategory === "Fragrances"
+                    ? "Bottle size"
+                    : "General size guide · India"}
               </caption>
               <thead>
                 <tr>
@@ -97,7 +105,7 @@ export default function ProductInfo({ product, selected }) {
         <p>
           <strong>Care</strong>
           <br />
-          {careByType[subCategory] || garmentCare(product)}
+          {product.care || careByType[subCategory] || garmentCare(product)}
         </p>
         <p>
           <strong>Country of origin</strong>
@@ -114,6 +122,7 @@ export default function ProductInfo({ product, selected }) {
           </Link>
           .
         </p>
+        {product.shippingNote && <p>{product.shippingNote}</p>}
         <p>
           Request a free return within seven days of delivery. Items must be
           unworn, unwashed and in their original condition with all tags

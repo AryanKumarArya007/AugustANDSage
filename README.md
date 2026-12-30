@@ -66,7 +66,7 @@ Create a `.env` file in each app directory. Use test credentials for payments an
 | Same backend file, image uploads | `CLOUDINARY_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_SECRET_KEY` |
 | Same backend file, payments | `STRIPE_SECRET_KEY`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` |
 | `frontend/.env` | `VITE_BACKEND_URL=http://localhost:4000`, `VITE_RAZORPAY_KEY_ID` |
-| `admin/.env` | `VITE_BACKEND_URL=http://localhost:4000` |
+| `admin/.env` | `VITE_BACKEND_URL=http://localhost:4000`, `VITE_STOREFRONT_URL=http://localhost:5173` |
 
 Use a MongoDB base URI such as `mongodb://127.0.0.1:27017`. The API appends `/e-commerce`.
 
@@ -78,10 +78,10 @@ npm run dev --prefix frontend
 npm run dev --prefix admin
 ```
 
-Open the local URLs printed by Vite. Run the catalogue and returns tests with the Node.js test runner.
+Open the local URLs printed by Vite. The dashboard reads the bundled products and their photos from the storefront, so keep both apps running. Set `VITE_STOREFRONT_URL` to the store origin when hosting the dashboard elsewhere. Run the catalogue and returns tests with the Node.js test runner.
 
 ```sh
-node --test frontend/tests/catalog.test.mjs backend/tests/returns.test.js
+node --test frontend/tests/catalog.test.mjs backend/tests/returns.test.js backend/tests/cart.test.js backend/tests/products.test.js
 ```
 
 </details>

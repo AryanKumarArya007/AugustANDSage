@@ -1,5 +1,3 @@
-import { section } from "../utils/category";
-import { storefrontProducts } from "../utils/storefront";
 import catalog from "../assets/catalog.json";
 import { createContext, useEffect, useState } from "react";
 import useBag from "./useBag";
@@ -60,32 +58,33 @@ const ShopContextProvider = (props) => {
 
   //---------------------------------------------------------------------------
 
+  const [catalogReady, setCatalogReady] = useState(!backendUrl);
   const [storeError, setStoreError] = useState("");
-  const getProductsData = async () => {
-    try {
-      const response = await axios.get(backendUrl + "/api/product/list");
-      if (response.data.success) {
-        const existing = response.data.products.map((p) => {
-          const category = /^(kids|children|child)$/i.test(p.category)
-            ? "Kids"
-            : p.category;
-          return { ...p, category, subCategory: section({ ...p, category }) };
-        });
-        setProducts([...storefrontProducts(existing), ...catalog]);
-      } else {
-        setStoreError(response.data.message);
-      }
-    } catch (error) {
-      console.log(error);
-      setStoreError(error.message);
-    }
-  };
-
-  //--------------------------------------------------------------------------
-
   useEffect(() => {
+    const getProductsData = async () => {
+      try {
+        const response = await axios.get(backendUrl + "/api/product/list");
+        if (response.data.success) {
+          const { products: saved, archived = [] } = response.data;
+          const replaced = new Set([...archived, ...saved.map((p) => p._id)]);
+          setProducts([
+            ...saved,
+            ...catalog.filter((p) => !replaced.has(p._id)),
+          ]);
+          setCatalogReady(true);
+        } else {
+          setStoreError(response.data.message);
+        }
+      } catch (error) {
+        console.log(error);
+        setStoreError(error.message);
+      }
+    };
+
+    //--------------------------------------------------------------------------
+
     if (backendUrl) getProductsData();
-  }, []);
+  }, [backendUrl]);
 
   const [profile, setProfile] = useState(null);
   const [accountError, setAccountError] = useState("");
@@ -141,6 +140,7 @@ const ShopContextProvider = (props) => {
     setSearch,
     setShowSearch,
     ...bag,
+    catalogReady,
     storeError,
     setStoreError,
     getCartCount,

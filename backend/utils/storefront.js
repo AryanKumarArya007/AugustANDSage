@@ -30,13 +30,20 @@ const stills = new Set([
   "rluyijn3k2rhfegoaiah.jpg",
   "fuhfhhoeewt444fmpamt.jpg",
   "fwijesmsl2oklxiuvt5z.jpg",
-  "uvtpyzmq3tffgmoyf3c2.jpg"
+  "uvtpyzmq3tffgmoyf3c2.jpg",
 ]);
 
-export function storefrontProducts(products) {
+export function storefrontProducts(products, includeIncomplete = false) {
   return products.flatMap((p) => {
-    if (p.category === "Accessories" || p.subCategory === "Sneakers") return [p];
-    const image = [...new Set(p.image.filter(src => !stills.has(src.split("/").pop())))].slice(0,4);
-    return image.length >= 3 ? [{...p, image}] : [];
+    if (p.category === "Accessories" || p.subCategory === "Sneakers")
+      return [p];
+    const image = [
+      ...new Set(p.image.filter((src) => !stills.has(src.split("/").pop()))),
+    ].slice(0, 4);
+    return image.length >= 3
+      ? [{ ...p, image }]
+      : includeIncomplete
+        ? [{ ...p, image, incomplete: true }]
+        : [];
   });
 }

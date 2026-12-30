@@ -9,13 +9,16 @@ import { isFitPhoto, productPhoto } from "../utils/gallery";
 import ProductInfo from "../components/ProductInfo";
 export default function Product() {
   const { productId } = useParams();
-  const { products } = useContext(ShopContext);
+  const { products, catalogReady } = useContext(ShopContext);
   const product = products.find((p) => p._id === productId);
   return product ? (
-    <Details key={productId} product={product} />
+    <Details
+      key={productId + product.image.join("|") + product.sizes.join("|")}
+      product={product}
+    />
   ) : (
     <p>
-      Looking for this item…{" "}
+      {catalogReady ? "This item is unavailable." : "Looking for this item…"}{" "}
       <Link className="underline" to="/collection">
         Back to collection
       </Link>
