@@ -6,6 +6,10 @@
 
 <p align="center">
   <a href="https://august-frontend2.vercel.app/"><strong>Explore the live store →</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://august-admin.vercel.app/"><strong>Admin sign-in →</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#admin-dashboard">Dashboard screenshots</a>
 </p>
 
 ![August & Sage homepage with a model in a black belted coat against the oversized wordmark](docs/screenshots/home.jpg)
@@ -15,7 +19,7 @@
 - **Product discovery** — Search across four departments, filter by category and sort by price. Department and category filters live in the URL, so a collection can be shared directly.
 - **Product details** — Compare multiple views of each garment, check sizing and fabric care, and read reviews with an average star rating.
 - **Accounts and checkout** — Save favourites and addresses, manage cart quantities by size, and check out with Stripe, Razorpay or cash on delivery.
-- **Order management** — Customers track deliveries and request returns for individual items. Staff manage listings, update orders and review requests in a separate dashboard.
+- **Order management** — Customers can track deliveries, cancel an entire order before dispatch and request a return for an individual item after delivery.
 
 ## Architecture
 
@@ -46,6 +50,28 @@ For example, when a customer requests a return, the API checks order ownership a
   <img src="docs/screenshots/velvet.jpg" width="32%" alt="Four views of the lace-trimmed velvet dress">
   <img src="docs/screenshots/bag.jpg" width="32%" alt="The selected dress in the shopping bag with size, shipping and total in rupees">
 </p>
+
+## Admin dashboard
+
+The [admin dashboard](https://august-admin.vercel.app/) gives store staff a separate workspace for merchandising and fulfilment. The Express API checks admin access on each protected request. The screenshots below use sample orders.
+
+| Staff sign-in | Product catalogue |
+| --- | --- |
+| [![Admin login beside a black-and-white editorial portrait](docs/screenshots/admin-login.jpg)](docs/screenshots/admin-login.jpg) | [![Product dashboard with department and visibility filters, prices and editing controls](docs/screenshots/admin-products.jpg)](docs/screenshots/admin-products.jpg) |
+
+### Add and edit products
+
+Staff can search by product code, filter by department and spot listings that need photos. The editor brings pricing, gallery uploads, size charts, fabric composition, care and origin into one form. Archiving hides a product from the store while preserving its order history.
+
+![Add product form with four gallery previews for a black fine-knit cardigan](docs/screenshots/admin-add.jpg)
+
+### Orders and returns
+
+Staff can find an order by customer, product or order number. Both the dashboard and **My Orders** use the same order record. The API checks the current status when saving a cancellation, so a shipping update and a cancellation cannot both succeed.
+
+After delivery, staff review returns by item. For paid cancellations and approved returns, staff process refunds with the payment provider and record completion in the dashboard.
+
+![Orders dashboard showing a packing order with a cancellation option and a delivered order with a return request](docs/screenshots/admin-orders.jpg)
 
 <details>
 <summary><strong>Run locally</strong></summary>
@@ -78,10 +104,10 @@ npm run dev --prefix frontend
 npm run dev --prefix admin
 ```
 
-Open the local URLs printed by Vite. The dashboard reads the bundled products and their photos from the storefront, so keep both apps running. Set `VITE_STOREFRONT_URL` to the store origin when hosting the dashboard elsewhere. Run the catalogue and returns tests with the Node.js test runner.
+Open the local URLs printed by Vite. The dashboard reads the bundled products and their photos from the storefront, so keep both apps running. Set `VITE_STOREFRONT_URL` to the store origin when hosting the dashboard elsewhere. Run the catalogue, cart, cancellation and returns tests with the Node.js test runner.
 
 ```sh
-node --test frontend/tests/catalog.test.mjs backend/tests/returns.test.js backend/tests/cart.test.js backend/tests/products.test.js
+node --test frontend/tests/catalog.test.mjs backend/tests/returns.test.js backend/tests/cart.test.js backend/tests/products.test.js backend/tests/cancellations.test.js
 ```
 
 </details>
