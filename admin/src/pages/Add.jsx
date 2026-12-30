@@ -14,6 +14,8 @@ const Add = ({token}) => {
 
     const [name, setName]=useState("");
     const [description, setDescription]=useState("")
+    const [composition, setComposition]=useState("")
+    const [origin, setOrigin]=useState("")
     const [price, setPrice]=useState("")
     const [category, setCategory]=useState("Men")
     const [subCategory, setSubCategory]=useState(categories.Men[0])
@@ -31,6 +33,8 @@ const Add = ({token}) => {
 
             formData.append("name",name)
             formData.append("description",description)
+            formData.append("composition",composition.trim())
+            formData.append("origin",origin.trim())
             formData.append("price",price)
             formData.append("category",category)
             formData.append("subCategory",subCategory)
@@ -48,6 +52,8 @@ const Add = ({token}) => {
                 toast.success(response.data.message)
                 setName('')
                 setDescription("")
+                setComposition("")
+                setOrigin("")
                 setImage1(false)
                 setImage2(false)
                 setImage3(false)
@@ -99,6 +105,12 @@ const Add = ({token}) => {
             <p className='mb-2'>Product description</p>
             <textarea  onChange={(e)=>setDescription(e.target.value)} value={description} className='w-full max-w-[500px] px-3 py-2' type='text' placeholder='Write about the product' required />
         </div>
+          <label className="w-full">Composition
+            <input className="block w-full max-w-[500px] px-3 py-2" value={composition} onChange={e=>setComposition(e.target.value)} placeholder="Fabric or fibre blend" />
+          </label>
+          <label className="w-full">Country of manufacture
+            <input className="block w-full max-w-[500px] px-3 py-2" value={origin} onChange={e=>setOrigin(e.target.value)} placeholder="Verified country of origin" />
+          </label>
 
 
         <div className='flex flex-col sm:flex-row gap-2 w-full sm:gap-8'>

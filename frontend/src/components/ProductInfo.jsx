@@ -2,6 +2,7 @@ import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 import { sizeGuide } from "../utils/sizeGuide";
+import { garmentCare, materialFor } from "../utils/fabric";
 
 const careByType = {
   Fragrances: "Store upright away from heat and direct sunlight.",
@@ -10,8 +11,6 @@ const careByType = {
   Sneakers: "Brush off loose dirt and air dry away from direct heat.",
   Bags: "Wipe with a soft, dry cloth. Avoid soaking.",
   Belts: "Wipe clean with a soft cloth and store flat or loosely rolled.",
-  "Cardigans & Sweaters":
-    "Check the wash label and dry flat to retain the shape.",
 };
 
 function Panel({ title, children }) {
@@ -34,8 +33,8 @@ function Panel({ title, children }) {
 export default function ProductInfo({ product, selected }) {
   const { currency, delivery_fee } = useContext(ShopContext);
   const guide = sizeGuide(product);
-  const { category, subCategory, measurements, composition, origin, care } =
-    product;
+  const { category, subCategory, measurements, origin } = product;
+  const composition = materialFor(product);
   return (
     <section
       className="my-6 border-t border-black/20"
@@ -84,33 +83,22 @@ export default function ProductInfo({ product, selected }) {
         ) : (
           <p>{product.sizes.join(" · ")}</p>
         )}
-        {!measurements && (
-          <Link className="inline-block underline" to="/contact">
-            Ask for exact dimensions
-          </Link>
-        )}
       </Panel>
       <Panel title="Composition, care & origin">
-        <p>
-          <strong>Composition</strong>
+        {composition && <p>
+          <strong>{product.composition ? "Composition" : "Fabric guide"}</strong>
           <br />
-          {composition ||
-            (subCategory === "Fragrances"
-              ? "See the ingredient list on the packaging."
-              : "See the product label for the full material breakdown.")}
-        </p>
+          {composition}
+        </p>}
         <p>
           <strong>Care</strong>
           <br />
-          {care ||
-            careByType[subCategory] ||
-            "Follow the washing, drying and ironing instructions on the care label."}
+          {careByType[subCategory] || garmentCare(product)}
         </p>
         <p>
           <strong>Country of origin</strong>
           <br />
-          {origin ||
-            "Check the label or packaging, or contact us before ordering."}
+          {origin || "Not verified"}
         </p>
       </Panel>
       <Panel title="Shipping, exchanges and returns">

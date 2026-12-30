@@ -43,6 +43,8 @@ const addProduct = async (req, res) => {
     
     const productData={
       name,
+      composition: req.body.composition,
+      origin: req.body.origin,
       description,
       category, 
       price:Number(price),
