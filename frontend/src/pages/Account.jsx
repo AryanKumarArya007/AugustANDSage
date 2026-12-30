@@ -1,16 +1,10 @@
-import { useContext } from "react";
+import { useContext, useState } from "react";
 import { Link, Navigate, useLocation } from "react-router-dom";
 import { ShopContext } from "../context/ShopContext";
 export default function Account({ children }) {
-  const {
-    profile,
-    saveAccount,
-    token,
-    setToken,
-    clearBag,
-    accountError,
-    navigate,
-  } = useContext(ShopContext);
+  const { profile, saveAccount, token, setToken, clearBag, accountError } =
+    useContext(ShopContext);
+  const [saved, setSaved] = useState(false);
   const location = useLocation();
   if (!token)
     return <Navigate to="/login" replace state={{ from: location.pathname }} />;
@@ -18,13 +12,14 @@ export default function Account({ children }) {
     localStorage.removeItem("token");
     setToken("");
     clearBag();
-    navigate("/");
   }
   async function submit(e) {
     e.preventDefault();
-    await saveAccount(
-      "profile",
-      Object.fromEntries(new FormData(e.currentTarget)),
+    setSaved(
+      await saveAccount(
+        "profile",
+        Object.fromEntries(new FormData(e.currentTarget)),
+      ),
     );
   }
   return (
@@ -43,7 +38,11 @@ export default function Account({ children }) {
         (!profile ? (
           <p>{accountError || "Loading profile…"}</p>
         ) : (
-          <form onSubmit={submit} className="max-w-md grid gap-5">
+          <form
+            onChange={() => setSaved(false)}
+            onSubmit={submit}
+            className="max-w-md grid gap-5"
+          >
             <h2 className="text-2xl font-semibold">Edit profile</h2>
             <label>
               Name
@@ -66,7 +65,7 @@ export default function Account({ children }) {
               />
             </label>
             <button className="btn">
-              <span>Save changes</span>
+              <span>{saved ? "Saved" : "Save changes"}</span>
             </button>
           </form>
         ))}

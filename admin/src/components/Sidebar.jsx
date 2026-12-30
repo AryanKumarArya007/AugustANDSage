@@ -1,29 +1,11 @@
-import React from 'react'
-import { NavLink } from 'react-router-dom'
-import { assets } from '../assets/assets'
-
-const Sidebar = () => {
+import { NavLink } from "react-router-dom";
+export default function Sidebar() {
   return (
-    <div className='w-[18%] min-h-screen border-r-2'>
-        <div className='flex flex-col gap-4 pt-6 pl-[20%] text-[15px] '>
-            <NavLink className='flex items-center gap-3 border border-gray-300 border-r-0 px-3 py-2 rounded-l' to='/add'>
-                <img src={assets.add_icon} alt="" />
-                <p className='hidden md:block' >Add Items</p>
-            </NavLink>
-
-            <NavLink className='flex items-center gap-3 border border-gray-300 border-r-0 px-3 py-2 rounded-l' to='/list'>
-                <img src={assets.order_icon} alt="" />
-                <p className='hidden md:block' >List Items</p>
-            </NavLink>
-
-            <NavLink className='flex items-center gap-3 border border-gray-300 border-r-0 px-3 py-2 rounded-l' to='/orders'>
-                <img src={assets.order_icon} alt="" />
-                <p className='hidden md:block' > Orders</p>
-            </NavLink>
-        </div>
-      
-    </div>
-  )
+    <nav>
+      <p className="label">Store admin</p>
+      <NavLink to="/list">Products</NavLink>
+      <NavLink to="/add">Add product</NavLink>
+      <NavLink to="/orders">Orders & returns</NavLink>
+    </nav>
+  );
 }
-
-export default Sidebar

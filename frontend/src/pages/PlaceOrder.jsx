@@ -16,6 +16,7 @@ const PlaceOrder = () => {
     token,
     cartItems,
     cartBusy,
+    catalogReady,
     cartError,
     clearBag,
     getCartAmount,
@@ -62,7 +63,7 @@ const PlaceOrder = () => {
           if (data.success) {
             navigate("/orders");
             clearBag();
-          }
+          } else setMessage(data.message || "Payment verification failed.");
         } catch (error) {
           console.log(error);
           setMessage(error.message);
@@ -75,7 +76,7 @@ const PlaceOrder = () => {
 
   const onSubmitHandler = async (event) => {
     event.preventDefault();
-    if (cartBusy || cartError) return;
+    if (!catalogReady || cartBusy || cartError) return;
 
     try {
       setMessage("");
@@ -106,7 +107,7 @@ const PlaceOrder = () => {
 
       switch (method) {
         //API Calls for COD
-        case "cod":
+        case "cod": {
           const response = await axios.post(
             backendUrl + "/api/orders/place",
             orderData,
@@ -119,8 +120,9 @@ const PlaceOrder = () => {
             setMessage(response.data.message);
           }
           break;
+        }
 
-        case "stripe":
+        case "stripe": {
           const responseStripe = await axios.post(
             backendUrl + "/api/orders/stripe",
             orderData,
@@ -134,8 +136,9 @@ const PlaceOrder = () => {
           }
 
           break;
+        }
 
-        case "razorpay":
+        case "razorpay": {
           const responseRazorpay = await axios.post(
             backendUrl + "/api/orders/razorpay",
             orderData,
@@ -143,8 +146,12 @@ const PlaceOrder = () => {
           );
           if (responseRazorpay.data.success) {
             initPay(responseRazorpay.data.order);
-          }
+          } else
+            setMessage(
+              responseRazorpay.data.message || "Could not start payment.",
+            );
           break;
+        }
 
         default:
           break;
@@ -165,7 +172,7 @@ const PlaceOrder = () => {
       {/* {left side} */}
       <div className="flex flex-col gap-4 w-full sm:max-w-[480px]">
         <div className="text-xl sm:text-2xl my-3">
-          <Title text1={"DELIVERY"} text2={"INFORMATION"} />
+          <Title text1={"Delivery"} text2={"information"} />
           {profile?.addresses?.length > 0 && (
             <select
               className="mt-4 w-full text-base p-3"
@@ -286,7 +293,7 @@ const PlaceOrder = () => {
         </div>
 
         <div className="mt-12">
-          <Title text1={"PAYMENT"} text2={"METHOD"} />
+          <Title text1={"Payment"} text2={"method"} />
           {/* {payment method selection------------------------} */}
           <div className="flex gap-3 flex-col lg:flex-row">
             <div
@@ -330,7 +337,7 @@ const PlaceOrder = () => {
           <div className="w-full text-end mt-8">
             <button
               type="submit"
-              disabled={cartBusy || !!cartError}
+              disabled={cartBusy || !!cartError || !catalogReady}
               className="bg-black text-white px-16 py-3 text-sm"
             >
               PLACE ORDER

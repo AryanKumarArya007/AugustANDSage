@@ -1,49 +1,42 @@
-import React, { use, useState ,useEffect} from "react";
+import { useState, useEffect } from "react";
+import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
-import { Routes, Route } from "react-router-dom";
 import Add from "./pages/Add";
 import List from "./pages/List";
 import Orders from "./pages/Orders";
 import Login from "./components/Login";
-import {ToastContainer } from "react-toastify";
-import 'react-toastify/dist/ReactToastify.css'
 
-
-export const backendUrl=import.meta.env.VITE_BACKEND_URL;
-export const currency='₹'
-
-
-const App = () => {
-  const [token, setToken] = useState(localStorage.getItem("token")?localStorage.getItem('token'):'');
-
-  useEffect(()=>{
-    localStorage.setItem("token", token);
-  },[token])
-
+export default function App() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  const [token, setToken] = useState(() => localStorage.getItem("token") || "");
+  function session(value) {
+    if (value) localStorage.setItem("token", value);
+    else localStorage.removeItem("token");
+    setToken(value);
+  }
+  if (!token) return <Login setToken={session} />;
   return (
-    <div className="bg-gray-50 min-h-screen">
-      <ToastContainer/>
-      {token === "" ? 
-        <Login  setToken={setToken}/>
-       : 
-        <>
-          <Navbar setToken={setToken} />
-          <hr />
-          <div className="flex w-full">
-            <Sidebar />
-            <div className="w-[70%] mx-auto ml-[max(5vw,25px)] py-8 text-gray-600 text-base ">
-              <Routes>
-                <Route path="/add" element={<Add token={token}/>} />
-                <Route path="/list" element={<List token={token}/>} />
-                <Route path="/orders" element={<Orders token={token}/>} />
-              </Routes>
-            </div>
-          </div>
-        </>
-      }
-    </div>
+    <>
+      <Navbar setToken={session} />
+      <div className="shell">
+        <Sidebar />
+        <main>
+          <Routes>
+            <Route path="/list" element={<List token={token} />} />
+            <Route path="/add" element={<Add key="add" token={token} />} />
+            <Route
+              path="/edit/:id"
+              element={<Add key="edit" token={token} />}
+            />
+            <Route path="/orders" element={<Orders token={token} />} />
+            <Route path="*" element={<Navigate replace to="/list" />} />
+          </Routes>
+        </main>
+      </div>
+    </>
   );
-};
-
-export default App;
+}

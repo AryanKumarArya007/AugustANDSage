@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import axios from "axios";
 
 const guestKey = "august.guestBag";
@@ -20,41 +20,49 @@ export default function useBag(backendUrl, token, setToken) {
   const session = useRef(0);
   const queue = useRef(Promise.resolve());
 
-  async function request(auth, path, body) {
-    const { data } = await axios.post(backendUrl + "/api/cart/" + path, body, {
-      headers: { token: auth },
-    });
-    if (!data.success) throw new Error(data.message);
-    return data.cartData;
-  }
+  const request = useCallback(
+    async (auth, path, body) => {
+      const { data } = await axios.post(
+        backendUrl + "/api/cart/" + path,
+        body,
+        {
+          headers: { token: auth },
+        },
+      );
+      if (!data.success) throw new Error(data.message);
+      return data.cartData;
+    },
+    [backendUrl],
+  );
 
-  function sync(path, body = {}) {
-    const current = session.current;
-    setPending((n) => n + 1);
-    queue.current = queue.current.then(async () => {
-      try {
-        const saved = await request(token, path, body);
-        if (current === session.current) {
-          setCartItems(saved);
-          setCartError("");
+  const sync = useCallback(
+    (path, body = {}) => {
+      const current = session.current;
+      setPending((n) => n + 1);
+      queue.current = queue.current.then(async () => {
+        try {
+          const saved = await request(token, path, body);
+          if (current === session.current) {
+            setCartItems(saved);
+            setCartError("");
+          }
+        } catch (error) {
+          if (current === session.current)
+            setCartError(error.message || "Could not sync your bag.");
+        } finally {
+          setPending((n) => n - 1);
         }
-      } catch (error) {
-        if (current === session.current)
-          setCartError(error.message || "Could not sync your bag.");
-      } finally {
-        setPending((n) => n - 1);
-      }
-    });
-    return queue.current;
-  }
+      });
+      return queue.current;
+    },
+    [request, token],
+  );
 
   useEffect(() => {
+    session.current++;
     if (token) sync("get");
     else setCartItems(readGuestBag());
-    return () => {
-      session.current++;
-    };
-  }, [token, backendUrl]);
+  }, [token, sync]);
 
   async function signIn(auth) {
     const items = Object.entries(cartItems).flatMap(([itemId, sizes]) =>
@@ -76,11 +84,11 @@ export default function useBag(backendUrl, token, setToken) {
     setToken(auth);
   }
 
-  function clearBag() {
+  const clearBag = useCallback(() => {
     session.current++;
     setCartItems({});
     setCartError("");
-  }
+  }, []);
 
   function change(itemId, size, quantity) {
     if (

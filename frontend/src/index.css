@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap");
+@import "@fontsource-variable/archivo/index.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@ body {
   color: var(--ink);
   overflow-x: clip;
   font:
-    400 15px/1.6 Archivo,
+    400 15px/1.6 "Archivo Variable",
     system-ui,
     sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -37,7 +37,7 @@ img {
 }
 .lbl {
   font:
-    500 10px/1 Archivo,
+    500 10px/1 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -258,7 +258,7 @@ footer .brand-logo {
 }
 #hero .tl p {
   font:
-    500 12px/1.9 Archivo,
+    500 12px/1.9 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -278,7 +278,7 @@ footer .brand-logo {
 }
 #hero .br p {
   font:
-    500 11px/1.9 Archivo,
+    500 11px/1.9 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -298,7 +298,7 @@ footer .brand-logo {
   color: var(--bone);
   padding: 16px 34px;
   font:
-    500 11px/1 Archivo,
+    500 11px/1 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -326,7 +326,7 @@ footer .brand-logo {
 }
 .btn-line {
   font:
-    500 11px/1 Archivo,
+    500 11px/1 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -414,7 +414,7 @@ footer .brand-logo {
 }
 #cats .go {
   font:
-    500 10.5px/1 Archivo,
+    500 10.5px/1 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -620,7 +620,7 @@ footer .brand-logo {
 #look figcaption {
   margin-top: 12px;
   font:
-    500 10.5px/1 Archivo,
+    500 10.5px/1 "Archivo Variable",
     sans-serif;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1120,7 +1120,7 @@ textarea {
 .access-form input {
   background: transparent;
   font:
-    400 16px/1.5 Archivo,
+    400 16px/1.5 "Archivo Variable",
     sans-serif;
   padding: 9px 0;
   border-bottom: 1px solid #97948c;

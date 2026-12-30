@@ -1,13 +1,18 @@
-import React from 'react'
-import {assets} from "../assets/assets.js"
-
-const Navbar = ({setToken}) => {
+import { Link } from "react-router-dom";
+import { assets } from "../assets/assets";
+import { store } from "../api";
+export default function Navbar({ setToken }) {
   return (
-    <div className='flex items-center py-2 px-[4%] justify-between'>
-      <img className='w-[max(10%,80px)]' src={assets.company_logo2} alt="" />
-      <button onClick={()=>setToken('')} className='bg-gray-600 text-white px-5 py-2 sm:px-7 sm:py-2 rounded full text-xs sm:text-sm'>Logout</button>
-    </div>
-  )
+    <header className="mast">
+      <Link to="/list">
+        <img width="112" src={assets.company_logo2} alt="August & Sage" />
+      </Link>
+      <div className="flex gap-5 items-center">
+        <a href={store} target="_blank" rel="noreferrer">
+          View store ↗
+        </a>
+        <button onClick={() => setToken("")}>Sign out</button>
+      </div>
+    </header>
+  );
 }
-
-export default Navbar
