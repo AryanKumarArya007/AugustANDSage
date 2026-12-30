@@ -8,7 +8,7 @@ export default function PrivacyPolicy() {
           <br />
           policy.
         </h1>
-        <img src="/editorial/cloth.webp" alt="" />
+        <img src="/editorial/privacy.webp" alt="Woman in a draped dress on stone steps" />
       </header>
       <article>
         <p>

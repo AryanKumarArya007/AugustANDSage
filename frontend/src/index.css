@@ -1037,8 +1037,9 @@ textarea {
 }
 .policy header img {
   width: 100%;
-  height: 26vh;
+  height: clamp(280px, 47svh, 600px);
   object-fit: cover;
+  object-position: center top;
   filter: grayscale(1);
 }
 .policy article {
@@ -1090,7 +1091,7 @@ textarea {
     position: static;
   }
   .policy header img {
-    height: 16vh;
+    height: clamp(210px, 35svh, 360px);
   }
   .story-strip > div {
     padding: 0 24px 36px;
