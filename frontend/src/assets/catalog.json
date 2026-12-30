@@ -431,8 +431,7 @@
     "image": [
       "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64.webp",
       "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view1.webp",
-      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view2.webp",
-      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view3.webp"
+      "/catalog/IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64-view2.webp"
     ],
     "_id": "as-IMG_0820_40982c02-7ef4-4483-b5c8-3703e4859c64",
     "description": "A white sole sets off the vivid red upper.",
@@ -448,7 +447,7 @@
       "One size"
     ],
     "image": [
-      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a.webp",
+      "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-front.webp",
       "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view1.webp",
       "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view2.webp",
       "/catalog/4_d75123e9-d559-4923-a1f6-b8c1007ef05a-view3.webp"
@@ -666,7 +665,8 @@
     "url": "https://image.hm.com/assets/hm/b3/ed/b3ed2813978ee3b1c49b63ab6335454b0740e372.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372.webp"
+      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372.webp",
+      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372-view1.webp"
     ],
     "name": "Flared sweatpants",
     "sizes": [
@@ -1005,8 +1005,7 @@
     "image": [
       "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914.webp",
       "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view1.webp",
-      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view2.webp",
-      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view3.webp"
+      "/catalog/4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914-view2.webp"
     ],
     "_id": "as-4msh0127-01_3_4898628f-f55f-40ce-8aa0-4c20abed4914",
     "description": "Green panels add colour to a neutral pair of chinos.",
@@ -1022,7 +1021,7 @@
       "One size"
     ],
     "image": [
-      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0.webp",
+      "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-front.webp",
       "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view1.webp",
       "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view2.webp",
       "/catalog/1_e387a68a-9db3-48fd-9996-c744f06c16a0-view3.webp"
@@ -1047,9 +1046,7 @@
     "source": "https://www.snitch.co.in/products/black-formal-belt-4mbl0015-01",
     "image": [
       "/catalog/4MBL0015-01-385.webp",
-      "/catalog/4MBL0015-01-385-view1.webp",
-      "/catalog/4MBL0015-01-385-view2.webp",
-      "/catalog/4MBL0015-01-385-view3.webp"
+      "/catalog/4MBL0015-01-385-view2.webp"
     ],
     "_id": "as-4MBL0015-01-385",
     "description": "Pair this formal belt with polished office shoes.",
@@ -1064,7 +1061,7 @@
       "One size"
     ],
     "image": [
-      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2.webp",
+      "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-front.webp",
       "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view1.webp",
       "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view2.webp",
       "/catalog/SN00794_a504fc87-a6da-4aa1-ace9-0bc204c525d2-view3.webp"
@@ -1570,7 +1567,6 @@
     "image": [
       "/catalog/4msh0127-02_6.webp",
       "/catalog/4msh0127-02_6-view1.webp",
-      "/catalog/4msh0127-02_6-view2.webp",
       "/catalog/4msh0127-02_6-view3.webp"
     ],
     "_id": "as-4msh0127-02_6",
@@ -1587,7 +1583,7 @@
       "One size"
     ],
     "image": [
-      "/catalog/BP0012-01.webp",
+      "/catalog/BP0012-01-front.webp",
       "/catalog/BP0012-01-view1.webp",
       "/catalog/BP0012-01-view2.webp",
       "/catalog/BP0012-01-view3.webp"
@@ -2131,32 +2127,28 @@
       "9"
     ],
     "image": [
-      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5.webp",
-      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view1.webp",
-      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view2.webp",
-      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5-view3.webp"
+      "/catalog/4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5.webp"
     ],
     "_id": "as-4msh0126-02_4_f5f8c96c-f5e8-4286-a9f6-49758b1ca6f5",
     "description": "A white trainer keeps dark denim looking crisp.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false,
-    "composition": "Polyurethane"
+    "bestseller": false
   },
   {
     "price": 2629,
-    "name": "Black Rolltop Backpack",
+    "name": "Black flap backpack",
     "sizes": [
       "One size"
     ],
     "image": [
-      "/catalog/BAG914.webp",
+      "/catalog/BAG914-front.webp",
       "/catalog/BAG914-view1.webp",
       "/catalog/BAG914-view2.webp",
       "/catalog/BAG914-view3.webp"
     ],
     "_id": "as-BAG914",
-    "description": "A folded top and a single strap give the tall silhouette a clean finish.",
+    "description": "Twin buckles secure the flap over a tall, structured day bag.",
     "category": "Accessories",
     "subCategory": "Bags",
     "bestseller": false,
@@ -2707,8 +2699,7 @@
     "image": [
       "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae.webp",
       "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view1.webp",
-      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view2.webp",
-      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view3.webp"
+      "/catalog/4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae-view2.webp"
     ],
     "_id": "as-4msh0114-01_1_a1a28f9b-5565-4428-a960-987a4f6f3cae",
     "description": "The tonal black finish works with a tapered trouser.",
@@ -2724,10 +2715,9 @@
       "One size"
     ],
     "image": [
-      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec.webp",
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view3.webp",
       "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view1.webp",
-      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view2.webp",
-      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view3.webp"
+      "/catalog/7_9d206f20-5500-47f7-a9bc-2b1a23b090ec-view2.webp"
     ],
     "_id": "as-7_9d206f20-5500-47f7-a9bc-2b1a23b090ec",
     "description": "Carry the duffle by its short handles for a weekend away.",
@@ -2751,8 +2741,7 @@
     "image": [
       "/catalog/4MBL0016-02-306.webp",
       "/catalog/4MBL0016-02-306-view1.webp",
-      "/catalog/4MBL0016-02-306-view2.webp",
-      "/catalog/4MBL0016-02-306-view3.webp"
+      "/catalog/4MBL0016-02-306-view2.webp"
     ],
     "_id": "as-4MBL0016-02-306",
     "description": "A textured surface adds depth to dark denim.",
@@ -3282,8 +3271,7 @@
     "image": [
       "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4.webp",
       "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view1.webp",
-      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view2.webp",
-      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view3.webp"
+      "/catalog/sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4-view2.webp"
     ],
     "_id": "as-sh0121-03_5_c4579d7f-36c3-4274-8f72-4cbfb2daebe4",
     "description": "Wear the beige low profile with cropped blue jeans.",
@@ -3299,17 +3287,13 @@
       "One size"
     ],
     "image": [
-      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3.webp",
-      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view1.webp",
-      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view2.webp",
-      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3-view3.webp"
+      "/catalog/BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3.webp"
     ],
     "_id": "as-BP0019-01_6a2a3592-4ace-4010-9e63-3a518918a9a3",
     "description": "The curved top gives this black day bag a softer outline.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false,
-    "composition": "Nylon"
+    "bestseller": false
   },
   {
     "price": 899,
@@ -3322,10 +3306,7 @@
       "38"
     ],
     "image": [
-      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f.webp",
-      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view1.webp",
-      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view2.webp",
-      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f-view3.webp"
+      "/catalog/4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f.webp"
     ],
     "_id": "as-4MBL0009-01-3624_bb3ae833-32e1-4f64-adf1-697b0d631e4f",
     "description": "Match the blue finish to light jeans and a white tee.",
