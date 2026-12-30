@@ -29,17 +29,20 @@ export async function changeDeliveryStatus(
     ].includes(status)
   )
     return false;
-  const filter = { _id: orderId, deliveredAt: null };
+  const filter = { _id: orderId, deliveredAt: null, cancelledAt: null };
   const changes = { status };
   if (status === "Delivered") {
     // Older delivered orders need their real timestamp entered by an admin.
     const stamp = deliveredAt ?? now;
     if (!Number.isSafeInteger(stamp) || stamp > now) return false;
     filter.date = { $lte: stamp };
-    filter.status = deliveredAt == null ? { $ne: "Delivered" } : "Delivered";
+    filter.status =
+      deliveredAt == null ? { $nin: ["Delivered", "Cancelled"] } : "Delivered";
     changes.deliveredAt = stamp;
   } else {
-    filter.status = { $ne: "Delivered" };
+    filter.status = ["Order Placed", "Packing"].includes(status)
+      ? { $in: ["Order placed", "Order Placed", "Packing"] }
+      : { $nin: ["Delivered", "Cancelled"] };
   }
   return model.findOneAndUpdate(filter, { $set: changes });
 }
@@ -91,12 +94,10 @@ export function returnHandlers(model) {
             },
       );
     } catch {
-      return res
-        .status(500)
-        .json({
-          success: false,
-          message: "Could not save the return. Please try again.",
-        });
+      return res.status(500).json({
+        success: false,
+        message: "Could not save the return. Please try again.",
+      });
     }
   }
 

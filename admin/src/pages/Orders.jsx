@@ -70,7 +70,7 @@ export default function Orders({ token }) {
           onChange={(e) => setFilter(e.target.value)}
         >
           <option value="">All orders</option>
-          {[...stages, "Returns"].map((s) => (
+          {[...stages, "Cancelled", "Returns"].map((s) => (
             <option key={s}>{s}</option>
           ))}
         </select>
@@ -102,10 +102,13 @@ function Order({ order: o, token, refresh }) {
       await refresh();
     } catch (e) {
       setError(e.message);
+      setPending(null);
+      await refresh().catch(() => {});
     } finally {
       setBusy(false);
     }
   }
+  const cancelled = o.status === "Cancelled";
   const current = o.status === "Order placed" ? "Order Placed" : o.status;
   return (
     <article className="order">
@@ -115,7 +118,7 @@ function Order({ order: o, token, refresh }) {
         </p>
         <strong>
           ₹{Number(o.amount).toLocaleString("en-IN")} · {o.paymentMethod} ·{" "}
-          {o.payment ? "Paid" : "Pending"}
+          {o.payment ? "Paid" : cancelled ? "Unpaid" : "Pending"}
         </strong>
       </div>
       <div className="grid lg:grid-cols-[2fr_1fr_1fr] gap-6 mt-5">
@@ -155,7 +158,7 @@ function Order({ order: o, token, refresh }) {
           <label>
             Order status
             <select
-              disabled={busy || current === "Delivered"}
+              disabled={busy || cancelled || current === "Delivered"}
               value={pending?.path === "status" ? pending.body.status : current}
               onChange={(e) => {
                 const status = e.target.value;
@@ -173,11 +176,58 @@ function Order({ order: o, token, refresh }) {
                 );
               }}
             >
+              {cancelled && <option>Cancelled</option>}
               {stages.map((s) => (
                 <option key={s}>{s}</option>
               ))}
             </select>
           </label>
+          {o.canCancel && !pending && (
+            <button
+              className="underline mt-3"
+              disabled={busy}
+              onClick={() =>
+                setPending({
+                  path: "admin/cancel",
+                  body: {},
+                  title:
+                    "Cancel this entire order?" +
+                    (o.payment ? " Process the refund separately." : ""),
+                })
+              }
+            >
+              Cancel order
+            </button>
+          )}
+          {cancelled && (
+            <>
+              <p className="mt-2">
+                Cancelled by {o.cancelledBy === "admin" ? "store" : "customer"}{" "}
+                · {new Date(o.cancelledAt).toLocaleDateString("en-IN")}
+              </p>
+              {o.payment &&
+                (o.refundRecordedAt ? (
+                  <p>Refund recorded</p>
+                ) : (
+                  <>
+                    <p>Refund pending. Issue the refund separately.</p>
+                    <button
+                      disabled={busy}
+                      className="underline"
+                      onClick={() =>
+                        setPending({
+                          path: "admin/cancel/refund",
+                          body: {},
+                          title: "Confirm the refund has already been issued?",
+                        })
+                      }
+                    >
+                      Record completed refund
+                    </button>
+                  </>
+                ))}
+            </>
+          )}
           {o.deliveredAt && (
             <p className="mt-2">
               Delivered {new Date(o.deliveredAt).toLocaleString("en-IN")}
@@ -255,7 +305,7 @@ function Order({ order: o, token, refresh }) {
             Confirm
           </button>
           <button disabled={busy} onClick={() => setPending(null)}>
-            Cancel
+            Go back
           </button>
         </div>
       )}

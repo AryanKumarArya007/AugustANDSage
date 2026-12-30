@@ -26,6 +26,10 @@ const Verify = () => {
         if (response.data.success) {
           clearBag();
           navigate("/orders");
+        } else if (response.data.cancelled) {
+          navigate("/orders");
+        } else if (response.data.message) {
+          setMessage(response.data.message);
         } else {
           navigate("/cart");
         }

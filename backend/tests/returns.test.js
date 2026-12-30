@@ -16,7 +16,7 @@ test("Only delivery sets the seven-day window, including historical delivery dat
   const input = { orderId, status: "Delivered" };
   const result = await changeDeliveryStatus(model, input, now);
   assert.equal(result.filter.deliveredAt, null);
-  assert.deepEqual(result.filter.status, { $ne: "Delivered" });
+  assert.deepEqual(result.filter.status, { $nin: ["Delivered","Cancelled"] });
   assert.equal(returnDeadline(result.update.$set), now + week);
   assert.equal(returnDeadline(input), null);
   assert.equal(returnDeadline({ status: "Shipped", deliveredAt: now }), null);
