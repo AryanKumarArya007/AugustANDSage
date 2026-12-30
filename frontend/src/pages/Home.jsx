@@ -166,14 +166,14 @@ export default function Home() {
             <div>
               <div className="lbl">Lookbook</div>
               <h2 className="">
-                Off
+                In
                 <br />
-                duty
+                layers
               </h2>
             </div>
             <p>
-              Long coats, loose tailoring and open collars. Four ways to wear
-              black from morning to midnight.
+              Long coats, loose tailoring and open collars. Four ways to build
+              a silhouette, one layer at a time.
             </p>
           </div>
           <div className="lgrid">
@@ -204,13 +204,13 @@ export default function Home() {
             <figure className="lg-c">
               <div className="ph">
                 <img
-                  src="/editorial/season.webp"
-                  alt="Portrait in the open collar shirt"
+                  src="/editorial/look3.webp"
+                  alt="A man in a tailored overcoat and wide pleated trousers"
                   loading="lazy"
                 />
               </div>
               <figcaption>
-                <span>03</span> Open collar, white tee
+                <span>03</span> Tailored coat, pleated trousers
               </figcaption>
             </figure>
             <figure className="lg-d">
@@ -295,8 +295,8 @@ export default function Home() {
         </div>
       </section>
       <section id="signup" className="wrap">
-        <h2>Keep your favourites.</h2>
-        <p>Select the heart on any piece to save it to your account.</p>
+        <h2>Worth a second look.</h2>
+        <p>The pieces you keep coming back to, all in one place.</p>
         <Link to="/wishlist" className="btn">
           <span>My wishlist</span>
         </Link>

@@ -602,7 +602,10 @@ footer .brand-logo {
   aspect-ratio: 4/3;
 }
 #look .lg-c .ph {
-  aspect-ratio: 1/1;
+  aspect-ratio: 2/3;
+}
+#look .lg-c img {
+  object-position: center top;
 }
 #look img {
   width: 100%;

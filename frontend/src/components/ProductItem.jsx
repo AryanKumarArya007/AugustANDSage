@@ -17,9 +17,6 @@ export default function ProductItem({ id, image, name, price }) {
             alt={name}
           />
         </div>
-        <div className="lbl mt-4 text-stone-600">
-          August &amp; Sage
-        </div>
         <h3 className="text-sm mt-2">{name}</h3>
         <p className="text-sm font-semibold">
           {currency}
