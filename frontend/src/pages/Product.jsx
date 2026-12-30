@@ -6,6 +6,7 @@ import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
 import { toast } from "react-toastify";
 import { thumbnail } from "../utils/thumbnail";
+import { isFitPhoto, productPhoto } from "../utils/gallery";
 import ProductInfo from "../components/ProductInfo";
 export default function Product() {
   const { productId } = useParams();
@@ -58,20 +59,30 @@ function Details({ product: p }) {
                       if (currentTarget.getAttribute("src") !== src)
                         currentTarget.src = src;
                     }}
-                    alt={"View " + (i + 1)}
+                    alt={`View ${i + 1}${isFitPhoto(src) ? " · Fit reference" : ""}`}
                   />
                 </button>
               ))}
             </div>
           )}
-          <img
-            fetchPriority="high"
-            width="800"
-            height="1200"
-            className="min-w-0 w-full max-h-[82vh] object-contain"
-            alt={p.name}
-            src={photo}
-          />
+          <figure className="min-w-0 w-full">
+            <img
+              fetchPriority="high"
+              width="800"
+              height="1200"
+              className="w-full max-h-[82vh] object-contain"
+              alt={p.name}
+              src={photo}
+            />
+            {isFitPhoto(photo) && (
+              <figcaption className="flex flex-wrap justify-between gap-2 mt-2 text-xs text-stone-700">
+                <span>Fit reference · Same style in a different shade</span>
+                <button className="underline" onClick={() => setPhoto(productPhoto(p.image))}>
+                  See exact colour
+                </button>
+              </figcaption>
+            )}
+          </figure>
         </div>
         <div className="max-w-xl md:pt-8">
           <Link

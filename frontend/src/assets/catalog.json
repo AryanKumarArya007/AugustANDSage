@@ -28,6 +28,7 @@
     "url": "https://image.hm.com/assets/hm/a8/7c/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.jpg?imwidth=1536",
     "price": 1999,
     "image": [
+      "/catalog/fit-1045459083-2.webp",
       "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.webp",
       "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view1.webp",
       "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view2.webp"
@@ -93,7 +94,10 @@
     "url": "https://image.hm.com/assets/hm/67/42/6742cbb8c355f39742802a25260482f6d1e6c005.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005.webp"
+      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005.webp",
+      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view1.webp",
+      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view2.webp",
+      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view3.webp"
     ],
     "name": "Flared leggings",
     "sizes": [
@@ -616,8 +620,8 @@
     "url": "https://image.hm.com/assets/hm/df/09/df09149737213cb5ee864335f3e56be9dea0ba25.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25.webp",
       "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view1.webp",
+      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25.webp",
       "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view2.webp",
       "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view3.webp"
     ],
@@ -665,8 +669,10 @@
     "url": "https://image.hm.com/assets/hm/b3/ed/b3ed2813978ee3b1c49b63ab6335454b0740e372.jpg?imwidth=1536",
     "price": 1499,
     "image": [
+      "/catalog/fit-1310761008-0.webp",
       "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372.webp",
-      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372-view1.webp"
+      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372-view1.webp",
+      "/catalog/fit-1310761008-3.webp"
     ],
     "name": "Flared sweatpants",
     "sizes": [
@@ -730,7 +736,9 @@
     "url": "https://image.hm.com/assets/hm/b7/ff/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1.webp"
+      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1.webp",
+      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1-view1.webp",
+      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1-view2.webp"
     ],
     "name": "Collared jersey dress",
     "sizes": [
@@ -1223,8 +1231,10 @@
     "url": "https://image.hm.com/assets/hm/5d/b6/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.jpg?imwidth=1536",
     "price": 999,
     "image": [
+      "/catalog/fit-1199249084-1.webp",
       "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.webp",
-      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe-view1.webp"
+      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe-view1.webp",
+      "/catalog/fit-1199249084-5.webp"
     ],
     "name": "Black wide joggers",
     "sizes": [
@@ -1268,7 +1278,8 @@
     "url": "https://image.hm.com/assets/hm/30/56/30564f0be53371725fd7da4c9a23ba6344404a73.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/30564f0be53371725fd7da4c9a23ba6344404a73.webp"
+      "/catalog/30564f0be53371725fd7da4c9a23ba6344404a73.webp",
+      "/catalog/30564f0be53371725fd7da4c9a23ba6344404a73-view1.webp"
     ],
     "name": "Sweatshirt and leggings set",
     "sizes": [
@@ -1703,7 +1714,8 @@
     "url": "https://image.hm.com/assets/hm/9d/28/9d28e308d080465ef8f678bd447a96bdbec4ec9a.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/9d28e308d080465ef8f678bd447a96bdbec4ec9a.webp"
+      "/catalog/9d28e308d080465ef8f678bd447a96bdbec4ec9a.webp",
+      "/catalog/9d28e308d080465ef8f678bd447a96bdbec4ec9a-view1.webp"
     ],
     "name": "Striped knit polo",
     "sizes": [
@@ -1783,8 +1795,10 @@
     "url": "https://image.hm.com/assets/hm/a3/83/a383454282a6c4a5103777625edbe150cd8c545c.jpg?imwidth=1536",
     "price": 999,
     "image": [
+      "/catalog/fit-1199249015-0.webp",
       "/catalog/a383454282a6c4a5103777625edbe150cd8c545c.webp",
-      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c-view1.webp"
+      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c-view1.webp",
+      "/catalog/fit-1199249015-1.webp"
     ],
     "name": "Grey wide joggers",
     "sizes": [
@@ -1829,7 +1843,10 @@
     "url": "https://image.hm.com/assets/hm/da/45/da453b317471747d2c2bbd982e7dc25028fc78bd.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd.webp"
+      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view1.webp",
+      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd.webp",
+      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view2.webp",
+      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view3.webp"
     ],
     "name": "Rainbow stripe jumper",
     "sizes": [
@@ -2055,10 +2072,10 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0051-01",
     "image": [
+      "/catalog/asasad-view3.webp",
       "/catalog/asasad.webp",
       "/catalog/asasad-view1.webp",
-      "/catalog/asasad-view2.webp",
-      "/catalog/asasad-view3.webp"
+      "/catalog/asasad-view2.webp"
     ],
     "_id": "as-asasad",
     "description": "The back embroidery stands out above dark straight jeans.",
@@ -2459,6 +2476,7 @@
     "url": "https://image.hm.com/assets/hm/6c/c9/6cc990038aa42cb24a45f03dde598d8338ef021b.jpg?imwidth=1536",
     "price": 1499,
     "image": [
+      "/catalog/fit-1268470002-0.webp",
       "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b.webp",
       "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view1.webp",
       "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view2.webp"
@@ -2905,7 +2923,10 @@
     "url": "https://image.hm.com/assets/hm/b9/5e/b95eab33cfde9349292cbabee2d2925dba386470.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470.webp"
+      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470.webp",
+      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view2.webp",
+      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view3.webp",
+      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view4.webp"
     ],
     "name": "Pink fitted shirt",
     "sizes": [
@@ -3197,8 +3218,8 @@
     ],
     "source": "https://www.snitch.co.in/products/embroidery-oversized-jacket-4jk0049-01",
     "image": [
-      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561.webp",
       "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view1.webp",
+      "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561.webp",
       "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view2.webp",
       "/catalog/1_c1087cb5-d95e-497f-9af4-2797fe16f561-view3.webp"
     ],

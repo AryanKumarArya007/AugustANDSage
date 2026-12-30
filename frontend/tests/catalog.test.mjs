@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { section } from "../src/utils/category.js";
 import { thumbnail } from "../src/utils/thumbnail.js";
+import { isFitPhoto, productPhoto } from "../src/utils/gallery.js";
 import { sizeGuide } from "../src/utils/sizeGuide.js";
 
 const read = (path) => readFileSync(new URL(path, import.meta.url));
@@ -54,6 +55,16 @@ test("Galleries use distinct 800 by 1200 photos and lightweight thumbnails", () 
       }
       assert.ok(!files.has(data.toString("base64")), src);
       files.add(data.toString("base64"));
+    }
+  }
+});
+
+test("Fit references always keep the exact product photo for bags and orders", () => {
+  for (const item of catalog) {
+    const src = productPhoto(item.image);
+    assert.ok(src && !isFitPhoto(src), item.name);
+    if (item.image.some(isFitPhoto)) {
+      assert.equal(src, "/catalog/" + item._id.slice(3) + ".webp");
     }
   }
 });
