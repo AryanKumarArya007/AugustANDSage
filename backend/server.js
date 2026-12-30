@@ -1,3 +1,4 @@
+import { webhook } from "./controllers/payments.js";
 import express from 'express';
 import cors from 'cors';
 import 'dotenv/config'
@@ -15,6 +16,9 @@ connectDB()
 connectCloudinary()
 
 //Middleware
+const raw = express.raw({type:"application/json"});
+app.post("/api/orders/webhooks/stripe", raw, webhook("Stripe"));
+app.post("/api/orders/webhooks/razorpay", raw, webhook("Razorpay"));
 app.use(express.json());
 app.use(cors());
 

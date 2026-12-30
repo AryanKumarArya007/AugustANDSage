@@ -29,7 +29,12 @@ export async function changeDeliveryStatus(
     ].includes(status)
   )
     return false;
-  const filter = { _id: orderId, deliveredAt: null, cancelledAt: null };
+  const filter = {
+    _id: orderId,
+    deliveredAt: null,
+    cancelledAt: null,
+    $or: [{ paymentMethod: "COD" }, { payment: true }],
+  };
   const changes = { status };
   if (status === "Delivered") {
     // Older delivered orders need their real timestamp entered by an admin.
