@@ -43,7 +43,7 @@ export default function Home() {
 
           <div className="stage">
             <div className="word back" aria-hidden="true">
-              <b id="wb">AUGUST &amp; SAGE</b>
+              <b id="wb"><span>AUGUST</span> &amp; SAGE</b>
             </div>
             <img
               className="model"

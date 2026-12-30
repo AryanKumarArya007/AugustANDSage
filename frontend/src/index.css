@@ -761,6 +761,9 @@ textarea {
   #hero .word b {
     font-size: 11vw;
   }
+  #hero .word b span {
+    margin-right: 10vw;
+  }
   #hero .stage {
     min-height: 48svh;
   }
@@ -913,7 +916,7 @@ textarea {
 }
 #hero .model {
   --lift: 0;
-  translate: -25% calc(-36px * var(--lift));
+  translate: min(3.6vw, 52px) calc(-36px * var(--lift));
   filter: drop-shadow(
     0 calc(20px + 24px * var(--lift)) 30px rgb(16 16 16 / 0.23)
   );
