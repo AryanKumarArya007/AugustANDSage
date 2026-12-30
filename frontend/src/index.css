@@ -725,7 +725,7 @@ textarea {
   #hero .model {
     height: auto;
     max-height: 44svh;
-    max-width: 64%;
+    max-width: 43vw;
   }
   #hero .stage {
     min-height: 52svh;
@@ -907,7 +907,7 @@ textarea {
 }
 #hero .model {
   --lift: 0;
-  translate: -4% calc(-36px * var(--lift));
+  translate: -25% calc(-36px * var(--lift));
   filter: drop-shadow(
     0 calc(20px + 24px * var(--lift)) 30px rgb(16 16 16 / 0.23)
   );
@@ -1088,5 +1088,61 @@ textarea {
   }
   .story-strip > div {
     padding: 0 24px 36px;
+  }
+}
+.access-form {
+  display: grid;
+  gap: 22px;
+  margin: 32px 0 20px;
+}
+.access-form label,
+.access-form input {
+  display: block;
+  width: 100%;
+}
+.access-form label,
+.password-field button {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.access-form input {
+  background: transparent;
+  font:
+    400 16px/1.5 Archivo,
+    sans-serif;
+  padding: 9px 0;
+  border-bottom: 1px solid #97948c;
+}
+.access-form input:focus {
+  outline: none;
+  border-bottom-color: var(--ink);
+  box-shadow: 0 1px var(--ink);
+}
+.password-field {
+  position: relative;
+}
+.password-field input {
+  padding-right: 60px;
+}
+.password-field button {
+  position: absolute;
+  right: 0;
+  bottom: 12px;
+}
+.access-links {
+  font-size: 14px;
+}
+.access-links :is(button, a) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.access-links a {
+  float: right;
+}
+@media (max-width: 760px) {
+  .editorial:has(.access-form) figure {
+    height: 19svh;
   }
 }
