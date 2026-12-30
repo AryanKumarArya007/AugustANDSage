@@ -48,8 +48,11 @@ export default function Home() {
             <img
               className="model"
               ref={model}
-              src="/editorial/model.png"
-              alt="A model walking in an oversized charcoal overcoat, wide trousers and white sneakers"
+              src="/editorial/hero-black-coat.webp"
+              width="388"
+              height="1490"
+              fetchPriority="high"
+              alt="Woman facing right in sunglasses, a black belted coat and wide-leg jeans"
             />
           </div>
 
