@@ -93,7 +93,7 @@ Create a `.env` file in each app directory. Use test credentials for payments an
 | `backend/.env` | `PORT=4000`, `MONGODB_URI`, `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` |
 | Same backend file, image uploads | `CLOUDINARY_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_SECRET_KEY` |
 | Same backend file, payments | `STRIPE_SECRET_KEY`, `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` |
-| `frontend/.env` | `VITE_BACKEND_URL=http://localhost:4000`, `VITE_RAZORPAY_KEY_ID` |
+| `frontend/.env` | `VITE_BACKEND_URL=http://localhost:4000` |
 | `admin/.env` | `VITE_BACKEND_URL=http://localhost:4000`, `VITE_STOREFRONT_URL=http://localhost:5173` |
 
 Use a MongoDB base URI such as `mongodb://127.0.0.1:27017`. The API appends `/e-commerce`.
@@ -109,7 +109,25 @@ npm run dev --prefix admin
 Open the local URLs printed by Vite. The dashboard reads the bundled products and their photos from the storefront, so keep both apps running. Set `VITE_STOREFRONT_URL` to the store origin when hosting the dashboard elsewhere. Run the catalogue, cart, cancellation and returns tests with the Node.js test runner.
 
 ```sh
-node --test frontend/tests/catalog.test.mjs backend/tests/returns.test.js backend/tests/cart.test.js backend/tests/products.test.js backend/tests/cancellations.test.js
+node --test frontend/tests/*.test.mjs backend/tests/*.test.js
 ```
+
+</details>
+
+<details>
+<summary>Configure Stripe and Razorpay</summary>
+
+Set the keys in the **backend** Vercel project and redeploy it. Start with test keys. The storefront receives the public Razorpay key ID with each new order. No payment keys are needed in the frontend. Checkout reads the deployed store catalogue and applies current MongoDB prices and archives.
+
+| Provider | Backend variables | Webhook destination and events |
+| --- | --- | --- |
+| Stripe | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | `https://august-backend.vercel.app/api/orders/webhooks/stripe` for `checkout.session.completed` and `checkout.session.async_payment_succeeded` |
+| Razorpay | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET` | `https://august-backend.vercel.app/api/orders/webhooks/razorpay` for `payment.captured` |
+
+1. Register the endpoints in the provider dashboards. Copy Stripe’s endpoint signing secret and set a separate matching webhook secret in Razorpay and Vercel. Enable automatic capture in Razorpay.
+2. Run test checkouts and confirm each order appears once as paid. Check webhook delivery in each dashboard. Signed webhooks let the backend confirm payments even when a shopper closes the tab. **My Orders** also rechecks the last three pending attempts from the previous 72 hours.
+3. Once the merchant accounts are activated, configure the live endpoints, replace test credentials and webhook secrets with their live equivalents in Production, then redeploy. Keep test and live data separate.
+
+See [Stripe Checkout fulfilment](https://docs.stripe.com/checkout/fulfillment), [Razorpay Checkout](https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/integration-steps/) and [Razorpay webhook validation](https://razorpay.com/docs/webhooks/validate-test/).
 
 </details>

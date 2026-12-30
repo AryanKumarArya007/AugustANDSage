@@ -112,13 +112,14 @@ export default function useBag(backendUrl, token, setToken) {
     setCartItems(next);
   }
 
+  const retryBag = useCallback(() => sync("get"), [sync]);
   return {
     cartItems,
     clearBag,
     signIn,
     cartError,
     cartBusy: pending > 0,
-    retryBag: () => sync("get"),
+    retryBag,
     addToCart: change,
     updateQuantity: change,
   };

@@ -7,6 +7,7 @@ import { ShopContext } from "../context/ShopContext";
 import axios from "axios";
 
 const PlaceOrder = () => {
+  const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [method, setMethod] = useState("cod");
   const {
@@ -18,7 +19,7 @@ const PlaceOrder = () => {
     cartBusy,
     catalogReady,
     cartError,
-    clearBag,
+    retryBag,
     getCartAmount,
     delivery_fee,
     products,
@@ -43,40 +44,65 @@ const PlaceOrder = () => {
     setFormData((data) => ({ ...data, [name]: value }));
   };
 
-  const initPay = (order) => {
-    const options = {
-      key: import.meta.env.VITE_RAZORPAY_KEY_ID,
-      amount: order.amount,
-      currency: order.currency,
-      name: "Order Payment",
-      description: "Order Payment",
-      order_id: order.id,
-      receipt: order.receipt,
-      handler: async (response) => {
-        console.log(response);
-        try {
-          const { data } = await axios.post(
-            backendUrl + "/api/orders/verifyRazorpay",
-            response,
-            { headers: { token } },
-          );
-          if (data.success) {
-            navigate("/orders");
-            clearBag();
-          } else setMessage(data.message || "Payment verification failed.");
-        } catch (error) {
-          console.log(error);
-          setMessage(error.message);
-        }
-      },
-    };
-    const rzp = new window.Razorpay(options);
-    rzp.open();
-  };
+  const initPay = ({ order, key }) =>
+    new Promise((resolve, reject) => {
+      let confirming = false;
+      const rzp = new window.Razorpay({
+        key,
+        amount: order.amount,
+        currency: order.currency,
+        name: "August & Sage",
+        description: "Order payment",
+        order_id: order.id,
+        prefill: {
+          name: formData.firstName + " " + formData.lastName,
+          email: formData.email,
+          contact: formData.phone,
+        },
+        modal: {
+          ondismiss: () => {
+            if (!confirming) {
+              setMessage("Checkout closed. Your bag is saved.");
+              resolve();
+            }
+          },
+        },
+        handler: async (response) => {
+          confirming = true;
+          try {
+            const { data } = await axios.post(
+              backendUrl + "/api/orders/verifyRazorpay",
+              response,
+              { headers: { token } },
+            );
+            if (data.success) {
+              await retryBag();
+              navigate("/orders", { replace: true });
+            } else
+              setMessage(
+                data.message || "Check My Orders before paying again.",
+              );
+            resolve();
+          } catch {
+            reject(
+              new Error(
+                "Could not confirm payment. Check My Orders before paying again.",
+              ),
+            );
+          }
+        },
+      });
+      rzp.open();
+    });
 
   const onSubmitHandler = async (event) => {
     event.preventDefault();
-    if (!catalogReady || cartBusy || cartError) return;
+    if (busy || !catalogReady || cartBusy || cartError) return;
+    if (method === "razorpay" && !window.Razorpay)
+      return setMessage(
+        "Razorpay could not load. Refresh or use another payment method.",
+      );
+    setBusy(true);
 
     try {
       setMessage("");
@@ -85,16 +111,12 @@ const PlaceOrder = () => {
       for (const items in cartItems) {
         for (const item in cartItems[items]) {
           if (cartItems[items][item] > 0) {
-            const itemInfo = structuredClone(
-              products.find((product) => product._id === items),
-            );
-            if (itemInfo) {
-              delete itemInfo.url;
-              delete itemInfo.source;
-              itemInfo.size = item;
-              itemInfo.quantity = cartItems[items][item];
-              orderItems.push(itemInfo);
-            }
+            if (products.some((product) => product._id === items))
+              orderItems.push({
+                _id: items,
+                size: item,
+                quantity: cartItems[items][item],
+              });
           }
         }
       }
@@ -114,7 +136,7 @@ const PlaceOrder = () => {
             { headers: { token } },
           );
           if (response.data.success) {
-            clearBag();
+            await retryBag();
             navigate("/orders");
           } else {
             setMessage(response.data.message);
@@ -145,7 +167,7 @@ const PlaceOrder = () => {
             { headers: { token } },
           );
           if (responseRazorpay.data.success) {
-            initPay(responseRazorpay.data.order);
+            await initPay(responseRazorpay.data);
           } else
             setMessage(
               responseRazorpay.data.message || "Could not start payment.",
@@ -157,8 +179,14 @@ const PlaceOrder = () => {
           break;
       }
     } catch (error) {
-      console.log(error);
-      setMessage(error.message);
+      setMessage(
+        error.response?.data?.message ||
+          (error.isAxiosError
+            ? "Checkout interrupted. Check My Orders before retrying."
+            : error.message),
+      );
+    } finally {
+      setBusy(false);
     }
   };
 
@@ -303,7 +331,11 @@ const PlaceOrder = () => {
               <p
                 className={`min-w-3.5 h-3.5 border rounded-full ${method === "stripe" ? "bg-green-400" : ""} `}
               ></p>
-              <img className="h-20 mx-6" src={assets.stripe_icon} alt="" />
+              <img
+                className="h-20 mx-6"
+                src={assets.stripe_icon}
+                alt="Stripe"
+              />
             </div>
 
             <div
@@ -313,7 +345,11 @@ const PlaceOrder = () => {
               <p
                 className={`min-w-3.5 h-3.5 border rounded-full  ${method === "razorpay" ? "bg-green-400" : ""} `}
               ></p>
-              <img className="h-20 mx-6" src={assets.razorpay_icon} alt="" />
+              <img
+                className="h-20 mx-6"
+                src={assets.razorpay_icon}
+                alt="Razorpay"
+              />
             </div>
 
             <div
@@ -337,10 +373,10 @@ const PlaceOrder = () => {
           <div className="w-full text-end mt-8">
             <button
               type="submit"
-              disabled={cartBusy || !!cartError || !catalogReady}
+              disabled={busy || cartBusy || !!cartError || !catalogReady}
               className="bg-black text-white px-16 py-3 text-sm"
             >
-              PLACE ORDER
+              {busy ? "PROCESSING…" : "PLACE ORDER"}
             </button>
           </div>
         </div>

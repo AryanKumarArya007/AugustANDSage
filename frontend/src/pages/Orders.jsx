@@ -40,7 +40,8 @@ function Order({ order, refresh }) {
             {new Date(order.date).toLocaleDateString("en-IN", {
               dateStyle: "medium",
             })}{" "}
-            · {order.paymentMethod} · {currency}
+            · {order.paymentMethod}
+            {order.payment ? " · Paid" : ""} · {currency}
             {Number(order.amount).toLocaleString("en-IN")}
           </p>
         </div>
@@ -141,7 +142,7 @@ function Order({ order, refresh }) {
 }
 
 export default function Orders() {
-  const { backendUrl, token } = useContext(ShopContext);
+  const { backendUrl, token, retryBag } = useContext(ShopContext);
   const [orders, setOrders] = useState(null);
   const [error, setError] = useState(false);
   const refresh = useCallback(async () => {
@@ -153,12 +154,14 @@ export default function Orders() {
         {},
         { headers: { token } },
       );
-      if (data.success) setOrders(data.orders.reverse());
-      else setError(true);
+      if (data.success) {
+        setOrders(data.orders.reverse());
+        if (data.recovered) retryBag();
+      } else setError(true);
     } catch {
       setError(true);
     }
-  }, [backendUrl, token]);
+  }, [backendUrl, token, retryBag]);
   useEffect(() => {
     refresh();
   }, [refresh]);
