@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { section } from "../src/utils/category.js";
 import { thumbnail } from "../src/utils/thumbnail.js";
+import { sizeGuide } from "../src/utils/sizeGuide.js";
 
 const read = (path) => readFileSync(new URL(path, import.meta.url));
 const catalog = JSON.parse(read("../src/assets/catalog.json"));
@@ -61,6 +62,22 @@ test("Cloudinary thumbnails request resized images without modifying other hosts
   const src = "https://res.cloudinary.com/store/image/upload/v1/top.jpg";
   assert.match(thumbnail(src), /w_128,h_192.*v1\/top.jpg$/);
   assert.equal(thumbnail("/uploads/demo.jpg"), "/uploads/demo.jpg");
+});
+
+test("Size guides cover all selectable sizes without changing their order in the catalog", () => {
+  for (const p of catalog) {
+    const before = [...p.sizes];
+    const guide = sizeGuide(p);
+    assert.deepEqual(p.sizes, before);
+    if (p.sizes.length === 1 && p.sizes[0] === "One size") continue;
+    assert.ok(guide, p.name);
+    assert.deepEqual(
+      new Set(guide.rows.map(([size]) => size)),
+      new Set(before),
+    );
+    for (const [, value] of guide.rows)
+      assert.doesNotMatch(value, /undefined|NaN/);
+  }
 });
 
 test("Old product types are mapped without changing the original records", () => {

@@ -20,7 +20,9 @@
     "description": "Keep the silhouette long with matching trousers and a narrow belt.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Rayon 70%, Polyamide 30%",
+    "care": "Machine wash cold."
   },
   {
     "url": "https://image.hm.com/assets/hm/a8/7c/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.jpg?imwidth=1536",
@@ -42,7 +44,10 @@
     "description": "A cropped jacket leaves the wide black leg in full view.",
     "category": "Women",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 99%, Spandex 1%",
+    "care": "Machine wash cold.",
+    "measurements": "Inner leg: 79 cm (size 8 (EU 40))"
   },
   {
     "url": "https://image.hm.com/assets/hm/71/58/7158c8790d2a5c9c371afced9918c915b2644e0b.jpg?imwidth=1536",
@@ -288,7 +293,9 @@
     "description": "Pair the subtle pink pattern with charcoal trousers.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1129,
@@ -311,7 +318,9 @@
     "description": "Layer the pale grey tee beneath a navy chore jacket.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -335,7 +344,9 @@
     "description": "Pair the washed grey leg with black leather shoes.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% Cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2999,
@@ -357,7 +368,9 @@
     "description": "Wear the garage graphics with a plain base layer.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Base: 100% Polyester Coating: Polyurethane",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -380,7 +393,9 @@
     "description": "Purple blossom graphics work best with quiet black denim.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -423,7 +438,8 @@
     "description": "A white sole sets off the vivid red upper.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "Suede upper, cotton lining, rubber sole"
   },
   {
     "price": 2999,
@@ -441,7 +457,9 @@
     "description": "Use the upright backpack for a daily commute.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "Vegan leather with nylon lining",
+    "measurements": "35 × 13 × 47 cm"
   },
   {
     "price": 1299,
@@ -462,7 +480,8 @@
     "description": "A dark buckle blends into a black waistband.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane"
   },
   {
     "price": 1599,
@@ -481,7 +500,8 @@
     "description": "Dark green lenses lend colour to the broad square frame.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Fibre frame"
   },
   {
     "price": 1199,
@@ -515,7 +535,8 @@
     "description": "Wear the silver chain just above a crew neckline.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless steel"
   },
   {
     "price": 2099,
@@ -537,7 +558,9 @@
     "description": "A navy stretch trouser pairs with a pale blue shirt.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "72% Polyester, 27% Viscose, 1% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "url": "https://image.hm.com/assets/hm/eb/58/eb5883cac05b19035030b9c55efa2f4ab4683a35.jpg?imwidth=1536",
@@ -560,7 +583,9 @@
     "description": "Leave the top button open over a crisp white collar.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Rayon 70%, Polyamide 30%",
+    "care": "Machine wash cold."
   },
   {
     "url": "https://image.hm.com/assets/hm/95/1b/951be7c90e820dad7f0b09187dfb5da72ab41eaa.jpg?imwidth=1536",
@@ -583,7 +608,10 @@
     "description": "Tuck a white shirt into the high rise and add a slim belt.",
     "category": "Women",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Shell: Cotton 99%, Spandex 1%. Pocket lining: Polyester 80%, Cotton 20%",
+    "care": "Machine wash cold.",
+    "measurements": "Inner leg: 79 cm (size 8 (EU 40))"
   },
   {
     "url": "https://image.hm.com/assets/hm/df/09/df09149737213cb5ee864335f3e56be9dea0ba25.jpg?imwidth=1536",
@@ -606,7 +634,9 @@
     "description": "Slip the lace edge under the lapel of a tailored blazer.",
     "category": "Women",
     "subCategory": "Tops",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "Rayon 95%, Spandex 5%",
+    "care": "Machine wash cold."
   },
   {
     "url": "https://image.hm.com/assets/hm/2a/e4/2ae42a375f7468b74a86582d9facab676e7b2481.jpg?imwidth=1536",
@@ -628,7 +658,9 @@
     "description": "The fitted shape sits neatly under a cropped cardigan.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 98%, Spandex 2%",
+    "measurements": "Sleeve: 63.8 cm (size S) · Back: 62 cm (size S)"
   },
   {
     "url": "https://image.hm.com/assets/hm/b3/ed/b3ed2813978ee3b1c49b63ab6335454b0740e372.jpg?imwidth=1536",
@@ -671,7 +703,8 @@
     "description": "Pair the dark panels with black track trousers.",
     "category": "Women",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Lining: Polyester 100%. Upper: Polyamide 50%, Polyester 40%, Polyurethane 10%. Sock: Polyester 100%. Sole: Thermoplastic rubber 100%"
   },
   {
     "url": "https://image.hm.com/assets/hm/0b/b1/0bb1439220c0d7e995ce06de080847e1df52c1a5.jpg?imwidth=1536",
@@ -834,7 +867,9 @@
     "description": "Light brown tones soften a dark tailored suit.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1199,
@@ -857,7 +892,9 @@
     "description": "Try maroon against light blue jeans and white trainers.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1599,
@@ -880,7 +917,9 @@
     "description": "An ice blue wash keeps a heavier sweatshirt looking light.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "98% cotton, 2% elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2799,
@@ -902,7 +941,9 @@
     "description": "A racing stripe gives this roomy jacket a strong horizontal line.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Base: 100% Polyester Coating: Polyurethane",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -925,7 +966,9 @@
     "description": "Wear the olive print with light canvas trousers.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -969,7 +1012,8 @@
     "description": "Green panels add colour to a neutral pair of chinos.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Synthetic leather"
   },
   {
     "price": 1699,
@@ -987,7 +1031,8 @@
     "description": "A long strap keeps the small zip case close while leaving your hands free.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane with polyester lining"
   },
   {
     "price": 899,
@@ -1028,7 +1073,8 @@
     "description": "An oversized green silhouette works with a sharp white collar.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Fibre frame"
   },
   {
     "price": 1199,
@@ -1062,7 +1108,8 @@
     "description": "Broad Cuban links stand out against a plain dark tee.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless Steel"
   },
   {
     "price": 2299,
@@ -1084,7 +1131,9 @@
     "description": "Contrast this grey regular cut with a black polo.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "65% Polyester, 33% Viscose, 2% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "url": "https://image.hm.com/assets/hm/30/29/3029e161b08e2d8b8fb54fe24ffef486a04968c4.jpg?imwidth=1536",
@@ -1107,7 +1156,8 @@
     "description": "Balance the soft pink knit with pale, washed denim.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "Polyester 52%, Acrylic 40%, Wool 5%, Spandex 3%"
   },
   {
     "url": "https://image.hm.com/assets/hm/73/f9/73f9b930538949c295e4cc2137faf30c271a3dd1.jpg?imwidth=1536",
@@ -1191,7 +1241,9 @@
     "description": "Keep the wide line going with a long open overshirt.",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 62%, Polyester 38%",
+    "measurements": "Inner leg: 76.5 cm (size M)"
   },
   {
     "url": "https://image.hm.com/assets/hm/ab/0e/ab0e2258dab7def8570b304b516e98d09188f604.jpg?imwidth=1536",
@@ -1378,7 +1430,9 @@
     "description": "The tonal navy pattern works with a stone chino.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1199,
@@ -1401,7 +1455,9 @@
     "description": "The cream base sits well under an olive overshirt.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1692,
@@ -1424,7 +1480,9 @@
     "description": "Add a loose tee to the easy fit of this blue denim.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "98% cotton, 2% elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2999,
@@ -1446,7 +1504,9 @@
     "description": "Green and cream varsity panels frame a simple tee.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Shell: 100% Polyester Lining: 100% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2399,
@@ -1467,7 +1527,9 @@
     "description": "A generous black hoodie pairs with a washed denim jacket.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2199,
@@ -1489,7 +1551,9 @@
     "description": "Pick up the green in the print with an olive cap.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "66% Nylon, 18% Cotton, 16% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2499,
@@ -1513,7 +1577,8 @@
     "description": "Perforated detailing breaks up the soft beige upper.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Synthetic leather"
   },
   {
     "price": 2719,
@@ -1531,7 +1596,9 @@
     "description": "Switch between a shoulder carry and backpack styling for travel.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane",
+    "measurements": "22.5 × 9 × 8 in"
   },
   {
     "price": 1499,
@@ -1554,7 +1621,8 @@
     "description": "The smooth leather sits neatly against tailored wool.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Leather"
   },
   {
     "price": 2180,
@@ -1573,7 +1641,8 @@
     "description": "Round lenses soften the lines of a boxy jacket.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless Steel"
   },
   {
     "price": 1199,
@@ -1607,7 +1676,8 @@
     "description": "Square links add a geometric line to an open collar.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless steel"
   },
   {
     "price": 2299,
@@ -1629,7 +1699,9 @@
     "description": "Choose a narrow belt to finish the black stretch waistband.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "65% Polyester, 33% Viscose, 2% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "url": "https://image.hm.com/assets/hm/9d/28/9d28e308d080465ef8f678bd447a96bdbec4ec9a.jpg?imwidth=1536",
@@ -1730,7 +1802,9 @@
     "description": "Try the grey joggers with a matching sweatshirt and white trainers.",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 72%, Polyester 19%, Rayon 9%",
+    "measurements": "Inner leg: 76.5 cm (size M)"
   },
   {
     "url": "https://image.hm.com/assets/hm/67/f6/67f65451c29d4395efb35e57eafa0bb41cbdd5f5.jpg?imwidth=1536",
@@ -1834,7 +1908,9 @@
     "description": "A loose leg leaves room for high-top trainers.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 100%",
+    "care": "Machine wash cool."
   },
   {
     "url": "https://image.hm.com/assets/hm/b1/95/b195bf57dd75350d30a9bb42ecfd4d3fc2d7cd36.jpg?imwidth=1536",
@@ -1873,7 +1949,8 @@
     "description": "Pair this green quilted jacket with light wash jeans.",
     "category": "Kids",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Shell: Polyamide 100%. Padding: Polyester 100%. Lining: Polyester 100%"
   },
   {
     "url": "https://static.zara.net/assets/public/51af/4de8/99ae427884ef/bf5ffc31d601/03067306251-p/03067306251-p.jpg?ts=1797259838086&w=484",
@@ -1917,7 +1994,9 @@
     "description": "Let the white texture show beneath a plain blazer.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1199,
@@ -1940,7 +2019,9 @@
     "description": "Black on black keeps the outline of a relaxed trouser clean.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1689,
@@ -1963,7 +2044,9 @@
     "description": "A straight black leg sits cleanly over a low sneaker.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% Cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2799,
@@ -1985,7 +2068,9 @@
     "description": "The back embroidery stands out above dark straight jeans.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": true
+    "bestseller": true,
+    "composition": "Shell: 100% Polyester Lining: 100% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2399,
@@ -2006,7 +2091,9 @@
     "description": "Off-white brightens the neckline under a dark coat.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2199,
@@ -2028,7 +2115,9 @@
     "description": "Muted bands of colour work with simple charcoal denim.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "66% Nylon, 18% Cotton, 16% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2499,
@@ -2051,7 +2140,8 @@
     "description": "A white trainer keeps dark denim looking crisp.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane"
   },
   {
     "price": 2629,
@@ -2069,7 +2159,9 @@
     "description": "A folded top and a single strap give the tall silhouette a clean finish.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane",
+    "measurements": "17 × 15.5 × 5 in"
   },
   {
     "price": 1299,
@@ -2090,7 +2182,8 @@
     "description": "Make the broad metal buckle the focus of a tucked shirt.",
     "category": "Accessories",
     "subCategory": "Belts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyurethane"
   },
   {
     "price": 990,
@@ -2109,7 +2202,8 @@
     "description": "Gradient brown tones pair with a tan knit.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Fibre frame"
   },
   {
     "price": 1199,
@@ -2143,7 +2237,8 @@
     "description": "A twisted profile catches the light as the chain moves.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless Steel"
   },
   {
     "price": 2099,
@@ -2165,7 +2260,9 @@
     "description": "The warm khaki shade works with a dark green knit.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "72% Polyester, 27% Viscose, 1% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "url": "https://image.hm.com/assets/hm/cf/1f/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.jpg?imwidth=1536",
@@ -2188,7 +2285,8 @@
     "description": "Wear the deep green loose over chocolate brown trousers.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyester 52%, Acrylic 40%, Wool 5%, Spandex 3%"
   },
   {
     "url": "https://image.hm.com/assets/hm/38/64/38640091f99fc8eb4693a3fec16549cc183a4074.jpg?imwidth=1536",
@@ -2254,7 +2352,9 @@
     "description": "Frame the V-neck with a fine pendant.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyester 96%, Spandex 4%",
+    "measurements": "Sleeve: 61.4 cm (size M) · Back: 64.6 cm (size M)"
   },
   {
     "url": "https://image.hm.com/assets/hm/3a/47/3a47bf59c62374cd5d8329f66b2a6109d191065d.jpg?imwidth=1536",
@@ -2277,7 +2377,9 @@
     "description": "A short denim jacket gives these sweats a firmer outline.",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 60%, Polyester 40%",
+    "measurements": "Inner leg: 74 cm (size M)"
   },
   {
     "url": "https://image.hm.com/assets/hm/97/ca/97ca2898b40931d29fac8bbeae1f221566c05eba.jpg?imwidth=1536",
@@ -2463,7 +2565,9 @@
     "description": "Wear the roomier black cut open over a white vest.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "64.3% cotton, 32.4% polyester, 3.3% elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1129,
@@ -2486,7 +2590,9 @@
     "description": "Match the mustard collar with dark blue denim.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -2510,7 +2616,9 @@
     "description": "Wear the faded blue with a striped cotton shirt.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% Cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2999,
@@ -2532,7 +2640,9 @@
     "description": "Pair maroon sleeves with a cream hoodie.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Shell: 100% Polyester Lining: 100% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2399,
@@ -2553,7 +2663,9 @@
     "description": "Use this red layer as the colour in a grey outfit.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2199,
@@ -2575,7 +2687,9 @@
     "description": "The maroon pattern pairs with a plain white collar.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "66% Nylon, 18% Cotton, 16% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2999,
@@ -2600,7 +2714,8 @@
     "description": "The tonal black finish works with a tapered trouser.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "mesh textile"
   },
   {
     "price": 2999,
@@ -2618,7 +2733,9 @@
     "description": "Carry the duffle by its short handles for a weekend away.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Nylon and vegan leather with nylon lining",
+    "measurements": "50.5 × 20.5 × 30.5 cm"
   },
   {
     "price": 899,
@@ -2660,7 +2777,8 @@
     "description": "Blue square lenses bring a cool accent to warm neutrals.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Fibre frame"
   },
   {
     "price": 1199,
@@ -2694,7 +2812,8 @@
     "description": "Let the cross pendant fall over a plain sweatshirt.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless steel"
   },
   {
     "price": 1699,
@@ -2717,7 +2836,9 @@
     "description": "A slim black leg gives a clean break over loafers.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "95% Polyester, 5% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "url": "https://image.hm.com/assets/hm/89/e3/89e34dd883f321675a0120af00128e85bf5a60be.jpg?imwidth=1536",
@@ -2740,7 +2861,8 @@
     "description": "Pair this light knit with a dark shoulder bag and checked trousers.",
     "category": "Women",
     "subCategory": "Cardigans & Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Polyester 52%, Acrylic 40%, Wool 5%, Spandex 3%"
   },
   {
     "url": "https://image.hm.com/assets/hm/64/86/648685dc9e2c1d763b370bcdba1d3a9587144548.jpg?imwidth=1536",
@@ -2763,7 +2885,9 @@
     "description": "Try a short zip jacket above the curved barrel leg.",
     "category": "Women",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 100%",
+    "measurements": "Inner leg: 77.4 cm (size 6 (EU 38))"
   },
   {
     "url": "https://image.hm.com/assets/hm/e9/60/e960b616247f1a318bd6fbcc431af37003f27a0b.jpg?imwidth=1536",
@@ -2932,7 +3056,9 @@
     "description": "Stretch denim gives this narrow cut extra give.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton 77%, Polyester 22%, Spandex 1%",
+    "care": "Machine wash cool."
   },
   {
     "url": "https://image.hm.com/assets/hm/57/69/57690f702450e9f5edc5c4ecb81300426815d9dd.jpg?imwidth=1536",
@@ -3016,7 +3142,9 @@
     "description": "A lilac collar adds colour under a grey crew neck.",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1129,
@@ -3039,7 +3167,9 @@
     "description": "A white polo sharpens a pair of drawstring trousers.",
     "category": "Men",
     "subCategory": "T-Shirts & Polos",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "100% cotton",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 1999,
@@ -3063,7 +3193,9 @@
     "description": "A sand tone offers a light base for dark knitwear.",
     "category": "Men",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "98% Cotton, 2% Spandex",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2999,
@@ -3085,7 +3217,9 @@
     "description": "A black varsity shape makes an easy outer layer over grey sweats.",
     "category": "Men",
     "subCategory": "Jackets",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Shell: 96% Polyester, 4% Elastane Lining: 100% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2399,
@@ -3106,7 +3240,9 @@
     "description": "A deep green hood sits well over a checked overshirt.",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "60% Cotton, 40% Polyester",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2299,
@@ -3127,7 +3263,9 @@
     "description": "Wear the blue zip neck slightly open over a tee.",
     "category": "Men",
     "subCategory": "Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "46% Acrylic, 31% Polyester, 23% Nylon",
+    "care": "Machine wash according to the care label."
   },
   {
     "price": 2499,
@@ -3151,7 +3289,8 @@
     "description": "Wear the beige low profile with cropped blue jeans.",
     "category": "Accessories",
     "subCategory": "Sneakers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Synthetic Suede"
   },
   {
     "price": 2399,
@@ -3169,7 +3308,8 @@
     "description": "The curved top gives this black day bag a softer outline.",
     "category": "Accessories",
     "subCategory": "Bags",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Nylon"
   },
   {
     "price": 899,
@@ -3210,7 +3350,8 @@
     "description": "Dark angular frames finish a monochrome outfit.",
     "category": "Accessories",
     "subCategory": "Sunglasses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Fibre frame"
   },
   {
     "price": 1199,
@@ -3243,7 +3384,8 @@
     "description": "Wear the dark dragon bracelet alone beside a rolled cuff.",
     "category": "Accessories",
     "subCategory": "Jewellery",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stainless steel"
   },
   {
     "price": 1999,
@@ -3265,7 +3407,9 @@
     "description": "Pair the tapered blue silhouette with a tucked Oxford.",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "65% Polyester, 32% Viscose, 3% Elastane",
+    "care": "Machine wash according to the care label."
   },
   {
     "_id": "as-long-coat-sand",

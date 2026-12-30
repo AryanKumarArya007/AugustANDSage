@@ -6,6 +6,7 @@ import { ShopContext } from "../context/ShopContext";
 import ProductItem from "../components/ProductItem";
 import { toast } from "react-toastify";
 import { thumbnail } from "../utils/thumbnail";
+import ProductInfo from "../components/ProductInfo";
 export default function Product() {
   const { productId } = useParams();
   const { products } = useContext(ShopContext);
@@ -113,21 +114,7 @@ function Details({ product: p }) {
             <span>Add to bag</span>
           </button>
           <WishButton id={p._id} />
-          <details open className="border-y border-black/20 py-4 my-6">
-            <summary className="cursor-pointer font-semibold">
-              Product details
-            </summary>
-            <dl className="grid grid-cols-2 mt-3 gap-2 text-sm">
-              <dt>Collection</dt>
-              <dd>
-                {p.category} · {p.subCategory}
-              </dd>
-              <dt>Size options</dt>
-              <dd>{p.sizes.join(" · ")}</dd>
-              <dt>Product code</dt>
-              <dd>{p._id.slice(-10).toUpperCase()}</dd>
-            </dl>
-          </details>
+          <ProductInfo product={p} selected={size} />
           <Reviews productId={p._id} />
         </div>
       </div>
