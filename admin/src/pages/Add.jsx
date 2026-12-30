@@ -68,7 +68,8 @@ const Add = ({token}) => {
   return (
     <form  onSubmit={onSubmitHandler} className='flex flex-col w-full items-start gap-3'>
         <div>
-            <p className='mb-2'>Upload Image</p>
+            <p className='mb-2'>Upload images</p>
+            {category !== "Accessories" && subCategory !== "Sneakers" && <p className="mb-2 text-sm">Use 3–4 real photos of the same garment on a model, showing different angles.</p>}
         </div>
 
         <div className='flex gap-2'>

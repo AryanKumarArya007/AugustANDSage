@@ -1,4 +1,5 @@
 import { section } from "../utils/category";
+import { storefrontProducts } from "../utils/storefront";
 import catalog from "../assets/catalog.json";
 import { createContext, useEffect, useState } from "react";
 import { toast } from "react-toastify";
@@ -64,6 +65,7 @@ const ShopContextProvider = (props) => {
     let totalCount = 0;
 
     for (const items in cartItems) {
+      if (!products.some(p => p._id === items)) continue;
       for (const item in cartItems[items]) {
         try {
           if (cartItems[items][item] > 0) {
@@ -135,7 +137,7 @@ const ShopContextProvider = (props) => {
             : p.category;
           return { ...p, category, subCategory: section({ ...p, category }) };
         });
-        setProducts([...existing, ...catalog]);
+        setProducts([...storefrontProducts(existing), ...catalog]);
       } else {
         toast.error(response.data.message);
       }

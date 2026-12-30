@@ -3,9 +3,9 @@
     "url": "https://image.hm.com/assets/hm/9a/70/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.jpg?imwidth=1536",
     "price": 1299,
     "image": [
+      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view2.webp",
       "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53.webp",
       "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view1.webp",
-      "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view2.webp",
       "/catalog/9a70271be00715d4e8f67fa1e6a00c5500b3dd53-view3.webp"
     ],
     "name": "Black fine-knit cardigan",
@@ -25,15 +25,12 @@
     "care": "Machine wash cold."
   },
   {
-    "url": "https://image.hm.com/assets/hm/a8/7c/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/fit-1045459083-2.webp",
-      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87.webp",
-      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view1.webp",
-      "/catalog/a87c1099f5e6d640bb2c51b227d8e67f5462fa87-view2.webp"
-    ],
-    "name": "Wide high-rise black jeans",
+    "_id": "as-1337538002",
+    "name": "Washed black barrel jeans",
+    "category": "Women",
+    "subCategory": "Jeans",
+    "description": "Curved seams give this black denim volume through the thigh and a narrower hem.",
+    "composition": "Cotton denim",
     "sizes": [
       "26",
       "28",
@@ -41,42 +38,22 @@
       "32",
       "34"
     ],
-    "_id": "as-a87c1099f5e6d640bb2c51b227d8e67f5462fa87",
-    "description": "A cropped jacket leaves the wide black leg in full view.",
-    "category": "Women",
-    "subCategory": "Jeans",
-    "bestseller": false,
-    "composition": "Cotton 99%, Spandex 1%",
-    "care": "Machine wash cold.",
-    "measurements": "Inner leg: 79 cm (size 8 (EU 40))"
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/71/58/7158c8790d2a5c9c371afced9918c915b2644e0b.jpg?imwidth=1536",
-    "price": 1499,
+    "price": 1999,
     "image": [
-      "/catalog/7158c8790d2a5c9c371afced9918c915b2644e0b.webp"
+      "/catalog/1337538002-1.webp",
+      "/catalog/1337538002-0.webp",
+      "/catalog/1337538002-2.webp",
+      "/catalog/1337538002-3.webp"
     ],
-    "name": "Bouclé peplum bandeau",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "_id": "as-7158c8790d2a5c9c371afced9918c915b2644e0b",
-    "description": "The textured peplum stands away from a slim pencil skirt.",
-    "category": "Women",
-    "subCategory": "Tops",
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/99/c7/99c797b7f39c4f2e3d8c5be3a7f9a964ef7f268e.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/99c797b7f39c4f2e3d8c5be3a7f9a964ef7f268e.webp"
-    ],
-    "name": "Crinkled button blouse",
+    "_id": "as-1351340001",
+    "name": "Cream striped cotton polo",
+    "category": "Women",
+    "subCategory": "Tops",
+    "description": "Narrow stripes and an open polo collar bring a relaxed feel to this cream top.",
+    "composition": "Cotton 100%",
     "sizes": [
       "XS",
       "S",
@@ -84,10 +61,36 @@
       "L",
       "XL"
     ],
-    "_id": "as-99c797b7f39c4f2e3d8c5be3a7f9a964ef7f268e",
-    "description": "Pair the crinkled button front with a smooth satin skirt.",
+    "price": 1499,
+    "image": [
+      "/catalog/1351340001-0.webp",
+      "/catalog/1351340001-1.webp",
+      "/catalog/1351340001-2.webp",
+      "/catalog/1351340001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-0932278001",
+    "name": "White cotton-blend shirt",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
+    "description": "Wear the generous white collar open or button it up under a fine knit.",
+    "composition": "Cotton 73%, Polyester 23%, Spandex 4%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 1499,
+    "image": [
+      "/catalog/0932278001-0.webp",
+      "/catalog/0932278001-1.webp",
+      "/catalog/0932278001-2.webp",
+      "/catalog/0932278001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -96,8 +99,7 @@
     "image": [
       "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005.webp",
       "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view1.webp",
-      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view2.webp",
-      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view3.webp"
+      "/catalog/6742cbb8c355f39742802a25260482f6d1e6c005-view2.webp"
     ],
     "name": "Flared leggings",
     "sizes": [
@@ -111,7 +113,8 @@
     "description": "Wear the flared hem over a pointed boot.",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Stretch jersey"
   },
   {
     "url": "https://image.hm.com/assets/hm/f8/cb/f8cb594d7059183e5e3715225becc9d3e0de8bc8.jpg?imwidth=1536",
@@ -137,69 +140,74 @@
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/ec/36/ec36fa72826f748e569ade2b8161d28efe31b8ba.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/ec36fa72826f748e569ade2b8161d28efe31b8ba.webp",
-      "/catalog/ec36fa72826f748e569ade2b8161d28efe31b8ba-view1.webp"
-    ],
-    "name": "Printed brushed sweatshirt",
+    "_id": "as-1286334004",
+    "name": "Navy cotton cable sweater",
+    "category": "Kids",
+    "subCategory": "Sweaters & Sweatshirts",
+    "description": "Chunky cables add texture to a deep navy cotton crew neck.",
+    "composition": "Cotton knit",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-ec36fa72826f748e569ade2b8161d28efe31b8ba",
-    "description": "A brushed inner face adds warmth under a denim jacket.",
-    "category": "Kids",
-    "subCategory": "Sweaters & Sweatshirts",
+    "price": 1499,
+    "image": [
+      "/catalog/1286334004-0.webp",
+      "/catalog/1286334004-1.webp",
+      "/catalog/1286334004-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/2c/53/2c534ba5718a1acd075aeb79bbc362c54823fee6.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/2c534ba5718a1acd075aeb79bbc362c54823fee6.webp"
-    ],
-    "name": "Bow bubble-hem dress",
+    "_id": "as-1253573002",
+    "name": "White muslin dress",
+    "category": "Kids",
+    "subCategory": "Dresses",
+    "description": "Fine shoulder ties and a softly gathered skirt give the cotton muslin room to move.",
+    "composition": "Shell: Cotton 100%. Lining: Cotton 100%",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-2c534ba5718a1acd075aeb79bbc362c54823fee6",
-    "description": "A bow and rounded skirt give this dress its party shape.",
-    "category": "Kids",
-    "subCategory": "Dresses",
+    "price": 1499,
+    "image": [
+      "/catalog/1253573002-0.webp",
+      "/catalog/1253573002-1.webp",
+      "/catalog/1253573002-2.webp"
+    ],
     "bestseller": true
   },
   {
-    "url": "https://image.hm.com/assets/hm/04/4c/044c9e2cda1419f661e021870f9f459556874a2a.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/044c9e2cda1419f661e021870f9f459556874a2a.webp"
-    ],
-    "name": "Multicolour graphic tee",
+    "_id": "as-1333225004",
+    "name": "Ivory cotton resort shirt",
+    "category": "Kids",
+    "subCategory": "T-Shirts & Shirts",
+    "description": "An open collar and fine knit give this short-sleeve shirt an easy drape.",
+    "composition": "Fine-knit cotton",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-044c9e2cda1419f661e021870f9f459556874a2a",
-    "description": "Try the colourful graphic with plain dark shorts.",
-    "category": "Kids",
-    "subCategory": "T-Shirts & Shirts",
+    "price": 849,
+    "image": [
+      "/catalog/1333225004-0.webp",
+      "/catalog/1333225004-1.webp",
+      "/catalog/1333225004-2.webp"
+    ],
     "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/19/2e/192e4219238ee9cb0dde202aa56528f6e3a3e162.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162.webp",
       "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view1.webp",
+      "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162.webp",
       "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view2.webp",
       "/catalog/192e4219238ee9cb0dde202aa56528f6e3a3e162-view3.webp"
     ],
@@ -214,54 +222,58 @@
     "description": "Room through the leg gives this dark denim a curved outline.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton denim"
   },
   {
-    "url": "https://image.hm.com/assets/hm/ee/43/ee430d41c64c78b580882ec06777bb9f2747e08a.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/ee430d41c64c78b580882ec06777bb9f2747e08a.webp"
-    ],
-    "name": "Portugal football set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-ee430d41c64c78b580882ec06777bb9f2747e08a",
-    "description": "Team colours run from the red jersey to the green shorts.",
+    "_id": "as-1270438001",
+    "name": "Beige cotton chino shorts",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/16/63/1663a71ca2ff2e24617a46fe0fd145026e2c6192.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/1663a71ca2ff2e24617a46fe0fd145026e2c6192.webp",
-      "/catalog/1663a71ca2ff2e24617a46fe0fd145026e2c6192-view1.webp"
-    ],
-    "name": "Colour-block teddy jacket",
+    "description": "A neat waistband and pressed front give these shorts a smart finish.",
+    "composition": "Cotton",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-1663a71ca2ff2e24617a46fe0fd145026e2c6192",
-    "description": "Contrast panels emphasise the thick teddy texture.",
-    "category": "Kids",
-    "subCategory": "Jackets",
+    "price": 1499,
+    "image": [
+      "/catalog/1270438001-0.webp",
+      "/catalog/1270438001-1.webp",
+      "/catalog/1270438001-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/a63c/a3b7/0f98431ca1ad/52876c7bfd0f/05584725800-p/05584725800-p.jpg?ts=1796229576665&w=687",
-    "price": 2950,
-    "image": [
-      "/catalog/05584725800-p.webp"
+    "_id": "as-1349069001",
+    "name": "Indigo cord-collar jacket",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "A contrasting cord collar gives the blue denim jacket a soft edge.",
+    "composition": "Cotton denim with corduroy trim",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
     ],
-    "name": "Textured flower midi dress",
+    "price": 1999,
+    "image": [
+      "/catalog/1349069001-0.webp",
+      "/catalog/1349069001-1.webp",
+      "/catalog/1349069001-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1385782001",
+    "name": "Black gathered viscose dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "Soft gathers draw in the waist above a loose, flowing skirt.",
+    "composition": "Viscose",
     "sizes": [
       "XS",
       "S",
@@ -269,10 +281,13 @@
       "L",
       "XL"
     ],
-    "_id": "as-05584725800-p",
-    "description": "Raised floral detail catches the light against the black midi silhouette.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2950,
+    "image": [
+      "/catalog/1385782001-0.webp",
+      "/catalog/1385782001-1.webp",
+      "/catalog/1385782001-2.webp",
+      "/catalog/1385782001-3.webp"
+    ],
     "bestseller": true
   },
   {
@@ -402,24 +417,28 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 1999,
-    "name": "Ivory ribbed crewneck sweater",
+    "_id": "as-1346503001",
+    "name": "Black open-knit cotton sweater",
+    "category": "Men",
+    "subCategory": "Sweaters",
+    "description": "An open stitch gives the black crew neck a subtle texture over a plain white tee.",
+    "composition": "Cotton 100%",
     "sizes": [
-      "XS",
       "S",
       "M",
       "L",
       "XL",
       "XXL"
     ],
+    "price": 1999,
     "image": [
-      "/catalog/1_449b1216-8389-42fc-9274-aea3ee15f72a.webp"
+      "/catalog/1346503001-0.webp",
+      "/catalog/1346503001-2.webp",
+      "/catalog/1346503001-3.webp",
+      "/catalog/1346503001-1.webp"
     ],
-    "_id": "as-1_449b1216-8389-42fc-9274-aea3ee15f72a",
-    "description": "A soft ivory rib and a round neckline frame the collar of a striped shirt.",
-    "category": "Men",
-    "subCategory": "Sweaters",
-    "bestseller": false
+    "bestseller": false,
+    "care": "Dry clean only."
   },
   {
     "price": 2999,
@@ -542,35 +561,35 @@
     "composition": "Stainless steel"
   },
   {
-    "price": 2099,
-    "name": "Regular Fit Stretch Plus Size Trousers - Navy",
-    "sizes": [
-      "40",
-      "42",
-      "44",
-      "46"
-    ],
-    "source": "https://www.snitch.co.in/products/textured-navy-blue-trousers-4btr0006-02",
-    "image": [
-      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe.webp",
-      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view1.webp",
-      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view2.webp",
-      "/catalog/1_da456c53-e839-41fd-9527-ea0ee6ffeebe-view3.webp"
-    ],
-    "_id": "as-1_da456c53-e839-41fd-9527-ea0ee6ffeebe",
-    "description": "A navy stretch trouser pairs with a pale blue shirt.",
+    "_id": "as-1341415003",
+    "name": "Navy slim cotton chinos",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "72% Polyester, 27% Viscose, 1% Elastane",
-    "care": "Machine wash according to the care label."
+    "description": "A narrow navy leg pairs with low trainers and a plain white tee.",
+    "composition": "Cotton 98%, Spandex 2%",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "price": 2099,
+    "image": [
+      "/catalog/1341415003-0.webp",
+      "/catalog/1341415003-1.webp",
+      "/catalog/1341415003-2.webp",
+      "/catalog/1341415003-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/eb/58/eb5883cac05b19035030b9c55efa2f4ab4683a35.jpg?imwidth=1536",
     "price": 1299,
     "image": [
-      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35.webp",
       "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view1.webp",
+      "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35.webp",
       "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view2.webp",
       "/catalog/eb5883cac05b19035030b9c55efa2f4ab4683a35-view3.webp"
     ],
@@ -594,10 +613,10 @@
     "url": "https://image.hm.com/assets/hm/95/1b/951be7c90e820dad7f0b09187dfb5da72ab41eaa.jpg?imwidth=1536",
     "price": 1999,
     "image": [
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view3.webp",
       "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa.webp",
       "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view1.webp",
-      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view2.webp",
-      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view3.webp"
+      "/catalog/951be7c90e820dad7f0b09187dfb5da72ab41eaa-view2.webp"
     ],
     "name": "Wide high-rise blue jeans",
     "sizes": [
@@ -617,39 +636,12 @@
     "measurements": "Inner leg: 79 cm (size 8 (EU 40))"
   },
   {
-    "url": "https://image.hm.com/assets/hm/df/09/df09149737213cb5ee864335f3e56be9dea0ba25.jpg?imwidth=1536",
-    "price": 999,
-    "image": [
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view1.webp",
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25.webp",
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view2.webp",
-      "/catalog/df09149737213cb5ee864335f3e56be9dea0ba25-view3.webp"
-    ],
-    "name": "Soft touch lace-trim top",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "_id": "as-df09149737213cb5ee864335f3e56be9dea0ba25",
-    "description": "Slip the lace edge under the lapel of a tailored blazer.",
+    "_id": "as-1349615001",
+    "name": "Black merino roll neck",
     "category": "Women",
     "subCategory": "Tops",
-    "bestseller": true,
-    "composition": "Rayon 95%, Spandex 5%",
-    "care": "Machine wash cold."
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/2a/e4/2ae42a375f7468b74a86582d9facab676e7b2481.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481.webp",
-      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481-view1.webp",
-      "/catalog/2ae42a375f7468b74a86582d9facab676e7b2481-view2.webp"
-    ],
-    "name": "Fitted day shirt",
+    "description": "A fine wool layer with a close neckline and long, sheer sleeves.",
+    "composition": "Merino wool",
     "sizes": [
       "XS",
       "S",
@@ -657,24 +649,21 @@
       "L",
       "XL"
     ],
-    "_id": "as-2ae42a375f7468b74a86582d9facab676e7b2481",
-    "description": "The fitted shape sits neatly under a cropped cardigan.",
+    "price": 999,
+    "image": [
+      "/catalog/1349615001-0.webp",
+      "/catalog/1349615001-1.webp",
+      "/catalog/1349615001-3.webp"
+    ],
+    "bestseller": true
+  },
+  {
+    "_id": "as-1371070002",
+    "name": "Blue striped ruffle blouse",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "bestseller": false,
-    "composition": "Cotton 98%, Spandex 2%",
-    "measurements": "Sleeve: 63.8 cm (size S) · Back: 62 cm (size S)"
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/b3/ed/b3ed2813978ee3b1c49b63ab6335454b0740e372.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/fit-1310761008-0.webp",
-      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372.webp",
-      "/catalog/b3ed2813978ee3b1c49b63ab6335454b0740e372-view1.webp",
-      "/catalog/fit-1310761008-3.webp"
-    ],
-    "name": "Flared sweatpants",
+    "description": "A ruffled collar softens fine vertical stripes on the cotton blouse.",
+    "composition": "Cotton",
     "sizes": [
       "XS",
       "S",
@@ -682,10 +671,35 @@
       "L",
       "XL"
     ],
-    "_id": "as-b3ed2813978ee3b1c49b63ab6335454b0740e372",
-    "description": "A compact tee offsets the fuller leg of these black sweats.",
+    "price": 1499,
+    "image": [
+      "/catalog/1371070002-1.webp",
+      "/catalog/1371070002-0.webp",
+      "/catalog/1371070002-2.webp",
+      "/catalog/1371070002-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1374071001",
+    "name": "Black bootcut trousers",
     "category": "Women",
     "subCategory": "Trousers",
+    "description": "A slight kick at the ankle lets these tailored black trousers fall over a heel.",
+    "composition": "Woven suiting",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 1499,
+    "image": [
+      "/catalog/1374071001-3.webp",
+      "/catalog/1374071001-0.webp",
+      "/catalog/1374071001-2.webp"
+    ],
     "bestseller": false
   },
   {
@@ -713,133 +727,139 @@
     "composition": "Lining: Polyester 100%. Upper: Polyamide 50%, Polyester 40%, Polyurethane 10%. Sock: Polyester 100%. Sole: Thermoplastic rubber 100%"
   },
   {
-    "url": "https://image.hm.com/assets/hm/0b/b1/0bb1439220c0d7e995ce06de080847e1df52c1a5.jpg?imwidth=1536",
-    "price": 2499,
-    "image": [
-      "/catalog/0bb1439220c0d7e995ce06de080847e1df52c1a5.webp",
-      "/catalog/0bb1439220c0d7e995ce06de080847e1df52c1a5-view1.webp"
-    ],
-    "name": "Pink sweatshirt and jogger set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-0bb1439220c0d7e995ce06de080847e1df52c1a5",
-    "description": "Wear the coordinated pieces together or mix the joggers with a white tee.",
+    "_id": "as-1366941003",
+    "name": "Powder blue flower sweater",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/b7/ff/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1.webp",
-      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1-view1.webp",
-      "/catalog/b7ff066ce1d42a281ccad27bf02eacc9cccb00c1-view2.webp"
-    ],
-    "name": "Collared jersey dress",
+    "description": "Small embroidered flowers sit across the front of this light blue knit.",
+    "composition": "Cotton 100%",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-b7ff066ce1d42a281ccad27bf02eacc9cccb00c1",
-    "description": "The contrast collar frames the softly gathered skirt.",
+    "price": 2499,
+    "image": [
+      "/catalog/1366941003-0.webp",
+      "/catalog/1366941003-1.webp",
+      "/catalog/1366941003-2.webp",
+      "/catalog/1366941003-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1157735133",
+    "name": "Lemon print cotton dress",
     "category": "Kids",
     "subCategory": "Dresses",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/1b/ba/1bba9e38212cd0b84edfe775b97646d3ecd764ef.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/1bba9e38212cd0b84edfe775b97646d3ecd764ef.webp"
-    ],
-    "name": "Striped printed tee",
+    "description": "Little lemons brighten the skirt and shoulder ties of this yellow sundress.",
+    "composition": "Cotton",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-1bba9e38212cd0b84edfe775b97646d3ecd764ef",
-    "description": "A red stripe brings colour to a pair of blue jeans.",
+    "price": 1499,
+    "image": [
+      "/catalog/1157735133-0.webp",
+      "/catalog/1157735133-2.webp",
+      "/catalog/1157735133-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1323877017",
+    "name": "Red striped cotton tee",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/c8/20/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc.webp",
-      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view1.webp",
-      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view2.webp",
-      "/catalog/c8200aefcf36ac8579cb0d24bea66e726fc1a7fc-view3.webp"
-    ],
-    "name": "Blue barrel jeans",
+    "description": "Red stripes run across the short sleeves and body of this summer tee.",
+    "composition": "Cotton jersey",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-c8200aefcf36ac8579cb0d24bea66e726fc1a7fc",
-    "description": "The lighter wash works well with a navy sweatshirt.",
+    "price": 849,
+    "image": [
+      "/catalog/1323877017-0.webp",
+      "/catalog/1323877017-1.webp",
+      "/catalog/1323877017-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1165482027",
+    "name": "Light blue wide-leg jeans",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/ed/4e/ed4e7710b30805271e794c8a2ebd75048b5edf9a.jpg?imwidth=1536",
+    "description": "A roomy leg falls straight from the waistband to the tops of trainers.",
+    "composition": "Cotton 99%, Spandex 1%",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
     "price": 1499,
     "image": [
-      "/catalog/ed4e7710b30805271e794c8a2ebd75048b5edf9a.webp",
-      "/catalog/ed4e7710b30805271e794c8a2ebd75048b5edf9a-view1.webp"
+      "/catalog/1165482027-0.webp",
+      "/catalog/1165482027-2.webp",
+      "/catalog/1165482027-3.webp"
     ],
-    "name": "Red printed shorts set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-ed4e7710b30805271e794c8a2ebd75048b5edf9a",
-    "description": "Wear the matching print together or swap in a plain tee.",
+    "bestseller": false
+  },
+  {
+    "_id": "as-1315690001",
+    "name": "Sand drawstring shorts",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/76/39/7639c67a11e2c23996eef3cca4c743d170834dd9.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/7639c67a11e2c23996eef3cca4c743d170834dd9.webp"
-    ],
-    "name": "Baseball jacket",
+    "description": "Light linen-blend shorts with a drawstring waist for an adjustable fit.",
+    "composition": "Linen blend",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-7639c67a11e2c23996eef3cca4c743d170834dd9",
-    "description": "A red baseball shape works over a simple white tee.",
-    "category": "Kids",
-    "subCategory": "Jackets",
+    "price": 1499,
+    "image": [
+      "/catalog/1315690001-0.webp",
+      "/catalog/1315690001-1.webp",
+      "/catalog/1315690001-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/5e4a/7abb/1f6b45f88090/cfa74da33a74/07969625686-p/07969625686-p.jpg?ts=1797264983718&w=484",
-    "price": 2950,
-    "image": [
-      "/catalog/07969625686-p.webp"
+    "_id": "as-1361387001",
+    "name": "Navy hooded puffer",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "Wide quilted channels and a padded hood wrap around the neck.",
+    "composition": "Quilted shell with synthetic padding",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
     ],
-    "name": "Burgundy draped midi",
+    "price": 1999,
+    "image": [
+      "/catalog/1361387001-0.webp",
+      "/catalog/1361387001-2.webp",
+      "/catalog/1361387001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1363263003",
+    "name": "Red belted cotton shirt dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "Tie the matching belt over the red button front for a more defined waist.",
+    "composition": "Cotton",
     "sizes": [
       "XS",
       "S",
@@ -847,10 +867,12 @@
       "L",
       "XL"
     ],
-    "_id": "as-07969625686-p",
-    "description": "Soft folds draw the burgundy fabric across the waist.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2950,
+    "image": [
+      "/catalog/1363263003-0.webp",
+      "/catalog/1363263003-2.webp",
+      "/catalog/1363263003-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -979,23 +1001,26 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 1999,
-    "name": "Black ribbed crewneck sweater",
+    "_id": "as-1363800002",
+    "name": "Dark brown cashmere-blend sweater",
+    "category": "Men",
+    "subCategory": "Sweaters",
+    "description": "A dark chocolate knit with a relaxed shoulder and ribbed edging at the neck.",
+    "composition": "Cashmere blend",
     "sizes": [
-      "XS",
       "S",
       "M",
       "L",
       "XL",
       "XXL"
     ],
+    "price": 1999,
     "image": [
-      "/catalog/1_0418b4bb-0010-484f-87a5-0fae89630089.webp"
+      "/catalog/1363800002-1.webp",
+      "/catalog/1363800002-0.webp",
+      "/catalog/1363800002-2.webp",
+      "/catalog/1363800002-3.webp"
     ],
-    "_id": "as-1_0418b4bb-0010-484f-87a5-0fae89630089",
-    "description": "Deep black ribs run from shoulder to hem. Wear it over a white tee with straight jeans.",
-    "category": "Men",
-    "subCategory": "Sweaters",
     "bestseller": false
   },
   {
@@ -1117,28 +1142,28 @@
     "composition": "Stainless Steel"
   },
   {
-    "price": 2299,
-    "name": "Regular Fit Stretch Plus Size Trousers - Grey",
-    "sizes": [
-      "40",
-      "42",
-      "44",
-      "46"
-    ],
-    "source": "https://www.snitch.co.in/products/dark-grey-textured-trousers-4btr0003-04",
-    "image": [
-      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9.webp",
-      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view1.webp",
-      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view2.webp",
-      "/catalog/1_6293458d-d77e-4a81-82aa-b0d64e0a07d9-view3.webp"
-    ],
-    "_id": "as-1_6293458d-d77e-4a81-82aa-b0d64e0a07d9",
-    "description": "Contrast this grey regular cut with a black polo.",
+    "_id": "as-1315984011",
+    "name": "Sand linen-blend trousers",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "65% Polyester, 33% Viscose, 2% Elastane",
-    "care": "Machine wash according to the care label."
+    "description": "A clean front and straight leg let the light linen blend drape from the waist.",
+    "composition": "Cotton 53%, Linen 47%",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "price": 2299,
+    "image": [
+      "/catalog/1315984011-0.webp",
+      "/catalog/1315984011-1.webp",
+      "/catalog/1315984011-2.webp",
+      "/catalog/1315984011-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/30/29/3029e161b08e2d8b8fb54fe24ffef486a04968c4.jpg?imwidth=1536",
@@ -1165,12 +1190,12 @@
     "composition": "Polyester 52%, Acrylic 40%, Wool 5%, Spandex 3%"
   },
   {
-    "url": "https://image.hm.com/assets/hm/73/f9/73f9b930538949c295e4cc2137faf30c271a3dd1.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/73f9b930538949c295e4cc2137faf30c271a3dd1.webp"
-    ],
-    "name": "Dark straight high jeans",
+    "_id": "as-1361815006",
+    "name": "Dark blue bootcut jeans",
+    "category": "Women",
+    "subCategory": "Jeans",
+    "description": "A close fit through the knee opens into a subtle bootcut hem.",
+    "composition": "Cotton denim",
     "sizes": [
       "26",
       "28",
@@ -1178,42 +1203,22 @@
       "32",
       "34"
     ],
-    "_id": "as-73f9b930538949c295e4cc2137faf30c271a3dd1",
-    "description": "Wear this dark straight cut with a soft grey wrap.",
-    "category": "Women",
-    "subCategory": "Jeans",
+    "price": 1499,
+    "image": [
+      "/catalog/1361815006-0.webp",
+      "/catalog/1361815006-1.webp",
+      "/catalog/1361815006-2.webp",
+      "/catalog/1361815006-3.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/74/46/74464eb1327468204df302fcd8d6bacb3ec8e37e.jpg?imwidth=1536",
-    "price": 999,
-    "image": [
-      "/catalog/74464eb1327468204df302fcd8d6bacb3ec8e37e.webp"
-    ],
-    "name": "Striped long-sleeve cotton top",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "_id": "as-74464eb1327468204df302fcd8d6bacb3ec8e37e",
-    "description": "Match the fine horizontal stripes with solid indigo denim.",
+    "_id": "as-1345596002",
+    "name": "Pink striped long-sleeve top",
     "category": "Women",
     "subCategory": "Tops",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/ad/2d/ad2dcce66bf7206a0cfae0cda1763aec02898356.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356.webp",
-      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view1.webp",
-      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view2.webp",
-      "/catalog/ad2dcce66bf7206a0cfae0cda1763aec02898356-view3.webp"
-    ],
-    "name": "Lyocell-blend scarf blouse",
+    "description": "Wide pink stripes meet a soft crew neckline and relaxed sleeves.",
+    "composition": "Cotton 100%",
     "sizes": [
       "XS",
       "S",
@@ -1221,22 +1226,21 @@
       "L",
       "XL"
     ],
-    "_id": "as-ad2dcce66bf7206a0cfae0cda1763aec02898356",
-    "description": "Leave the scarf collar loose against dark denim.",
-    "category": "Women",
-    "subCategory": "Shirts & Blouses",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/5d/b6/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.jpg?imwidth=1536",
     "price": 999,
     "image": [
-      "/catalog/fit-1199249084-1.webp",
-      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe.webp",
-      "/catalog/5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe-view1.webp",
-      "/catalog/fit-1199249084-5.webp"
+      "/catalog/1345596002-1.webp",
+      "/catalog/1345596002-2.webp",
+      "/catalog/1345596002-3.webp"
     ],
-    "name": "Black wide joggers",
+    "bestseller": false
+  },
+  {
+    "_id": "as-1335795001",
+    "name": "Black embroidered linen blouse",
+    "category": "Women",
+    "subCategory": "Shirts & Blouses",
+    "description": "Subtle tonal embroidery sits against the open texture of a linen blend.",
+    "composition": "Rayon 65%, Linen 35%",
     "sizes": [
       "XS",
       "S",
@@ -1244,13 +1248,36 @@
       "L",
       "XL"
     ],
-    "_id": "as-5db60c3aa10eff0bbc0cd7ffe0028c82e7a6dbfe",
-    "description": "Keep the wide line going with a long open overshirt.",
+    "price": 1999,
+    "image": [
+      "/catalog/1335795001-0.webp",
+      "/catalog/1335795001-1.webp",
+      "/catalog/1335795001-2.webp",
+      "/catalog/1335795001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1299682026",
+    "name": "Navy foldover trousers",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "Cotton 62%, Polyester 38%",
-    "measurements": "Inner leg: 76.5 cm (size M)"
+    "description": "A wide fold at the waist adds structure above a straight navy leg.",
+    "composition": "Cotton 90%, Spandex 10%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 999,
+    "image": [
+      "/catalog/1299682026-0.webp",
+      "/catalog/1299682026-1.webp",
+      "/catalog/1299682026-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/ab/0e/ab0e2258dab7def8570b304b516e98d09188f604.jpg?imwidth=1536",
@@ -1275,64 +1302,67 @@
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/30/56/30564f0be53371725fd7da4c9a23ba6344404a73.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/30564f0be53371725fd7da4c9a23ba6344404a73.webp",
-      "/catalog/30564f0be53371725fd7da4c9a23ba6344404a73-view1.webp"
-    ],
-    "name": "Sweatshirt and leggings set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-30564f0be53371725fd7da4c9a23ba6344404a73",
-    "description": "The printed top and contrasting leggings make a ready-to-wear pair.",
+    "_id": "as-1361840001",
+    "name": "Navy jacquard sweater",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/2e/97/2e9761aa13d108344e4373a9e9d6a41f36b1aebb.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/2e9761aa13d108344e4373a9e9d6a41f36b1aebb.webp"
-    ],
-    "name": "Embroidered piqué dress",
+    "description": "A red patterned band crosses the chest and sleeves of this navy knit.",
+    "composition": "Jacquard knit",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-2e9761aa13d108344e4373a9e9d6a41f36b1aebb",
-    "description": "Pair the embroidered piqué with white socks and canvas shoes.",
+    "price": 1499,
+    "image": [
+      "/catalog/1361840001-0.webp",
+      "/catalog/1361840001-1.webp",
+      "/catalog/1361840001-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1345857001",
+    "name": "Embroidered pink cotton dress",
     "category": "Kids",
     "subCategory": "Dresses",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/91/90/9190e14f48d161bdbf33bd7ee04ea3f094eb2767.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767.webp",
-      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view1.webp",
-      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view2.webp",
-      "/catalog/9190e14f48d161bdbf33bd7ee04ea3f094eb2767-view3.webp"
-    ],
-    "name": "Tuxedo shirt and bow tie",
+    "description": "A broad white embroidered collar sits over soft pink stripes.",
+    "composition": "Cotton",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-9190e14f48d161bdbf33bd7ee04ea3f094eb2767",
-    "description": "The bow tie finishes the shirt for special occasions.",
+    "price": 1499,
+    "image": [
+      "/catalog/1345857001-0.webp",
+      "/catalog/1345857001-2.webp",
+      "/catalog/1345857001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1366526001",
+    "name": "White shirt and black bow tie",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
+    "description": "The contrasting bow tie sits neatly under the collar of this white dress shirt.",
+    "composition": "Woven shirting",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "price": 1499,
+    "image": [
+      "/catalog/1366526001-2.webp",
+      "/catalog/1366526001-0.webp",
+      "/catalog/1366526001-1.webp",
+      "/catalog/1366526001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -1341,8 +1371,7 @@
     "image": [
       "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d.webp",
       "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view1.webp",
-      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view2.webp",
-      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view3.webp"
+      "/catalog/e9b2496c5dec3d6a48a11a4cf53d00cc2f21c11d-view2.webp"
     ],
     "name": "Relaxed mid-blue jeans",
     "sizes": [
@@ -1355,54 +1384,58 @@
     "description": "Wear the relaxed cut under an open checked shirt.",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Cotton denim"
   },
   {
-    "url": "https://image.hm.com/assets/hm/af/c7/afc70a28168250b8a6b96b0882423a3a5bd1aee2.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/afc70a28168250b8a6b96b0882423a3a5bd1aee2.webp"
-    ],
-    "name": "Argentina football set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-afc70a28168250b8a6b96b0882423a3a5bd1aee2",
-    "description": "The pale stripes pair easily with white football socks.",
+    "_id": "as-1331467002",
+    "name": "Cream striped jersey shorts",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/fd/fc/fdfc60fed11c35a84db615bac753a2b6a87b5245.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/fdfc60fed11c35a84db615bac753a2b6a87b5245.webp",
-      "/catalog/fdfc60fed11c35a84db615bac753a2b6a87b5245-view1.webp"
-    ],
-    "name": "Navy puffer",
+    "description": "Narrow vertical stripes and a loose knee-length leg pair easily with a navy tee.",
+    "composition": "Jersey knit",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-fdfc60fed11c35a84db615bac753a2b6a87b5245",
-    "description": "Quilted navy layers easily with dark school trousers.",
-    "category": "Kids",
-    "subCategory": "Jackets",
+    "price": 1499,
+    "image": [
+      "/catalog/1331467002-0.webp",
+      "/catalog/1331467002-1.webp",
+      "/catalog/1331467002-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/6d9b/2e5c/73bb4789a02b/df4abca8cb46/09080683505-p/09080683505-p.jpg?ts=1797264980103&w=484",
-    "price": 2799,
-    "image": [
-      "/catalog/09080683505-p.webp"
+    "_id": "as-1356737001",
+    "name": "Cream star fleece jacket",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "Small stars and a stand collar give this plush fleece a playful finish.",
+    "composition": "Teddy fleece",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
     ],
-    "name": "Khaki leather-effect midi",
+    "price": 1999,
+    "image": [
+      "/catalog/1356737001-0.webp",
+      "/catalog/1356737001-2.webp",
+      "/catalog/1356737001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1350459002",
+    "name": "Olive satin bandeau dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "A straight neckline balances the shimmering olive skirt and its loose folds.",
+    "composition": "Polyester 100%",
     "sizes": [
       "XS",
       "S",
@@ -1410,10 +1443,13 @@
       "L",
       "XL"
     ],
-    "_id": "as-09080683505-p",
-    "description": "The khaki finish lends structure to a clean midi line.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2799,
+    "image": [
+      "/catalog/1350459002-0.webp",
+      "/catalog/1350459002-1.webp",
+      "/catalog/1350459002-2.webp",
+      "/catalog/1350459002-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -1517,27 +1553,27 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 2399,
-    "name": "Regular Fit Plus Size Essential Hoodie - Black",
-    "sizes": [
-      "3XL",
-      "4XL",
-      "5XL",
-      "6XL"
-    ],
-    "image": [
-      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view1.webp",
-      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view3.webp",
-      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view4.webp",
-      "/catalog/1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69-view6.webp"
-    ],
-    "_id": "as-1_c308440c-3dd8-46ec-ab0a-b8e957d8ce69",
-    "description": "A generous black hoodie pairs with a washed denim jacket.",
+    "_id": "as-1376753001",
+    "name": "Chocolate oversized cotton hoodie",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false,
-    "composition": "60% Cotton, 40% Polyester",
-    "care": "Machine wash according to the care label."
+    "description": "Dropped shoulders and a deep hood give this brown pullover room for layering.",
+    "composition": "Cotton sweatshirt fabric",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 2399,
+    "image": [
+      "/catalog/1376753001-0.webp",
+      "/catalog/1376753001-1.webp",
+      "/catalog/1376753001-2.webp",
+      "/catalog/1376753001-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "price": 2199,
@@ -1687,37 +1723,36 @@
     "composition": "Stainless steel"
   },
   {
-    "price": 2299,
-    "name": "Regular Fit Stretch Plus Size Trousers - Black",
-    "sizes": [
-      "40",
-      "42",
-      "44",
-      "46"
-    ],
-    "source": "https://www.snitch.co.in/products/black-textured-trousers-4btr0003-03",
-    "image": [
-      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435.webp",
-      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view1.webp",
-      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view2.webp",
-      "/catalog/1_547b509a-9682-4667-9cb9-1b108d132435-view3.webp"
-    ],
-    "_id": "as-1_547b509a-9682-4667-9cb9-1b108d132435",
-    "description": "Choose a narrow belt to finish the black stretch waistband.",
+    "_id": "as-1341415001",
+    "name": "Black slim cotton chinos",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "65% Polyester, 33% Viscose, 2% Elastane",
-    "care": "Machine wash according to the care label."
+    "description": "A tapered leg and slanted side pockets keep the black trousers close and clean.",
+    "composition": "Cotton 98%, Spandex 2%",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "price": 2299,
+    "image": [
+      "/catalog/1341415001-0.webp",
+      "/catalog/1341415001-1.webp",
+      "/catalog/1341415001-2.webp",
+      "/catalog/1341415001-3.webp"
+    ],
+    "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/9d/28/9d28e308d080465ef8f678bd447a96bdbec4ec9a.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/9d28e308d080465ef8f678bd447a96bdbec4ec9a.webp",
-      "/catalog/9d28e308d080465ef8f678bd447a96bdbec4ec9a-view1.webp"
-    ],
-    "name": "Striped knit polo",
+    "_id": "as-1340618005",
+    "name": "Wine cable-knit jumper",
+    "category": "Women",
+    "subCategory": "Cardigans & Sweaters",
+    "description": "Raised cables run down the front of this rich wine knit.",
+    "composition": "Viscose blend",
     "sizes": [
       "XS",
       "S",
@@ -1725,19 +1760,22 @@
       "L",
       "XL"
     ],
-    "_id": "as-9d28e308d080465ef8f678bd447a96bdbec4ec9a",
-    "description": "Let the contrast collar sit outside a navy jacket.",
-    "category": "Women",
-    "subCategory": "Cardigans & Sweaters",
+    "price": 1999,
+    "image": [
+      "/catalog/1340618005-2.webp",
+      "/catalog/1340618005-0.webp",
+      "/catalog/1340618005-1.webp",
+      "/catalog/1340618005-3.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/56/7e/567eaa4c283953d037b40b1289b331d0599283d6.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/567eaa4c283953d037b40b1289b331d0599283d6.webp"
-    ],
-    "name": "Mid-blue straight jeans",
+    "_id": "as-1326630005",
+    "name": "Straight ankle jeans",
+    "category": "Women",
+    "subCategory": "Jeans",
+    "description": "A high waist and a cropped straight leg leave room to show a favourite shoe.",
+    "composition": "Cotton 100%",
     "sizes": [
       "26",
       "28",
@@ -1745,62 +1783,22 @@
       "32",
       "34"
     ],
-    "_id": "as-567eaa4c283953d037b40b1289b331d0599283d6",
-    "description": "Roll the hems once to show off a low trainer.",
-    "category": "Women",
-    "subCategory": "Jeans",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/27/3c/273cf9a08ef4dc38b53afed6d0be68c400530873.jpg?imwidth=1536",
-    "price": 999,
-    "image": [
-      "/catalog/273cf9a08ef4dc38b53afed6d0be68c400530873.webp"
-    ],
-    "name": "Long-sleeve lace top",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "_id": "as-273cf9a08ef4dc38b53afed6d0be68c400530873",
-    "description": "Wear the lace detail with a simple chain and straight trousers.",
-    "category": "Women",
-    "subCategory": "Tops",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/a9/c3/a9c34e0c23a84294c5546b75a9b4bdc030347cae.jpg?imwidth=1536",
     "price": 1499,
     "image": [
-      "/catalog/a9c34e0c23a84294c5546b75a9b4bdc030347cae.webp"
+      "/catalog/1326630005-0.webp",
+      "/catalog/1326630005-1.webp",
+      "/catalog/1326630005-2.webp",
+      "/catalog/1326630005-3.webp"
     ],
-    "name": "Pale Oxford shirt",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "_id": "as-a9c34e0c23a84294c5546b75a9b4bdc030347cae",
-    "description": "A pale Oxford works open over a ribbed vest.",
-    "category": "Women",
-    "subCategory": "Shirts & Blouses",
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/a3/83/a383454282a6c4a5103777625edbe150cd8c545c.jpg?imwidth=1536",
-    "price": 999,
-    "image": [
-      "/catalog/fit-1199249015-0.webp",
-      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c.webp",
-      "/catalog/a383454282a6c4a5103777625edbe150cd8c545c-view1.webp",
-      "/catalog/fit-1199249015-1.webp"
-    ],
-    "name": "Grey wide joggers",
+    "_id": "as-1260555004",
+    "name": "Deep green ribbed cotton top",
+    "category": "Women",
+    "subCategory": "Tops",
+    "description": "Close ribs trace the shape of this long-sleeved dark green top.",
+    "composition": "Cotton 95%, Spandex 5%",
     "sizes": [
       "XS",
       "S",
@@ -1808,13 +1806,60 @@
       "L",
       "XL"
     ],
-    "_id": "as-a383454282a6c4a5103777625edbe150cd8c545c",
-    "description": "Try the grey joggers with a matching sweatshirt and white trainers.",
+    "price": 999,
+    "image": [
+      "/catalog/1260555004-0.webp",
+      "/catalog/1260555004-1.webp",
+      "/catalog/1260555004-2.webp",
+      "/catalog/1260555004-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1367663001",
+    "name": "Blue denim shirt",
+    "category": "Women",
+    "subCategory": "Shirts & Blouses",
+    "description": "Topstitching frames the collar and shoulders of this blue denim button-up.",
+    "composition": "Cotton denim",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 1499,
+    "image": [
+      "/catalog/1367663001-0.webp",
+      "/catalog/1367663001-1.webp",
+      "/catalog/1367663001-2.webp",
+      "/catalog/1367663001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-0932722131",
+    "name": "Grey marl sweatpants",
     "category": "Women",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "Cotton 72%, Polyester 19%, Rayon 9%",
-    "measurements": "Inner leg: 76.5 cm (size M)"
+    "description": "A soft marled finish and loose legs make these a comfortable layer after a workout.",
+    "composition": "Cotton 77%, Polyester 20%, Rayon 3%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 999,
+    "image": [
+      "/catalog/0932722131-1.webp",
+      "/catalog/0932722131-0.webp",
+      "/catalog/0932722131-2.webp",
+      "/catalog/0932722131-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/67/f6/67f65451c29d4395efb35e57eafa0bb41cbdd5f5.jpg?imwidth=1536",
@@ -1840,65 +1885,66 @@
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/da/45/da453b317471747d2c2bbd982e7dc25028fc78bd.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view1.webp",
-      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd.webp",
-      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view2.webp",
-      "/catalog/da453b317471747d2c2bbd982e7dc25028fc78bd-view3.webp"
-    ],
-    "name": "Rainbow stripe jumper",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-da453b317471747d2c2bbd982e7dc25028fc78bd",
-    "description": "Pick a colour from the stripes for a matching beanie.",
+    "_id": "as-1234613002",
+    "name": "Sand cashmere cardigan",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/f8/51/f851fddbe0062440f06fe5cd88e75c4decc665c2.jpg?imwidth=1536",
+    "description": "A light beige knit with small buttons makes a soft layer over a collared shirt.",
+    "composition": "Cashmere 100%",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
     "price": 1499,
     "image": [
-      "/catalog/f851fddbe0062440f06fe5cd88e75c4decc665c2.webp"
+      "/catalog/1234613002-0.webp",
+      "/catalog/1234613002-1.webp",
+      "/catalog/1234613002-2.webp"
     ],
-    "name": "Crochet-look dress",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-f851fddbe0062440f06fe5cd88e75c4decc665c2",
-    "description": "The crochet look adds texture to the bright yellow silhouette.",
-    "category": "Kids",
-    "subCategory": "Dresses",
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/0c/2d/0c2d05cd11475d4aa1e9816a24b44c8b319e3563.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563.webp",
-      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563-view1.webp",
-      "/catalog/0c2d05cd11475d4aa1e9816a24b44c8b319e3563-view2.webp"
-    ],
-    "name": "Five cotton tees",
+    "_id": "as-1373404001",
+    "name": "Black puff-sleeve dress",
+    "category": "Kids",
+    "subCategory": "Dresses",
+    "description": "Short gathered sleeves frame the soft black velour skirt.",
+    "composition": "Velour",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-0c2d05cd11475d4aa1e9816a24b44c8b319e3563",
-    "description": "Rotate the five cotton tees under a favourite overshirt.",
+    "price": 1499,
+    "image": [
+      "/catalog/1373404001-0.webp",
+      "/catalog/1373404001-1.webp",
+      "/catalog/1373404001-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1275884001",
+    "name": "Sand linen-blend shirt",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
+    "description": "Soft, natural texture gives this long-sleeve button-up a relaxed finish.",
+    "composition": "Linen 55%, Cotton 45%",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "price": 1999,
+    "image": [
+      "/catalog/1275884001-0.webp",
+      "/catalog/1275884001-1.webp",
+      "/catalog/1275884001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -1907,8 +1953,7 @@
     "image": [
       "/catalog/1472c36cc46df371d2fb295276971f64838c8831.webp",
       "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view1.webp",
-      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view2.webp",
-      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view3.webp"
+      "/catalog/1472c36cc46df371d2fb295276971f64838c8831-view2.webp"
     ],
     "name": "Loose fit jeans",
     "sizes": [
@@ -1926,52 +1971,55 @@
     "care": "Machine wash cool."
   },
   {
-    "url": "https://image.hm.com/assets/hm/b1/95/b195bf57dd75350d30a9bb42ecfd4d3fc2d7cd36.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/b195bf57dd75350d30a9bb42ecfd4d3fc2d7cd36.webp"
-    ],
-    "name": "Printed denim set",
+    "_id": "as-1314016002",
+    "name": "Blue denim shorts",
+    "category": "Kids",
+    "subCategory": "Shorts & Sets",
+    "description": "A straight blue denim leg ends just above the knee.",
+    "composition": "Cotton 99%, Spandex 1%",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-b195bf57dd75350d30a9bb42ecfd4d3fc2d7cd36",
-    "description": "A matching denim shirt and shorts make a coordinated summer outfit.",
-    "category": "Kids",
-    "subCategory": "Shorts & Sets",
+    "price": 1499,
+    "image": [
+      "/catalog/1314016002-0.webp",
+      "/catalog/1314016002-1.webp",
+      "/catalog/1314016002-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/50/3b/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675.webp",
-      "/catalog/503b5772f9ff00c1d5a28c226f1e21eb9ab4d675-view1.webp"
-    ],
-    "name": "Green puffer",
+    "_id": "as-1329656002",
+    "name": "Heart-pocket twill jacket",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "Heart-shaped pockets sit low on the front of this light twill layer.",
+    "composition": "Cotton 100%",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-503b5772f9ff00c1d5a28c226f1e21eb9ab4d675",
-    "description": "Pair this green quilted jacket with light wash jeans.",
-    "category": "Kids",
-    "subCategory": "Jackets",
-    "bestseller": false,
-    "composition": "Shell: Polyamide 100%. Padding: Polyester 100%. Lining: Polyester 100%"
+    "price": 1999,
+    "image": [
+      "/catalog/1329656002-0.webp",
+      "/catalog/1329656002-1.webp",
+      "/catalog/1329656002-2.webp",
+      "/catalog/1329656002-3.webp"
+    ],
+    "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/51af/4de8/99ae427884ef/bf5ffc31d601/03067306251-p/03067306251-p.jpg?ts=1797259838086&w=484",
-    "price": 2799,
-    "image": [
-      "/catalog/03067306251-p.webp"
-    ],
-    "name": "Oyster pleated sleeve mini",
+    "_id": "as-1370150001",
+    "name": "Checked bouclé mini dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "Tiny checks pick out the texture of a cropped evening silhouette with a button front.",
+    "composition": "Bouclé weave",
     "sizes": [
       "XS",
       "S",
@@ -1979,10 +2027,12 @@
       "L",
       "XL"
     ],
-    "_id": "as-03067306251-p",
-    "description": "Pleated sleeves frame this short oyster-white dress.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2799,
+    "image": [
+      "/catalog/1370150001-0.webp",
+      "/catalog/1370150001-2.webp",
+      "/catalog/1370150001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -2086,27 +2136,27 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 2399,
-    "name": "Regular Fit Plus Size Essential Hoodie - Off White",
-    "sizes": [
-      "3XL",
-      "4XL",
-      "5XL",
-      "6XL"
-    ],
-    "image": [
-      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view1.webp",
-      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view3.webp",
-      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view4.webp",
-      "/catalog/1_6b9c4c98-29ed-4424-9694-4dcd90d330a5-view6.webp"
-    ],
-    "_id": "as-1_6b9c4c98-29ed-4424-9694-4dcd90d330a5",
-    "description": "Off-white brightens the neckline under a dark coat.",
+    "_id": "as-1376753004",
+    "name": "Lemon oversized cotton hoodie",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false,
-    "composition": "60% Cotton, 40% Polyester",
-    "care": "Machine wash according to the care label."
+    "description": "Pale yellow brings warmth to a roomy sweatshirt with a kangaroo pocket.",
+    "composition": "Cotton sweatshirt fabric",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 2399,
+    "image": [
+      "/catalog/1376753004-2.webp",
+      "/catalog/1376753004-0.webp",
+      "/catalog/1376753004-1.webp",
+      "/catalog/1376753004-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "price": 2199,
@@ -2250,35 +2300,35 @@
     "composition": "Stainless Steel"
   },
   {
-    "price": 2099,
-    "name": "Regular Fit Stretch Plus Size Trousers - Khaki",
-    "sizes": [
-      "40",
-      "42",
-      "44",
-      "46"
-    ],
-    "source": "https://www.snitch.co.in/products/textured-khaki-trousers-4btr0006-04",
-    "image": [
-      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99.webp",
-      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view1.webp",
-      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view2.webp",
-      "/catalog/1_ae0cfe4e-309e-455a-981a-fff0289f8e99-view3.webp"
-    ],
-    "_id": "as-1_ae0cfe4e-309e-455a-981a-fff0289f8e99",
-    "description": "The warm khaki shade works with a dark green knit.",
+    "_id": "as-1341415004",
+    "name": "Dark beige cotton chinos",
     "category": "Men",
     "subCategory": "Trousers",
-    "bestseller": false,
-    "composition": "72% Polyester, 27% Viscose, 1% Elastane",
-    "care": "Machine wash according to the care label."
+    "description": "The slim cut leaves a neat break just above the shoe.",
+    "composition": "Cotton twill",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "price": 2099,
+    "image": [
+      "/catalog/1341415004-0.webp",
+      "/catalog/1341415004-1.webp",
+      "/catalog/1341415004-2.webp",
+      "/catalog/1341415004-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "url": "https://image.hm.com/assets/hm/cf/1f/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.jpg?imwidth=1536",
     "price": 1999,
     "image": [
-      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.webp",
       "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view1.webp",
+      "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a.webp",
       "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view2.webp",
       "/catalog/cf1f54e76549544b31d60ba13d0ef3fb3f45324a-view3.webp"
     ],
@@ -2298,12 +2348,12 @@
     "composition": "Polyester 52%, Acrylic 40%, Wool 5%, Spandex 3%"
   },
   {
-    "url": "https://image.hm.com/assets/hm/38/64/38640091f99fc8eb4693a3fec16549cc183a4074.jpg?imwidth=1536",
-    "price": 1999,
-    "image": [
-      "/catalog/38640091f99fc8eb4693a3fec16549cc183a4074.webp"
-    ],
-    "name": "Flared high-waist jeans",
+    "_id": "as-1316497001",
+    "name": "Dark indigo flared jeans",
+    "category": "Women",
+    "subCategory": "Jeans",
+    "description": "A full flare and high waistband give this deep indigo denim a long line.",
+    "composition": "Shell: Cotton 99%, Spandex 1%",
     "sizes": [
       "26",
       "28",
@@ -2311,10 +2361,13 @@
       "32",
       "34"
     ],
-    "_id": "as-38640091f99fc8eb4693a3fec16549cc183a4074",
-    "description": "A fitted tee balances the sweep of the flared hem.",
-    "category": "Women",
-    "subCategory": "Jeans",
+    "price": 1999,
+    "image": [
+      "/catalog/1316497001-0.webp",
+      "/catalog/1316497001-1.webp",
+      "/catalog/1316497001-2.webp",
+      "/catalog/1316497001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -2338,7 +2391,8 @@
     "description": "A cut-out breaks up the clean line of this structured top.",
     "category": "Women",
     "subCategory": "Tops",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Ponte knit"
   },
   {
     "url": "https://image.hm.com/assets/hm/d5/cd/d5cd65e7a2f2864e686f28372777078668f935f1.jpg?imwidth=1536",
@@ -2414,135 +2468,141 @@
     "bestseller": false
   },
   {
-    "url": "https://image.hm.com/assets/hm/99/c7/99c7beaa0841beb20ae2f97efe90d81828fbfebc.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/99c7beaa0841beb20ae2f97efe90d81828fbfebc.webp",
-      "/catalog/99c7beaa0841beb20ae2f97efe90d81828fbfebc-view1.webp"
-    ],
-    "name": "Striped textured cotton jumper",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-99c7beaa0841beb20ae2f97efe90d81828fbfebc",
-    "description": "A small chest motif breaks up the bold navy stripes.",
+    "_id": "as-1357022001",
+    "name": "Chocolate argyle cardigan",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/bb/14/bb14b910dec6484ea49a2e47f6da1d5336d9db00.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/bb14b910dec6484ea49a2e47f6da1d5336d9db00.webp",
-      "/catalog/bb14b910dec6484ea49a2e47f6da1d5336d9db00-view1.webp"
-    ],
-    "name": "Printed sweatshirt dress",
+    "description": "Large diamonds in contrasting tones frame the button front.",
+    "composition": "Jacquard knit",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-bb14b910dec6484ea49a2e47f6da1d5336d9db00",
-    "description": "Slip leggings underneath the long printed sweatshirt shape.",
+    "price": 1499,
+    "image": [
+      "/catalog/1357022001-0.webp",
+      "/catalog/1357022001-1.webp",
+      "/catalog/1357022001-2.webp",
+      "/catalog/1357022001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1370312001",
+    "name": "Blue denim shirt dress",
     "category": "Kids",
     "subCategory": "Dresses",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/c9/9c/c99cdec89ed5d26ac87046677ad5c182b35e1aa1.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/c99cdec89ed5d26ac87046677ad5c182b35e1aa1.webp"
-    ],
-    "name": "Red all-over print tee",
+    "description": "A button front and a pointed collar give this denim dress a neat finish.",
+    "composition": "Cotton denim",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-c99cdec89ed5d26ac87046677ad5c182b35e1aa1",
-    "description": "Match the all-over red print with plain navy joggers.",
+    "price": 1499,
+    "image": [
+      "/catalog/1370312001-0.webp",
+      "/catalog/1370312001-1.webp",
+      "/catalog/1370312001-2.webp",
+      "/catalog/1370312001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1331350001",
+    "name": "Raspberry appliqué tee",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/6c/c9/6cc990038aa42cb24a45f03dde598d8338ef021b.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/fit-1268470002-0.webp",
-      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b.webp",
-      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view1.webp",
-      "/catalog/6cc990038aa42cb24a45f03dde598d8338ef021b-view2.webp"
-    ],
-    "name": "Relaxed black jeans",
+    "description": "A front appliqué sets off the vivid pink of this striped tee.",
+    "composition": "Cotton 100%",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-6cc990038aa42cb24a45f03dde598d8338ef021b",
-    "description": "Contrast the black wash with a bright hoodie.",
+    "price": 849,
+    "image": [
+      "/catalog/1331350001-0.webp",
+      "/catalog/1331350001-1.webp",
+      "/catalog/1331350001-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1370726001",
+    "name": "Denim cargo joggers",
     "category": "Kids",
     "subCategory": "Jeans",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/0a/7c/0a7c015bc545e506c023b8875ac15897d18544e6.jpg?imwidth=1536",
+    "description": "Large side pockets and elastic cuffs give these blue joggers their utility shape.",
+    "composition": "Cotton denim",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
     "price": 1499,
     "image": [
-      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6.webp",
-      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6-view1.webp",
-      "/catalog/0a7c015bc545e506c023b8875ac15897d18544e6-view2.webp"
+      "/catalog/1370726001-0.webp",
+      "/catalog/1370726001-1.webp",
+      "/catalog/1370726001-2.webp",
+      "/catalog/1370726001-3.webp"
     ],
-    "name": "Vest and shorts set",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-0a7c015bc545e506c023b8875ac15897d18544e6",
-    "description": "The sleeveless top leaves arms free for warm afternoons.",
+    "bestseller": false
+  },
+  {
+    "_id": "as-1313755001",
+    "name": "Light wash loose denim shorts",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/53/40/5340229f62ebef007c754baec499deb5707fdb95.jpg?imwidth=1536",
-    "price": 2299,
-    "image": [
-      "/catalog/5340229f62ebef007c754baec499deb5707fdb95.webp",
-      "/catalog/5340229f62ebef007c754baec499deb5707fdb95-view3.webp",
-      "/catalog/5340229f62ebef007c754baec499deb5707fdb95-view4.webp"
-    ],
-    "name": "Printed softshell jacket",
+    "description": "A relaxed shape and pale wash leave plenty of room for movement.",
+    "composition": "Cotton denim",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-5340229f62ebef007c754baec499deb5707fdb95",
-    "description": "A playful print covers the water-resistant shell.",
-    "category": "Kids",
-    "subCategory": "Jackets",
+    "price": 1499,
+    "image": [
+      "/catalog/1313755001-0.webp",
+      "/catalog/1313755001-1.webp",
+      "/catalog/1313755001-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/2821/2fcb/1d8543f89a64/d3c8f1f4b91e/07827777700-p/07827777700-p.jpg?ts=1797259838313&w=484",
-    "price": 2799,
-    "image": [
-      "/catalog/07827777700-p.webp"
+    "_id": "as-1330943002",
+    "name": "Charcoal quilted cotton jacket",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "A small all-over motif follows the quilted panels on this cotton jacket.",
+    "composition": "Cotton shell",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
     ],
-    "name": "Brown pleated sleeve mini",
+    "price": 2299,
+    "image": [
+      "/catalog/1330943002-0.webp",
+      "/catalog/1330943002-1.webp",
+      "/catalog/1330943002-2.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1355155001",
+    "name": "Espresso funnel-neck dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "A tall folded collar and self belt shape the dark brown shirt dress.",
+    "composition": "Lyocell 100%",
     "sizes": [
       "XS",
       "S",
@@ -2550,34 +2610,37 @@
       "L",
       "XL"
     ],
-    "_id": "as-07827777700-p",
-    "description": "Pair the deep brown mini with a flat knee-high boot.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2799,
+    "image": [
+      "/catalog/1355155001-0.webp",
+      "/catalog/1355155001-1.webp",
+      "/catalog/1355155001-2.webp",
+      "/catalog/1355155001-3.webp"
+    ],
     "bestseller": false
   },
   {
-    "price": 1129,
-    "name": "Black Regular Fit Plus Size Shirt",
-    "sizes": [
-      "6XL",
-      "4XL",
-      "3XL",
-      "5XL"
-    ],
-    "image": [
-      "/catalog/4MBGSS1016-01-3XL44-view2.webp",
-      "/catalog/4MBGSS1016-01-3XL44-view3.webp",
-      "/catalog/4MBGSS1016-01-3XL44-view6.webp",
-      "/catalog/4MBGSS1016-01-3XL44-view1.webp"
-    ],
-    "_id": "as-4MBGSS1016-01-3XL44",
-    "description": "Wear the roomier black cut open over a white vest.",
+    "_id": "as-1257417004",
+    "name": "Black Oxford shirt",
     "category": "Men",
     "subCategory": "Shirts",
-    "bestseller": false,
-    "composition": "64.3% cotton, 32.4% polyester, 3.3% elastane",
-    "care": "Machine wash according to the care label."
+    "description": "A neat button-down collar and textured black weave work tucked in or worn loose.",
+    "composition": "Cotton 100%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 1129,
+    "image": [
+      "/catalog/1257417004-1.webp",
+      "/catalog/1257417004-0.webp",
+      "/catalog/1257417004-2.webp",
+      "/catalog/1257417004-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "price": 1129,
@@ -2592,7 +2655,6 @@
     "source": "https://www.snitch.co.in/products/nadia-mustard-polo-t-shirt",
     "image": [
       "/catalog/af46e7db373878ad44bbdfe197b17a6b.webp",
-      "/catalog/af46e7db373878ad44bbdfe197b17a6b-view1.webp",
       "/catalog/af46e7db373878ad44bbdfe197b17a6b-view2.webp",
       "/catalog/af46e7db373878ad44bbdfe197b17a6b-view3.webp"
     ],
@@ -2655,27 +2717,27 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 2399,
-    "name": "Regular Fit Plus Size Essential Hoodie - Red",
-    "sizes": [
-      "3XL",
-      "4XL",
-      "5XL",
-      "6XL"
-    ],
-    "image": [
-      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view1.webp",
-      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view3.webp",
-      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view4.webp",
-      "/catalog/1_93635679-028a-47ea-a40e-f2bede9a71bd-view6.webp"
-    ],
-    "_id": "as-1_93635679-028a-47ea-a40e-f2bede9a71bd",
-    "description": "Use this red layer as the colour in a grey outfit.",
+    "_id": "as-0970819138",
+    "name": "Burgundy relaxed hoodie",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false,
-    "composition": "60% Cotton, 40% Polyester",
-    "care": "Machine wash according to the care label."
+    "description": "A deep red hood frames the face while the relaxed hem sits over straight jeans.",
+    "composition": "Shell: Cotton 60%, Polyester 40%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 2399,
+    "image": [
+      "/catalog/0970819138-1.webp",
+      "/catalog/0970819138-0.webp",
+      "/catalog/0970819138-2.webp",
+      "/catalog/0970819138-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "price": 2199,
@@ -2853,8 +2915,7 @@
     "image": [
       "/catalog/89e34dd883f321675a0120af00128e85bf5a60be.webp",
       "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view1.webp",
-      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view2.webp",
-      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view3.webp"
+      "/catalog/89e34dd883f321675a0120af00128e85bf5a60be-view2.webp"
     ],
     "name": "Cream knitted jumper",
     "sizes": [
@@ -2877,8 +2938,7 @@
     "image": [
       "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548.webp",
       "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view1.webp",
-      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view2.webp",
-      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view3.webp"
+      "/catalog/648685dc9e2c1d763b370bcdba1d3a9587144548-view2.webp"
     ],
     "name": "Barrel high-waist jeans",
     "sizes": [
@@ -2897,15 +2957,12 @@
     "measurements": "Inner leg: 77.4 cm (size 6 (EU 38))"
   },
   {
-    "url": "https://image.hm.com/assets/hm/e9/60/e960b616247f1a318bd6fbcc431af37003f27a0b.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b.webp",
-      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view1.webp",
-      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view2.webp",
-      "/catalog/e960b616247f1a318bd6fbcc431af37003f27a0b-view3.webp"
-    ],
-    "name": "Red cotton tee",
+    "_id": "as-0963662180",
+    "name": "Petal pink cotton tee",
+    "category": "Women",
+    "subCategory": "Tops",
+    "description": "A pale pink crew neck with short sleeves and an easy waist-length hem.",
+    "composition": "Cotton 100%",
     "sizes": [
       "XS",
       "S",
@@ -2913,10 +2970,12 @@
       "L",
       "XL"
     ],
-    "_id": "as-e960b616247f1a318bd6fbcc431af37003f27a0b",
-    "description": "Let the bright red lift a pair of stone shorts.",
-    "category": "Women",
-    "subCategory": "Tops",
+    "price": 849,
+    "image": [
+      "/catalog/0963662180-0.webp",
+      "/catalog/0963662180-2.webp",
+      "/catalog/0963662180-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -2925,8 +2984,7 @@
     "image": [
       "/catalog/b95eab33cfde9349292cbabee2d2925dba386470.webp",
       "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view2.webp",
-      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view3.webp",
-      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view4.webp"
+      "/catalog/b95eab33cfde9349292cbabee2d2925dba386470-view3.webp"
     ],
     "name": "Pink fitted shirt",
     "sizes": [
@@ -2940,15 +2998,16 @@
     "description": "Tuck the slim pink shirt into high-waisted black trousers.",
     "category": "Women",
     "subCategory": "Shirts & Blouses",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Striped shirting"
   },
   {
-    "url": "https://image.hm.com/assets/hm/81/d9/81d936bd5ac423f8c5011d7dfebd92a7d76c3cae.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/81d936bd5ac423f8c5011d7dfebd92a7d76c3cae.webp"
-    ],
-    "name": "Crease-front trousers",
+    "_id": "as-1293467013",
+    "name": "Espresso dress trousers",
+    "category": "Women",
+    "subCategory": "Trousers",
+    "description": "Long pressed lines and a smooth waistband give these brown trousers a sharp finish.",
+    "composition": "Woven suiting",
     "sizes": [
       "XS",
       "S",
@@ -2956,10 +3015,12 @@
       "L",
       "XL"
     ],
-    "_id": "as-81d936bd5ac423f8c5011d7dfebd92a7d76c3cae",
-    "description": "Follow the front crease with a tucked shirt and loafers.",
-    "category": "Women",
-    "subCategory": "Trousers",
+    "price": 1499,
+    "image": [
+      "/catalog/1293467013-0.webp",
+      "/catalog/1293467013-2.webp",
+      "/catalog/1293467013-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -3005,45 +3066,50 @@
     "description": "The chenille texture stands out against smooth cotton trousers.",
     "category": "Kids",
     "subCategory": "Sweaters & Sweatshirts",
-    "bestseller": false
+    "bestseller": false,
+    "composition": "Chenille knit"
   },
   {
-    "url": "https://image.hm.com/assets/hm/04/8b/048ba302b2819e32a8aa83282e9be0510ca84dc3.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3.webp",
-      "/catalog/048ba302b2819e32a8aa83282e9be0510ca84dc3-view1.webp"
-    ],
-    "name": "Printed cotton sundress",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-048ba302b2819e32a8aa83282e9be0510ca84dc3",
-    "description": "A scattered print covers this sleeveless cotton dress.",
+    "_id": "as-1341602003",
+    "name": "Pink tiered cotton dress",
     "category": "Kids",
     "subCategory": "Dresses",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/11/5c/115cedf4733cc82e44a11c7d48f8fd0f027fd4b1.jpg?imwidth=1536",
-    "price": 849,
-    "image": [
-      "/catalog/115cedf4733cc82e44a11c7d48f8fd0f027fd4b1.webp"
-    ],
-    "name": "Red graphic tee",
+    "description": "Narrow stripes follow the gathered tiers of this pink and white dress.",
+    "composition": "Cotton",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-115cedf4733cc82e44a11c7d48f8fd0f027fd4b1",
-    "description": "A bright front graphic pairs with relaxed denim.",
+    "price": 849,
+    "image": [
+      "/catalog/1341602003-0.webp",
+      "/catalog/1341602003-1.webp",
+      "/catalog/1341602003-2.webp",
+      "/catalog/1341602003-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1341342001",
+    "name": "White crinkled cotton top",
     "category": "Kids",
     "subCategory": "T-Shirts & Shirts",
+    "description": "A lightly crinkled surface softens the gathered hem of this white top.",
+    "composition": "Shell: Cotton 100%. Lining: Cotton 100%",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
+    ],
+    "price": 849,
+    "image": [
+      "/catalog/1341342001-0.webp",
+      "/catalog/1341342001-1.webp",
+      "/catalog/1341342001-2.webp"
+    ],
     "bestseller": false
   },
   {
@@ -3071,52 +3137,55 @@
     "care": "Machine wash cool."
   },
   {
-    "url": "https://image.hm.com/assets/hm/57/69/57690f702450e9f5edc5c4ecb81300426815d9dd.jpg?imwidth=1536",
-    "price": 1499,
-    "image": [
-      "/catalog/57690f702450e9f5edc5c4ecb81300426815d9dd.webp",
-      "/catalog/57690f702450e9f5edc5c4ecb81300426815d9dd-view1.webp"
-    ],
-    "name": "Three jersey shorts",
-    "sizes": [
-      "4-5Y",
-      "5-6Y",
-      "6-7Y",
-      "7-8Y"
-    ],
-    "_id": "as-57690f702450e9f5edc5c4ecb81300426815d9dd",
-    "description": "Three jersey pairs give printed and plain options for the week.",
+    "_id": "as-1349138001",
+    "name": "Grey cotton sweatshirt set",
     "category": "Kids",
     "subCategory": "Shorts & Sets",
-    "bestseller": false
-  },
-  {
-    "url": "https://image.hm.com/assets/hm/93/a2/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5.jpg?imwidth=1536",
-    "price": 2499,
-    "image": [
-      "/catalog/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5.webp",
-      "/catalog/93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5-view1.webp"
-    ],
-    "name": "Pile jacket",
+    "description": "Matching grey separates pair a roomy crew neck with easy pull-on bottoms.",
+    "composition": "Cotton sweatshirt fabric",
     "sizes": [
       "4-5Y",
       "5-6Y",
       "6-7Y",
       "7-8Y"
     ],
-    "_id": "as-93a2b4ab0851c2d7f0b3c56ab6e9afde6af6a5b5",
-    "description": "The deep pile makes a soft top layer over a cotton tee.",
-    "category": "Kids",
-    "subCategory": "Jackets",
+    "price": 1499,
+    "image": [
+      "/catalog/1349138001-0.webp",
+      "/catalog/1349138001-1.webp",
+      "/catalog/1349138001-2.webp"
+    ],
     "bestseller": false
   },
   {
-    "url": "https://static.zara.net/assets/public/2fd9/956b/6ce04f6a90d1/5cc3f1628f5f/02298051800-a4/02298051800-a4.jpg?ts=1796142744947&w=687",
-    "price": 2799,
-    "image": [
-      "/catalog/02298051800-a4.webp"
+    "_id": "as-1370223001",
+    "name": "Oatmeal fluffy jacket",
+    "category": "Kids",
+    "subCategory": "Jackets",
+    "description": "A soft pile finish and a high neck bring texture to a simple zip jacket.",
+    "composition": "Pile fabric",
+    "sizes": [
+      "4-5Y",
+      "5-6Y",
+      "6-7Y",
+      "7-8Y"
     ],
-    "name": "Satin camisole dress",
+    "price": 2499,
+    "image": [
+      "/catalog/1370223001-0.webp",
+      "/catalog/1370223001-1.webp",
+      "/catalog/1370223001-2.webp",
+      "/catalog/1370223001-3.webp"
+    ],
+    "bestseller": false
+  },
+  {
+    "_id": "as-1366720001",
+    "name": "Lace-trimmed velvet dress",
+    "category": "Women",
+    "subCategory": "Dresses",
+    "description": "A delicate neckline contrasts with the long black velvet skirt.",
+    "composition": "Velvet with lace trim",
     "sizes": [
       "XS",
       "S",
@@ -3124,10 +3193,13 @@
       "L",
       "XL"
     ],
-    "_id": "as-02298051800-a4",
-    "description": "A narrow strap and low back keep the satin silhouette simple.",
-    "category": "Women",
-    "subCategory": "Dresses",
+    "price": 2799,
+    "image": [
+      "/catalog/1366720001-0.webp",
+      "/catalog/1366720001-1.webp",
+      "/catalog/1366720001-2.webp",
+      "/catalog/1366720001-3.webp"
+    ],
     "bestseller": false
   },
   {
@@ -3232,50 +3304,48 @@
     "care": "Machine wash according to the care label."
   },
   {
-    "price": 2399,
-    "name": "Regular Fit Plus Size Essential Hoodie - Green",
-    "sizes": [
-      "3XL",
-      "4XL",
-      "5XL",
-      "6XL"
-    ],
-    "image": [
-      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view1.webp",
-      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view3.webp",
-      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view4.webp",
-      "/catalog/1_82b46bb4-34d1-4086-b426-60c337c8263e-view6.webp"
-    ],
-    "_id": "as-1_82b46bb4-34d1-4086-b426-60c337c8263e",
-    "description": "A deep green hood sits well over a checked overshirt.",
+    "_id": "as-0970819135",
+    "name": "Forest green relaxed hoodie",
     "category": "Men",
     "subCategory": "Hoodies",
-    "bestseller": false,
-    "composition": "60% Cotton, 40% Polyester",
-    "care": "Machine wash according to the care label."
+    "description": "A drawstring hood and ribbed cuffs give the evergreen pullover its easy shape.",
+    "composition": "Cotton and polyester sweatshirt fabric",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 2399,
+    "image": [
+      "/catalog/0970819135-1.webp",
+      "/catalog/0970819135-0.webp",
+      "/catalog/0970819135-3.webp"
+    ],
+    "bestseller": false
   },
   {
-    "price": 2299,
-    "name": "Regular Fit Essential Plus Size Zipper Sweater - Blue",
-    "sizes": [
-      "3XL",
-      "4XL",
-      "5XL",
-      "6XL"
-    ],
-    "image": [
-      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view1.webp",
-      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view3.webp",
-      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view4.webp",
-      "/catalog/1_21a6c2f9-4714-4b75-9da0-a00f3c1db553-view6.webp"
-    ],
-    "_id": "as-1_21a6c2f9-4714-4b75-9da0-a00f3c1db553",
-    "description": "Wear the blue zip neck slightly open over a tee.",
+    "_id": "as-1356969005",
+    "name": "Blue wool polo sweater",
     "category": "Men",
     "subCategory": "Sweaters",
-    "bestseller": false,
-    "composition": "46% Acrylic, 31% Polyester, 23% Nylon",
-    "care": "Machine wash according to the care label."
+    "description": "The soft polo collar sits neatly under a coat, with a blue knit that brightens dark trousers.",
+    "composition": "Wool knit",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": 2299,
+    "image": [
+      "/catalog/1356969005-0.webp",
+      "/catalog/1356969005-1.webp",
+      "/catalog/1356969005-3.webp"
+    ],
+    "bestseller": false
   },
   {
     "price": 2499,
@@ -3430,7 +3500,7 @@
       "/catalog/coat-sand-0.webp",
       "/catalog/coat-sand-1.webp",
       "/catalog/coat-sand-2.webp",
-      "/catalog/coat-sand-3.webp"
+      "/catalog/sand-coat-side.webp"
     ],
     "composition": "90% polyester, 10% wool. Sleeve lining 100% polyester.",
     "care": "Dry clean only.",

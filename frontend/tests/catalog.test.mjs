@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { section } from "../src/utils/category.js";
 import { thumbnail } from "../src/utils/thumbnail.js";
+import { storefrontProducts } from "../src/utils/storefront.js";
 import { isFitPhoto, productPhoto } from "../src/utils/gallery.js";
 import { sizeGuide } from "../src/utils/sizeGuide.js";
 
@@ -42,6 +43,11 @@ test("Galleries use distinct 800 by 1200 photos and lightweight thumbnails", () 
   const files = new Set();
   for (const item of catalog) {
     if (item.subCategory === "Long Coats") assert.equal(item.image.length, 4);
+    if (item.category !== "Accessories" && item.subCategory !== "Sneakers") {
+      assert.ok([3, 4].includes(item.image.length), item.name);
+      assert.ok(item.composition, item.name);
+      assert.ok(!item.image.some(isFitPhoto), item.name);
+    }
     for (const src of item.image) {
       const data = read("../public" + src);
       assert.equal(data.toString("ascii", 8, 16), "WEBPVP8 ");
@@ -59,7 +65,11 @@ test("Galleries use distinct 800 by 1200 photos and lightweight thumbnails", () 
   }
 });
 
-test("Fit references always keep the exact product photo for bags and orders", () => {
+test("Hide incomplete clothing galleries and preserve old order photos", () => {
+  const item = {category:"Kids", image:["a","b","b"]};
+  assert.deepEqual(storefrontProducts([item]), []);
+  assert.equal(storefrontProducts([{...item,category:"Accessories"}]).length,1);
+  assert.equal(productPhoto(["/catalog/fit-1.webp","actual.webp"]), "actual.webp");
   for (const item of catalog) {
     const src = productPhoto(item.image);
     assert.ok(src && !isFitPhoto(src), item.name);

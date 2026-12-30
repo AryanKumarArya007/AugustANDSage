@@ -30,6 +30,9 @@ const addProduct = async (req, res) => {
     const image4 =req.files.image4 && req.files.image4[0];
 
     const images=[ image1, image2, image3,image4].filter((item)=>item !== undefined);
+    if (category !== "Accessories" && subCategory !== "Sneakers" && images.length < 3) {
+      return res.json({success:false,message:"Upload at least three on-model photos from different angles."});
+    }
       
     let imagesUrl=await Promise.all(
       images.map(async (item)=> {
